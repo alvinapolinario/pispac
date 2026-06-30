@@ -268,4 +268,22 @@ See **[website/README.md](website/README.md)** for build, deployment, and adding
 
 ---
 
+## DTIP Registration Workspace
+
+A separate **Markdown-only workspace** for preparing **Data Transmission Industry Participant (DTIP)** registration with the NTC is in the **`DTIP/`** folder.
+
+```text
+DTIP/
+├── README.md
+├── 00 Master Index.md
+├── 01 Application Roadmap.md
+├── 02 DTIP Requirements Checklist.md
+├── 03 Document Tracking Register.md
+├── 01-Business-Registration/ … 07-Cursor-Prompts/
+```
+
+See **[DTIP/README.md](DTIP/README.md)** for usage, status tracking, and submission preparation.
+
+---
+
 *PISPAC SK Founding Committee · June 2026 · Version 1.0*
