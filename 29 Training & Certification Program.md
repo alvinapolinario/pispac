@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Training & Certification Program
+# SKISP Training & Certification Program
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-MBR-029 |
+| Document ID | SKISP-MBR-029 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -43,7 +43,7 @@ It extends **13 Training Manual** courses into a structured **certification ladd
 ## Scope
 
 - Individual certifications for member staff and owners
-- PISPAC SK corporate staff certifications (parallel track)
+- SKISP corporate staff certifications (parallel track)
 - Relationship to **member** Platinum/Gold/Silver/Bronze (organizational — separate from individual certs)
 
 ---
@@ -63,7 +63,7 @@ It extends **13 Training Manual** courses into a structured **certification ladd
 
 ### Policy 2 — Individual Certification Levels
 
-#### Level 1 — Certified PISPAC SK Partner (CPP) — Awareness
+#### Level 1 — Certified SKISP Partner (CPP) — Awareness
 
 | Field | Detail |
 |-------|--------|
@@ -119,7 +119,7 @@ It extends **13 Training Manual** courses into a structured **certification ladd
 | Field | Detail |
 |-------|--------|
 | **Requirements** | CPNP or CNO + LEAD-303 |
-| **Privilege** | Deliver PISPAC SK courses as affiliate instructor |
+| **Privilege** | Deliver SKISP courses as affiliate instructor |
 
 ---
 
@@ -128,7 +128,7 @@ It extends **13 Training Manual** courses into a structured **certification ladd
 | Exam Type | Format | Pass | Proctor |
 |-----------|--------|------|---------|
 | Written (online) | 40–60 questions | 80% | LMS auto |
-| Practical (field/lab) | Checklist rubric | 85% items pass | PISPAC SK assessor |
+| Practical (field/lab) | Checklist rubric | 85% items pass | SKISP assessor |
 | Case study (CCC) | Document review | Rubric ≥ 80% | Compliance Officer |
 | Capstone (CPNP) | Design presentation | CTO panel pass | CTO |
 
@@ -142,10 +142,10 @@ It extends **13 Training Manual** courses into a structured **certification ladd
 
 | Activity | CE Hours Credit |
 |----------|-----------------|
-| PISPAC SK course (4 hr) | 4 CE |
-| PISPAC SK workshop (8 hr/day) | 8 CE/day |
+| SKISP course (4 hr) | 4 CE |
+| SKISP workshop (8 hr/day) | 8 CE/day |
 | Approved external cert (CCNA, CWNA, etc.) | 16 CE/year max |
-| Teaching PISPAC SK course (TTT) | 8 CE per delivery |
+| Teaching SKISP course (TTT) | 8 CE per delivery |
 | Engineering Bulletin authorship | 4 CE |
 
 **Approved external certifications (examples):** CCNA, CompTIA Network+, Ubiquiti UEWA, fiber splicer vendor cert — submit for CE credit approval.
@@ -326,11 +326,11 @@ CPP (awareness) → CFT (field) → CNO (network) → CPNP (professional)
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-MBR-013 | Training Manual |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-GOV-026 | Branding Guidelines |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
-| PISPAC-TEC-010 | Network Audit Manual |
+| SKISP-MBR-013 | Training Manual |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-GOV-026 | Branding Guidelines |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
+| SKISP-TEC-010 | Network Audit Manual |
 
 ---
 
@@ -357,7 +357,7 @@ CPP (awareness) → CFT (field) → CNO (network) → CPNP (professional)
 | Label installed | ☐ |
 | Safety PPE used | ☐ |
 
-### Appendix C — CE Log (PISPAC Form CE-001)
+### Appendix C — CE Log (SKISP Form CE-001)
 
 ```
 Cert holder: _______________ Cert ID: _______
@@ -374,4 +374,4 @@ Activity | Date | Hours | Approved ☐
 
 ---
 
-*Part of PISPAC SK Operational Framework.*
+*Part of SKISP Operational Framework.*

@@ -1,10 +1,10 @@
-# PISPAC Framework Documentation Website
+# SKISP Framework Documentation Website
 
-Professional responsive documentation portal for the **PISPAC SK Operational Framework** — built with Next.js, React, Tailwind CSS, and Markdown rendering.
+Professional responsive documentation portal for the **SKISP Operational Framework** — built with Next.js, React, Tailwind CSS, and Markdown rendering.
 
 ## Project Description
 
-This website converts all PISPAC framework `.md` documents into a searchable, category-organized documentation portal with:
+This website converts all SKISP framework `.md` documents into a searchable, category-organized documentation portal with:
 
 - Homepage with featured documents and category cards
 - Collapsible sidebar navigation grouped by domain
@@ -53,7 +53,7 @@ npm start
   file: "33 New Document.md",
   description: "Short summary for cards and search.",
   order: 34,
-  documentId: "PISPAC-OPS-033",
+  documentId: "SKISP-OPS-033",
 }
 ```
 
@@ -77,7 +77,7 @@ All navigation is controlled by **`lib/navigation.ts`**:
 | `file` | Markdown filename in project root |
 | `description` | Homepage cards, metadata, search excerpt |
 | `order` | Sort order within the full document list |
-| `documentId` | Optional badge (e.g. PISPAC-GOV-001) |
+| `documentId` | Optional badge (e.g. SKISP-GOV-001) |
 
 Category groups and order are defined in `CATEGORY_ORDER` in the same file.
 

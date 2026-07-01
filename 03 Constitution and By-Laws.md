@@ -1,8 +1,8 @@
-﻿# PISPAC Sultan Kudarat Constitution and By-Laws
+# SKISP Constitution and By-Laws
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-003 |
+| Document ID | SKISP-GOV-003 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Founding Committee | | |
+| Prepared By | SKISP Founding Committee | | |
 | Reviewed By | Legal Counsel | | |
 | Approved By | Founding Assembly | | |
 
@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This document constitutes the **Articles of Incorporation (Constitution)** and **By-Laws** of the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**), a non-stock corporation organized under the laws of the Republic of the Philippines.
+This document constitutes the **Articles of Incorporation (Constitution)** and **By-Laws** of the **Sultan Kudarat Internet Service Providers Inc.** (SKISP), a non-stock corporation organized under the laws of the Republic of the Philippines.
 
-PISPAC SK is established to unite independent Internet operators in **Sultan Kudarat** under a single corporate entity that provides shared governance, regulatory compliance coordination, engineering standards, and professional services — while preserving the local operational autonomy of each Provincial Operating Partner.
+SKISP is established to unite independent Internet operators in **Sultan Kudarat** under a single corporate entity that provides shared governance, regulatory compliance coordination, engineering standards, and professional services — while preserving the local operational autonomy of each Provincial Operating Partner.
 
 > **Validation Notice:** This document is a draft template prepared for review by qualified legal counsel and must be validated against the **Revised Corporation Code of the Philippines (Republic Act No. 11232)**, **Securities and Exchange Commission (SEC)** requirements, and applicable **National Telecommunications Commission (NTC)** regulations before filing. Do not file with SEC without legal counsel approval.
 
@@ -33,7 +33,7 @@ PISPAC SK is established to unite independent Internet operators in **Sultan Kud
 
 ## Objectives
 
-1. Establish the legal identity and corporate purpose of PISPAC SK
+1. Establish the legal identity and corporate purpose of SKISP
 2. Define membership rights, qualifications, and obligations
 3. Establish governance structure including Board of Directors and officers
 4. Provide rules for meetings, voting, and decision-making
@@ -44,13 +44,13 @@ PISPAC SK is established to unite independent Internet operators in **Sultan Kud
 
 ## Scope
 
-This Constitution and By-Laws govern all corporate affairs of PISPAC SK. They supersede any conflicting internal documents except where specific policies (referenced herein) provide additional detail:
+This Constitution and By-Laws govern all corporate affairs of SKISP. They supersede any conflicting internal documents except where specific policies (referenced herein) provide additional detail:
 
 | Document | Reference | Relationship |
 |----------|-----------|--------------|
-| Membership Policy | PISPAC-GOV-004 | Implements membership rules (Article V) |
-| Governance Framework | PISPAC-GOV-005 | Implements governance procedures (Article VI) |
-| Member Agreement | PISPAC-OPS-020 | Contractual terms between PISPAC SK and each POP |
+| Membership Policy | SKISP-GOV-004 | Implements membership rules (Article V) |
+| Governance Framework | SKISP-GOV-005 | Implements governance procedures (Article VI) |
+| Member Agreement | SKISP-OPS-020 | Contractual terms between SKISP and each POP |
 
 ---
 
@@ -62,9 +62,9 @@ This Constitution and By-Laws govern all corporate affairs of PISPAC SK. They su
 
 **Section 1.** The name of this corporation shall be:
 
-**PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT**
+**SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.**
 
-hereinafter referred to as **"PISPAC Sultan Kudarat"**, **"PISPAC SK"**, or **"the Corporation."**
+hereinafter referred to as **"SKISP"**, or **"the Corporation."**
 
 ---
 
@@ -72,7 +72,7 @@ hereinafter referred to as **"PISPAC Sultan Kudarat"**, **"PISPAC SK"**, or **"t
 
 **Section 1. Primary Purpose.**
 
-PISPAC SK is a non-stock, member-based corporation organized to:
+SKISP is a non-stock, member-based corporation organized to:
 
 (a) Unite independent Internet service operators in **Sultan Kudarat** under a shared governance and compliance framework;
 
@@ -128,7 +128,7 @@ Membership is open to legally recognized Internet service operators that:
 
 (b) Provide Internet connectivity services to subscribers via fiber, wireless, or hybrid technology;
 
-(c) Agree to comply with all PISPAC SK policies, standards, and the Member Agreement;
+(c) Agree to comply with all SKISP policies, standards, and the Member Agreement;
 
 (d) Pay all required fees and assessments;
 
@@ -161,7 +161,7 @@ Each member in good standing shall have the right to:
 
 (e) Be represented on the Board of Directors (through election or appointment as applicable);
 
-(f) Access the PISPAC SK Portal and member dashboards;
+(f) Access the SKISP Portal and member dashboards;
 
 (g) Petition the Board for policy review or dispute resolution.
 
@@ -169,13 +169,13 @@ Each member in good standing shall have the right to:
 
 Each member shall:
 
-(a) Comply with all PISPAC SK policies, technical standards, and the Member Agreement;
+(a) Comply with all SKISP policies, technical standards, and the Member Agreement;
 
 (b) Pay founding contributions, monthly fees, audit fees, and shared service charges;
 
 (c) Maintain engineering documentation and submit to annual audits;
 
-(d) Integrate with PISPAC SK NOC monitoring as required by tier and compliance level;
+(d) Integrate with SKISP NOC monitoring as required by tier and compliance level;
 
 (e) Report subscriber counts and material network changes quarterly;
 
@@ -183,7 +183,7 @@ Each member shall:
 
 (g) Participate in mandatory training programs;
 
-(h) Display PISPAC SK branding in accordance with Branding Guidelines.
+(h) Display SKISP branding in accordance with Branding Guidelines.
 
 **Section 5. Good Standing.**
 
@@ -213,7 +213,7 @@ New members are admitted upon:
 
 (f) Completion of baseline compliance audit.
 
-Detailed procedures in **04 Membership Policy (PISPAC-GOV-004)**.
+Detailed procedures in **04 Membership Policy (SKISP-GOV-004)**.
 
 **Section 7. Withdrawal and Termination.**
 
@@ -312,7 +312,7 @@ Officers serve at the pleasure of the Board for terms of **one (1) year**, renew
 
 **Section 4. Duties.**
 
-Officer duties are defined in **05 Governance Framework (PISPAC-GOV-005)** and individual appointment resolutions.
+Officer duties are defined in **05 Governance Framework (SKISP-GOV-005)** and individual appointment resolutions.
 
 ---
 
@@ -368,7 +368,7 @@ The fiscal year shall be **January 1 to December 31**.
 
 **Section 3. Disbursements.**
 
-All disbursements shall follow the financial controls defined in **11 Finance and Accounting (PISPAC-FIN-011)**, including dual authorization for amounts exceeding PHP 50,000.
+All disbursements shall follow the financial controls defined in **11 Finance and Accounting (SKISP-FIN-011)**, including dual authorization for amounts exceeding PHP 50,000.
 
 **Section 4. Reserve Fund.**
 
@@ -410,7 +410,7 @@ No part of the net earnings of the Corporation shall inure to the benefit of any
 
 ## Article XII — Incorporators
 
-**Section 1.** The incorporators of PISPAC SK are:
+**Section 1.** The incorporators of SKISP are:
 
 | # | Name | Operator/Organization | Address | TIN |
 |---|------|----------------------|---------|-----|
@@ -430,7 +430,7 @@ No part of the net earnings of the Corporation shall inure to the benefit of any
 
 ## By-Law 1 — Interpretation
 
-**1.1** "Corporation" means PISPAC SK.
+**1.1** "Corporation" means SKISP.
 
 **1.2** "Member" or "POP" means a Provincial Operating Partner in good standing.
 
@@ -532,7 +532,7 @@ Standing committees:
 
 (b) Presides over General Membership and Board meetings;
 
-(c) Represents PISPAC SK before government, media, and partners;
+(c) Represents SKISP before government, media, and partners;
 
 (d) Executes contracts approved by the Board;
 
@@ -709,11 +709,11 @@ Members may appeal sanctions to the Dispute Resolution Committee within **fiftee
 
 | Policy | Reference | Status |
 |--------|-----------|--------|
-| Membership Policy | PISPAC-GOV-004 | Adopted concurrently |
-| Governance Framework | PISPAC-GOV-005 | Adopted concurrently |
-| Conflict of Interest Policy | PISPAC-GOV-005, Appendix | To be adopted by Board |
-| Financial Policy | PISPAC-FIN-011 | Phase 2 |
-| Compliance Policy | PISPAC-REG-007 | Phase 2 |
+| Membership Policy | SKISP-GOV-004 | Adopted concurrently |
+| Governance Framework | SKISP-GOV-005 | Adopted concurrently |
+| Conflict of Interest Policy | SKISP-GOV-005, Appendix | To be adopted by Board |
+| Financial Policy | SKISP-FIN-011 | Phase 2 |
+| Compliance Policy | SKISP-REG-007 | Phase 2 |
 
 ---
 
@@ -849,12 +849,12 @@ Effective date
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-FIN-011 | Finance and Accounting |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-FIN-011 | Finance and Accounting |
 
 ### External References
 
@@ -873,7 +873,7 @@ Effective date
 CERTIFICATION
 
 We, the undersigned incorporators and founding members of the
-Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**),
+Sultan Kudarat Internet Service Providers Inc. (SKISP),
  hereby certify that the foregoing Articles of Incorporation and
 By-Laws were duly adopted by the Founding Assembly held on
 [Date] at [Location], Sultan Kudarat, Philippines.
@@ -913,8 +913,8 @@ Incorporator Signatures:
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Founding Committee | Initial draft for legal review |
+| 1.0 | [Date] | SKISP Founding Committee | Initial draft for legal review |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Must be reviewed and approved by qualified legal counsel before SEC filing.*
+*This document is part of the SKISP Operational Framework. Must be reviewed and approved by qualified legal counsel before SEC filing.*

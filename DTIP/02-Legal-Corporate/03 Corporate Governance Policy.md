@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Establish the **corporate governance policy** of **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** and ongoing alliance operations — defining **Board oversight**, **Compliance Officer** authority, **member operator standards**, accountability, and transparency.
+Establish the **corporate governance policy** of **Sultan Kudarat Internet Service Providers Inc. (SKISP)** for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** and ongoing alliance operations — defining **Board oversight**, **Compliance Officer** authority, **member operator standards**, accountability, and transparency.
 
-This policy implements **Articles VI–VIII** of **DTIP-BR-002** (Articles of Incorporation), **DTIP-BR-003** (By-Laws), and parent **05 Governance Framework (PISPAC-GOV-005)**.
+This policy implements **Articles VI–VIII** of **DTIP-BR-002** (Articles of Incorporation), **DTIP-BR-003** (By-Laws), and parent **05 Governance Framework (SKISP-GOV-005)**.
 
 ---
 
@@ -41,7 +41,7 @@ This policy implements **Articles VI–VIII** of **DTIP-BR-002** (Articles of In
 
 | Field | Value |
 |-------|-------|
-| **Corporation** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Corporation** | Sultan Kudarat Internet Service Providers Inc. |
 | **Policy version** | 1.1 Draft |
 | **Effective date** | [DD Month YYYY] *(upon Board approval)* |
 | **Approved by** | Board of Directors — Resolution No. [____] |
@@ -51,7 +51,7 @@ This policy implements **Articles VI–VIII** of **DTIP-BR-002** (Articles of In
 
 ## 1. Policy Statement
 
-PISPAC SK is a **non-stock, member-based** provincial Internet service providers alliance. Governance shall balance:
+SKISP is a **non-stock, member-based** provincial Internet service providers alliance. Governance shall balance:
 
 - **Professional corporate management** at the alliance level (Board, officers, compliance, NOC); and
 - **Member operator autonomy** at the last-mile level (subscribers, local network, customer service),
@@ -375,9 +375,9 @@ Members shall:
 
 | Purpose | Channel |
 |---------|---------|
-| Regulatory / NTC | compliance@pispacsk.ph |
-| Member governance | secretary@pispacsk.ph |
-| Whistleblower / ethics | secretary@pispacsk.ph or Audit & Finance Committee Chair |
+| Regulatory / NTC | compliance@skisp.ph |
+| Member governance | secretary@skisp.ph |
+| Whistleblower / ethics | secretary@skisp.ph or Audit & Finance Committee Chair |
 
 ---
 

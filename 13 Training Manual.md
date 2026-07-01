@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Training Manual
+# SKISP Training Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-MBR-013 |
+| Document ID | SKISP-MBR-013 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Training Manual** defines the **PISPAC SK Training Center** programs, curricula, delivery methods, and operational procedures for developing skilled personnel across **Provincial Operating Partners** and corporate staff in **Sultan Kudarat**.
+This **Training Manual** defines the **SKISP Training Center** programs, curricula, delivery methods, and operational procedures for developing skilled personnel across **Provincial Operating Partners** and corporate staff in **Sultan Kudarat**.
 
 Training supports **Compliance Score — Training category (8%)**, member tier entitlements in **04 Membership Policy**, and certification pathways in **29 Training & Certification Program**.
 
@@ -42,9 +42,9 @@ Training supports **Compliance Score — Training category (8%)**, member tier e
 
 ## Scope
 
-- PISPAC SK delivered training (classroom, online, field workshop)
+- SKISP delivered training (classroom, online, field workshop)
 - Member staff and owner-operators
-- PISPAC SK corporate staff onboarding
+- SKISP corporate staff onboarding
 - Advisory HR/training templates for members (**25 HR Manual**)
 
 ---
@@ -82,13 +82,13 @@ Training supports **Compliance Score — Training category (8%)**, member tier e
 
 | Audience | Requirement | Frequency |
 |----------|-------------|-----------|
-| Member technical staff | ≥ 1 PISPAC SK course per staff per year | Annual |
+| Member technical staff | ≥ 1 SKISP course per staff per year | Annual |
 | New member onboarding | **POP-101** within 90 days of admission | Once |
 | Field installers | **TECH-201** or equivalent before solo field work | Once |
 | Member admin/owner | **GOV-101** compliance overview | Once; refresher 3 years |
 | NOC integration contact | **NOC-101** | Before go-live |
 
-**✔ Corporate Policy (PISPAC SK staff):** Per **25 HR Manual** — onboarding + 40 hrs CE/year technical staff.
+**✔ Corporate Policy (SKISP staff):** Per **25 HR Manual** — onboarding + 40 hrs CE/year technical staff.
 
 Non-compliance affects **Training domain** in **22 Quality Assurance**.
 
@@ -100,7 +100,7 @@ Non-compliance affects **Training domain** in **22 Quality Assurance**.
 
 | Code | Title | Duration | Delivery | Cert |
 |------|-------|----------|----------|------|
-| **POP-101** | PISPAC SK Member Orientation | 4 hrs | Online/Classroom | Certificate |
+| **POP-101** | SKISP Member Orientation | 4 hrs | Online/Classroom | Certificate |
 | **GOV-101** | Compliance & Governance for Operators | 4 hrs | Online | Certificate |
 | **CS-101** | Customer Service & SLA Standards | 3 hrs | Online | Certificate |
 | **SEC-101** | ISP Cybersecurity Essentials | 4 hrs | Online/Lab | Certificate |
@@ -123,7 +123,7 @@ Non-compliance affects **Training domain** in **22 Quality Assurance**.
 |------|-------|----------|----------|------|
 | **REG-101** | DTIP & Regulatory Overview | 3 hrs | Online | Certificate |
 | **FIN-101** | ISP Financial Basics & BIR | 3 hrs | Online | Certificate |
-| **PROC-101** | Using PISPAC SK Procurement | 2 hrs | Online | Certificate |
+| **PROC-101** | Using SKISP Procurement | 2 hrs | Online | Certificate |
 | **AUD-101** | Preparing for Compliance Audit | 3 hrs | Online | Certificate |
 
 #### 4.4 Advanced / Leadership (Tier III+ priority seating)
@@ -140,7 +140,7 @@ Non-compliance affects **Training domain** in **22 Quality Assurance**.
 
 | Method | Use | Requirements |
 |--------|-----|--------------|
-| **Classroom** | Hands-on technical workshops | PISPAC SK training room or member site |
+| **Classroom** | Hands-on technical workshops | SKISP training room or member site |
 | **Online (LMS)** | Foundation and refresher courses | Training Portal Year 2; video+quiz interim |
 | **Field workshop** | Fiber/wireless practical | Safety briefing; PPE |
 | **Webinar** | Regulatory updates; guest speakers | Quarterly minimum |
@@ -197,7 +197,7 @@ Non-compliance affects **Training domain** in **22 Quality Assurance**.
 
 | Instructor Type | Qualification |
 |-----------------|---------------|
-| PISPAC SK staff | Subject matter expert; TTT preferred |
+| SKISP staff | Subject matter expert; TTT preferred |
 | Member champions | LEAD-303 certified |
 | Guest | CTO/Compliance approval; NTC/DICT guests for REG courses |
 
@@ -220,7 +220,7 @@ Non-compliance affects **Training domain** in **22 Quality Assurance**.
 
 ### Policy 10 — Materials and IP
 
-- Course materials © PISPAC SK; licensed for member internal use only
+- Course materials © SKISP; licensed for member internal use only
 - **28 Engineering Handbook** as primary technical reference
 - No redistribution outside member organization
 - Recordings available on portal for enrolled participants
@@ -339,18 +339,18 @@ Deliver → Assess → Certify → Record → Audit Verification
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-MBR-029 | Training & Certification Program |
-| PISPAC-OPS-025 | HR Manual |
-| PISPAC-TEC-028 | Engineering Handbook |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
-| PISPAC-GOV-004 | Membership Policy |
+| SKISP-MBR-029 | Training & Certification Program |
+| SKISP-OPS-025 | HR Manual |
+| SKISP-TEC-028 | Engineering Handbook |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
+| SKISP-GOV-004 | Membership Policy |
 
 ---
 
 ## Appendices
 
-### Appendix A — Enrollment Form (PISPAC Form TR-001)
+### Appendix A — Enrollment Form (SKISP Form TR-001)
 
 ```
 Member: _______________ Course Code: _______
@@ -379,4 +379,4 @@ Authorized by: _______________ Date: _______
 
 ---
 
-*Part of PISPAC SK Operational Framework.*
+*Part of SKISP Operational Framework.*

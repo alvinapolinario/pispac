@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Formal **request letter** to **Engr. Froilan B. Jamias**, Regional Director, **National Telecommunications Commission (NTC) Region 12**, asking NTC to send a representative to a **Provincial Internet Service Providers Alliance of Sultan Kudarat (PISPAC SK)** group meeting to brief member and prospective member **internet service providers** on the **Data Transmission Industry Participant (DTIP)** registration framework.
+Formal **request letter** to **Engr. Froilan B. Jamias**, Regional Director, **National Telecommunications Commission (NTC) Region 12**, asking NTC to send a representative to a **Sultan Kudarat Internet Service Providers Inc. (SKISP)** group meeting to brief member and prospective member **internet service providers** on the **Data Transmission Industry Participant (DTIP)** registration framework.
 
 ---
 
@@ -32,7 +32,7 @@ Before finalizing and signing, complete the following:
 | **Signatory title** | [President / Chairperson] |
 | **Contact person** | [Name, Compliance Officer] |
 | **Contact mobile / email** | [Phone] / [Email] |
-| **Corporate letterhead** | PISPAC SK official letterhead |
+| **Corporate letterhead** | SKISP official letterhead |
 | **Board reference** | [Board Resolution No. _____] *(if adopted)* |
 
 ---
@@ -46,7 +46,7 @@ Before finalizing and signing, complete the following:
 ### LETTER (Print on Corporate Letterhead)
 
 ```
-[Corporate Letterhead — PISPAC SK]
+[Corporate Letterhead — SKISP]
 
 [Date: ________________]
 
@@ -61,11 +61,11 @@ Subject: Request for NTC Representative — Briefing on Data Transmission Indust
 
 Dear Regional Director Jamias:
 
-Warm greetings from the Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK).
+Warm greetings from the Sultan Kudarat Internet Service Providers Inc. (SKISP).
 
 We respectfully write to request the gracious presence of a representative from the National Telecommunications Commission (NTC) Region 12 at a group meeting of provincial internet service providers organized by our alliance.
 
-PISPAC SK is a non-stock alliance of internet service providers operating across Sultan Kudarat Province. We are working toward corporate registration and compliance readiness, including application for registration as a Data Transmission Industry Participant (DTIP) with the NTC. Many of our member and prospective member operators are small and medium ISPs serving municipal and barangay communities. While they are committed to lawful operations and regulatory compliance, they have limited familiarity with DTIP requirements, application procedures, and the obligations of a registered data transmission participant.
+SKISP is a non-stock alliance of internet service providers operating across Sultan Kudarat Province. We are working toward corporate registration and compliance readiness, including application for registration as a Data Transmission Industry Participant (DTIP) with the NTC. Many of our member and prospective member operators are small and medium ISPs serving municipal and barangay communities. While they are committed to lawful operations and regulatory compliance, they have limited familiarity with DTIP requirements, application procedures, and the obligations of a registered data transmission participant.
 
 In this regard, we respectfully request that NTC Region 12 assign an officer or technical representative to attend our meeting and provide an orientation on:
 
@@ -84,7 +84,7 @@ We believe that an NTC-led briefing will help local operators understand complia
 | **Date** | [Proposed Date] |
 | **Time** | [Proposed Time] |
 | **Venue** | [Complete Address, Sultan Kudarat] |
-| **Organizer** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK) |
+| **Organizer** | Sultan Kudarat Internet Service Providers Inc. (SKISP) |
 | **Expected participants** | Approximately [___] internet service providers / network operators in Sultan Kudarat |
 | **Format** | Briefing and open forum; projected presentation screen and microphone available |
 | **Language** | English and Filipino, as convenient to the NTC representative |
@@ -108,8 +108,7 @@ Respectfully yours,
 _______________________________
 [Name of Signatory]
 [Title — President / Chairperson]
-Provincial Internet Service Providers Alliance Corporation
-of Sultan Kudarat (PISPAC SK)
+Sultan Kudarat Internet Service Providers Inc. (SKISP)
 
 [Corporate Address]
 [Contact Number]
@@ -117,7 +116,7 @@ of Sultan Kudarat (PISPAC SK)
 
 
 cc:  NTC Region 12 — Records
-     PISPAC SK Board of Directors / Corporate Secretary
+     SKISP Board of Directors / Corporate Secretary
      Compliance Officer (file copy)
 ```
 
@@ -138,7 +137,7 @@ cc:  NTC Region 12 — Records
 
 - [ ] Letter reviewed by President and Compliance Officer
 - [ ] Placeholders completed (date, venue, contact)
-- [ ] Printed on official PISPAC SK letterhead
+- [ ] Printed on official SKISP letterhead
 - [ ] Signed by authorized officer
 - [ ] Logged in [Correspondence Tracking Register](02%20Correspondence%20Tracking%20Register.md) *(DTIP-COR-002)*
 - [ ] Copy scanned to correspondence folder
@@ -173,5 +172,5 @@ cc:  NTC Region 12 — Records
 ## Cursor Drafting Prompt
 
 ```
-Revise the PISPAC SK letter to NTC Region 12 Regional Director Engr. Froilan Jamias requesting a DTIP briefing for provincial ISP members. Fill in meeting date [DATE], venue [VENUE], and contact [NAME]. Add a one-page meeting agenda as an enclosure.
+Revise the SKISP letter to NTC Region 12 Regional Director Engr. Froilan Jamias requesting a DTIP briefing for provincial ISP members. Fill in meeting date [DATE], venue [VENUE], and contact [NAME]. Add a one-page meeting agenda as an enclosure.
 ```

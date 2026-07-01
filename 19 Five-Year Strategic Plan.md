@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Five-Year Strategic Plan
+# SKISP Five-Year Strategic Plan
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-019 |
+| Document ID | SKISP-OPS-019 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -24,7 +24,7 @@
 
 ## Executive Summary
 
-This **Five-Year Strategic Plan** (2026–2030) charts the growth of the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** from **formation** to **provincial digital leadership** — uniting community ISPs under professional governance, achieving regulatory compliance, delivering shared services, and establishing a **replicable model** for other provinces in the Philippines.
+This **Five-Year Strategic Plan** (2026–2030) charts the growth of the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** from **formation** to **provincial digital leadership** — uniting community ISPs under professional governance, achieving regulatory compliance, delivering shared services, and establishing a **replicable model** for other provinces in the Philippines.
 
 **Strategic themes by year:**
 
@@ -36,7 +36,7 @@ This **Five-Year Strategic Plan** (2026–2030) charts the growth of the **Provi
 | **Year 4** | Expansion |
 | **Year 5** | Leadership |
 
-This plan integrates **02 Business Proposal**, **30 Digital Transformation Roadmap**, and the full **PISPAC SK Operational Framework** (Documents 01–30).
+This plan integrates **02 Business Proposal**, **30 Digital Transformation Roadmap**, and the full **SKISP Operational Framework** (Documents 01–30).
 
 > **Validation Notice:** Regulatory milestones (DTIP), tax projections, and legal structure assumptions require validation with **NTC**, **DICT**, **SEC**, **CPA**, and legal counsel before binding commitment.
 
@@ -55,7 +55,7 @@ This plan integrates **02 Business Proposal**, **30 Digital Transformation Roadm
 
 ## Scope
 
-- PISPAC SK corporate strategy
+- SKISP corporate strategy
 - Provincial Operating Partner alliance development
 - Sultan Kudarat provincial connectivity ecosystem
 - Excludes individual member business plans (members retain local strategy)
@@ -116,7 +116,7 @@ This plan integrates **02 Business Proposal**, **30 Digital Transformation Roadm
 
 ### 2.1 Vision (Year 5 Target State)
 
-**Sultan Kudarat is the benchmark province for community-driven, legally compliant, digitally enabled Internet service — where PISPAC SK unites 30+ professional local operators delivering reliable connectivity through shared governance, engineering excellence, and transparent compliance.**
+**Sultan Kudarat is the benchmark province for community-driven, legally compliant, digitally enabled Internet service — where SKISP unites 30+ professional local operators delivering reliable connectivity through shared governance, engineering excellence, and transparent compliance.**
 
 ### 2.2 Mission
 
@@ -406,12 +406,12 @@ Quarterly KPI tracking → Q4 refresh
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-TEC-022 | Quality Assurance |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
+| SKISP-REG-016 | Risk Management |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-TEC-022 | Quality Assurance |
 
 All documents 01–30.
 
@@ -459,4 +459,4 @@ Package for other provinces:
 
 ---
 
-*Approved by the Board of Directors of PISPAC SK. Part of the Operational Framework.*
+*Approved by the Board of Directors of SKISP. Part of the Operational Framework.*

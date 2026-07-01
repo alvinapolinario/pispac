@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Service Level Agreement
+# SKISP Service Level Agreement
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-021 |
+| Document ID | SKISP-OPS-021 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK COO / NOC Manager | | |
+| Prepared By | SKISP COO / NOC Manager | | |
 | Reviewed By | Compliance Committee | | |
 | Approved By | Board of Directors | | |
 
@@ -25,18 +25,18 @@
 
 This **Service Level Agreement (SLA)** defines measurable service standards for:
 
-1. **Shared Services** provided by PISPAC SK to Provincial Operating Partners (Members)
-2. **Member obligations** to end subscribers and to PISPAC SK
+1. **Shared Services** provided by SKISP to Provincial Operating Partners (Members)
+2. **Member obligations** to end subscribers and to SKISP
 3. **NOC monitoring, incident management, and escalation** procedures
 4. **Remedies, credits, and compliance linkage** when standards are not met
 
-This SLA supports **20 Member Agreement (PISPAC-OPS-020)**, **14 NOC Operations (PISPAC-TEC-014)**, and **22 Quality Assurance (PISPAC-TEC-022)**. It applies to all Members in Good Standing unless otherwise specified by tier or compliance rating.
+This SLA supports **20 Member Agreement (SKISP-OPS-020)**, **14 NOC Operations (SKISP-TEC-014)**, and **22 Quality Assurance (SKISP-TEC-022)**. It applies to all Members in Good Standing unless otherwise specified by tier or compliance rating.
 
 ---
 
 ## Objectives
 
-1. Define clear, measurable service levels for PISPAC SK shared services
+1. Define clear, measurable service levels for SKISP shared services
 2. Establish member-to-subscriber minimum service standards for alliance consistency
 3. Provide incident classification, response times, and escalation paths
 4. Link SLA performance to Compliance Score and membership status
@@ -49,20 +49,20 @@ This SLA supports **20 Member Agreement (PISPAC-OPS-020)**, **14 NOC Operations 
 
 ### In Scope
 
-- PISPAC SK NOC monitoring and incident response to Members
+- SKISP NOC monitoring and incident response to Members
 - Engineering design review turnaround
 - Compliance audit scheduling and reporting
 - Procurement order processing
 - Training enrollment and certification tracking
 - Member portal availability
 - Member obligations to subscribers (minimum standards)
-- Member escalation to PISPAC SK NOC (L2/L3)
+- Member escalation to SKISP NOC (L2/L3)
 
 ### Out of Scope
 
 - End-subscriber billing disputes (Member local responsibility)
 - Physical field repairs (Member local responsibility)
-- National backbone or upstream provider outages beyond PISPAC SK control
+- National backbone or upstream provider outages beyond SKISP control
 - Force majeure events
 
 ---
@@ -71,7 +71,7 @@ This SLA supports **20 Member Agreement (PISPAC-OPS-020)**, **14 NOC Operations 
 
 ### Policy 1 — Service Tier Framework
 
-PISPAC SK Shared Services SLA tiers align with membership tier and NOC deployment phase:
+SKISP Shared Services SLA tiers align with membership tier and NOC deployment phase:
 
 | Phase | NOC Coverage | Member Tiers |
 |-------|-------------|--------------|
@@ -81,7 +81,7 @@ PISPAC SK Shared Services SLA tiers align with membership tier and NOC deploymen
 
 ---
 
-### Policy 2 — PISPAC SK to Member SLAs
+### Policy 2 — SKISP to Member SLAs
 
 #### 2.1 NOC Monitoring and Incident Response
 
@@ -168,12 +168,12 @@ All Members shall meet or exceed these **minimum standards** for end subscribers
 
 ---
 
-### Policy 4 — Member to PISPAC SK Obligations
+### Policy 4 — Member to SKISP Obligations
 
 | Obligation | Standard |
 |------------|----------|
 | NOC integration uptime (monitored devices reporting) | ≥ 98% monthly |
-| Ticket acknowledgment (PISPAC SK escalations) | 30 minutes (business hours) |
+| Ticket acknowledgment (SKISP escalations) | 30 minutes (business hours) |
 | Audit cooperation | Access within 5 business days |
 | Quarterly subscriber report | By 15th of quarter month |
 | Incident notification (P1/P2 local events) | Within 1 hour of detection |
@@ -199,8 +199,8 @@ Post-Mortem (P1/P2 only)
 |-------|---------|-------------|
 | L0 | Automated monitoring alert | NOC Operator |
 | L1 | Member local technician | Member supervisor |
-| L2 | PISPAC SK NOC | COO |
-| L3 | PISPAC SK CTO / Engineering | President (P1 > 4 hrs) |
+| L2 | SKISP NOC | COO |
+| L3 | SKISP CTO / Engineering | President (P1 > 4 hrs) |
 | L4 | President / Board notification | External (NTC, vendor) if regulatory |
 
 #### 5.3 Communication Channels
@@ -216,9 +216,9 @@ Post-Mortem (P1/P2 only)
 
 ### Policy 6 — Service Credits and Remedies
 
-#### 6.1 PISPAC SK Service Credits (Member Eligible)
+#### 6.1 SKISP Service Credits (Member Eligible)
 
-When PISPAC SK fails to meet NOC response targets for **P1/P2** incidents caused by NOC operational failure (not upstream/member equipment/local fault):
+When SKISP fails to meet NOC response targets for **P1/P2** incidents caused by NOC operational failure (not upstream/member equipment/local fault):
 
 | Monthly P1/P2 Misses | Credit |
 |---------------------|--------|
@@ -248,7 +248,7 @@ When PISPAC SK fails to meet NOC response targets for **P1/P2** incidents caused
 
 ### Policy 7 — Scheduled Maintenance
 
-**7.1 PISPAC SK NOC Maintenance**
+**7.1 SKISP NOC Maintenance**
 
 - Scheduled during **2 AM – 5 AM** local time preferred
 - **72 hours** notice to Members via portal and email
@@ -264,7 +264,7 @@ When PISPAC SK fails to meet NOC response targets for **P1/P2** incidents caused
 
 ### Policy 8 — Reporting
 
-**8.1 Monthly SLA Report (PISPAC SK to Members)**
+**8.1 Monthly SLA Report (SKISP to Members)**
 
 Published by **5th business day** of following month:
 
@@ -313,7 +313,7 @@ Compliance Committee reviews aggregate performance and recommends policy adjustm
 ```
 1. Subscriber contacts Member (L1)
 2. Member determines network-level vs. local issue
-3. If network-level: Member opens/escalates ticket to PISPAC SK NOC within 1 hour
+3. If network-level: Member opens/escalates ticket to SKISP NOC within 1 hour
 4. NOC assigns priority; response per Policy 2.1
 5. Member communicates status to subscriber
 6. Resolution confirmed; ticket closed
@@ -322,7 +322,7 @@ Compliance Committee reviews aggregate performance and recommends policy adjustm
 ### Procedure 3 — Service Credit Request
 
 ```
-1. Member submits PISPAC Form SLA-001 within 15 days of month end
+1. Member submits SKISP Form SLA-001 within 15 days of month end
 2. Lists ticket IDs and claimed breaches
 3. NOC Manager validates within 10 business days
 4. CFO applies credit to next invoice
@@ -340,7 +340,7 @@ SLA policy changes require **COO recommendation**, **Compliance Committee review
 ## Process Flow — End-to-End Service Chain
 
 ```
-Subscriber → Member (L1) → PISPAC SK NOC (L2) → Engineering (L3)
+Subscriber → Member (L1) → SKISP NOC (L2) → Engineering (L3)
                 ↑                    ↓
            Local install/fix    Remote diag / coordination
                 ↑                    ↓
@@ -412,12 +412,12 @@ Subscriber → Member (L1) → PISPAC SK NOC (L2) → Engineering (L3)
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-OPS-023 | SOP Manual |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-OPS-023 | SOP Manual |
 
 ### External References
 
@@ -437,7 +437,7 @@ Subscriber → Member (L1) → PISPAC SK NOC (L2) → Engineering (L3)
 | **Resolution Time** | Service restored timestamp − Event timestamp |
 | **Downtime** | Period when >50% subscribers or core element unavailable |
 
-### Appendix B — Service Credit Request Form (PISPAC Form SLA-001)
+### Appendix B — Service Credit Request Form (SKISP Form SLA-001)
 
 ```
 Member Name: _________________________
@@ -469,8 +469,8 @@ Authorized Signature: _______________ Date: ______
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK COO | Initial release |
+| 1.0 | [Date] | SKISP COO | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

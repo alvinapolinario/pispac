@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Business Continuity Plan
+# SKISP Business Continuity Plan
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-024 |
+| Document ID | SKISP-REG-024 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Business Continuity Plan (BCP)** ensures **PISPAC SK** continues **essential governance, compliance, NOC, and member support functions** during and after disruptive events affecting **Sultan Kudarat** — spanning prolonged outages, natural disasters, pandemics, regulatory crises, and financial shocks.
+This **Business Continuity Plan (BCP)** ensures **SKISP** continues **essential governance, compliance, NOC, and member support functions** during and after disruptive events affecting **Sultan Kudarat** — spanning prolonged outages, natural disasters, pandemics, regulatory crises, and financial shocks.
 
 The BCP complements **18 Disaster Recovery (technical recovery)** with **business process continuity**, crisis communication, and provincial alliance coordination. It supports Compliance Score **Business Continuity** category (5% weight) for Members.
 
@@ -42,7 +42,7 @@ The BCP complements **18 Disaster Recovery (technical recovery)** with **busines
 
 ## Scope
 
-- PISPAC SK corporate functions: governance, finance, compliance, NOC, member services
+- SKISP corporate functions: governance, finance, compliance, NOC, member services
 - Alliance-level continuity coordination
 - Member BCP guidance (templates and minimum standards)
 - Events: natural disaster, cyber crisis, pandemic, key person loss, financial distress, regulatory suspension
@@ -153,13 +153,13 @@ The BCP complements **18 Disaster Recovery (technical recovery)** with **busines
 
 **Member Alert (Outage):**
 ```
-PISPAC SK ALERT [DATE TIME]: [Description]. NOC status: [Up/Degraded].
+SKISP ALERT [DATE TIME]: [Description]. NOC status: [Up/Degraded].
 Actions: [summary]. Next update: [time]. DR Hotline: [number].
 ```
 
 **All-Clear:**
 ```
-PISPAC SK UPDATE: Services restored [time]. RTO achieved. Post-incident report within 7 days.
+SKISP UPDATE: Services restored [time]. RTO achieved. Post-incident report within 7 days.
 ```
 
 ---
@@ -199,7 +199,7 @@ PISPAC SK UPDATE: Services restored [time]. RTO achieved. Post-incident report w
 
 #### 5.3 Inter-Member Mutual Aid
 
-**✔ Business Recommendation:** Members may voluntarily share equipment, labor, or backhaul during provincial disasters. PISPAC SK coordinates via portal; no forced allocation.
+**✔ Business Recommendation:** Members may voluntarily share equipment, labor, or backhaul during provincial disasters. SKISP coordinates via portal; no forced allocation.
 
 ---
 
@@ -207,7 +207,7 @@ PISPAC SK UPDATE: Services restored [time]. RTO achieved. Post-incident report w
 
 | Requirement | Audit Evidence |
 |-------------|----------------|
-| Written BCP or DR plan (may use PISPAC SK template) | Upload annually |
+| Written BCP or DR plan (may use SKISP template) | Upload annually |
 | Emergency contact registered in portal | Current |
 | Config backup procedure documented | Review |
 | Participated in annual provincial drill (when scheduled) | Attendance |
@@ -365,14 +365,14 @@ Coordinate Members → Recover (DR) → Normalize → Review & Improve
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-018 | Disaster Recovery |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-023 | SOP Manual |
+| SKISP-REG-018 | Disaster Recovery |
+| SKISP-REG-016 | Risk Management |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-023 | SOP Manual |
 
 ### External References
 
@@ -428,4 +428,4 @@ Description: _________________________________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

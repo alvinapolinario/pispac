@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Define the **provincial IP addressing scheme** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** and member **Provincial Operating Partners (POPs)** — covering **core**, **provincial backbone / backhaul**, **management**, **customer access**, and **public address** requirements for **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance engineering compliance.
+Define the **provincial IP addressing scheme** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** and member **Provincial Operating Partners (POPs)** — covering **core**, **provincial backbone / backhaul**, **management**, **customer access**, and **public address** requirements for **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance engineering compliance.
 
 This plan implements **Policy 4 — IP Addressing and Routing** in parent **06 Technical Standards** and expands the summary in **DTIP-TEC-001** Section 15.
 
@@ -42,7 +42,7 @@ This plan implements **Policy 4 — IP Addressing and Routing** in parent **06 T
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan version** | 1.1 Draft |
 | **Effective date** | [DD Month YYYY] |
 | **Prepared by** | [CTO / Engineering] |
@@ -68,12 +68,12 @@ This plan implements **Policy 4 — IP Addressing and Routing** in parent **06 T
 
 | Block purpose | Supernet | Size | Owner | Notes |
 |---------------|----------|------|-------|-------|
-| **Corporate core & NOC** | `10.100.0.0/16` | /16 | PISPAC SK | Hub, upstream, backbone aggregation |
+| **Corporate core & NOC** | `10.100.0.0/16` | /16 | SKISP | Hub, upstream, backbone aggregation |
 | **Member POP blocks** | `10.101.0.0/16` – `10.150.0.0/16` | 50 × /16 | Per member | M01 = 10.101.0.0/16 … M50 = 10.150.0.0/16 |
-| **Alliance management plane** | `10.200.0.0/16` | /16 | PISPAC SK | OOB, NOC VPN, global mgmt VLAN |
+| **Alliance management plane** | `10.200.0.0/16` | /16 | SKISP | OOB, NOC VPN, global mgmt VLAN |
 | **Subscriber CGNAT** | `100.64.0.0/10` *(subset)* | Per member /22 | Per member NAT | RFC 6598; disclosed in ToS |
-| **Public IPv4** | `[Provider PA block]` | As allocated | PISPAC SK / members | BGP announced at core |
-| **IPv6** | `[Provider / RIR /48]` | Planned Year 2 | PISPAC SK | Dual-stack roadmap |
+| **Public IPv4** | `[Provider PA block]` | As allocated | SKISP / members | BGP announced at core |
+| **IPv6** | `[Provider / RIR /48]` | Planned Year 2 | SKISP | Dual-stack roadmap |
 
 **Reserved / do not use without CTO approval:**
 
@@ -374,7 +374,7 @@ Signature: _________________________
 | Service | Address | Scope |
 |---------|---------|-------|
 | Internal DNS (recursive) | `10.100.2.40` | NOC, corporate, optional member forward |
-| Authoritative DNS | `10.100.3.10` | `pispacsk.ph`, alliance portal |
+| Authoritative DNS | `10.100.3.10` | `skisp.ph`, alliance portal |
 | Public DNS | Provider anycast / Cloudflare | External resolution |
 | NTP primary | `10.100.2.30` | All managed devices |
 | NTP fallback | `time.google.com`, `asia.pool.ntp.org` | If internal unreachable |

@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Working draft of corporate **By-Laws** for SEC filing and internal governance of the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**), a non-stock corporation applying for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
+Working draft of corporate **By-Laws** for SEC filing and internal governance of the **Sultan Kudarat Internet Service Providers Inc.** (SKISP), a non-stock corporation applying for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
 
 ---
 
@@ -28,21 +28,21 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 
 ## Draft Content / Template
 
-> **Validation Notice:** This is a **working draft** for SEC filing and DTIP application support. It must be reviewed and approved by **licensed Philippine corporate counsel** and validated against the **Revised Corporation Code (RA 11232)**, current **SEC** requirements, and applicable **NTC** rules before adoption or submission. Cross-reference: parent framework **03 Constitution and By-Laws (PISPAC-GOV-003)**.
+> **Validation Notice:** This is a **working draft** for SEC filing and DTIP application support. It must be reviewed and approved by **licensed Philippine corporate counsel** and validated against the **Revised Corporation Code (RA 11232)**, current **SEC** requirements, and applicable **NTC** rules before adoption or submission. Cross-reference: parent framework **03 Constitution and By-Laws (SKISP-GOV-003)**.
 
 ---
 
 # BY-LAWS
 
-## PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT
+## SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.
 
-*(PISPAC Sultan Kudarat)*
+*(SKISP)*
 
 ---
 
 ### BY-LAW 1 — INTERPRETATION AND CONSTRUCTION
 
-**1.1 Corporate Name.** "Corporation" means the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**, also known as **PISPAC Sultan Kudarat** or **PISPAC SK**.
+**1.1 Corporate Name.** "Corporation" means the **Sultan Kudarat Internet Service Providers Inc.**, also known as **SKISP** or **SKISP**.
 
 **1.2 Member / Provincial Operating Partner.** "Member" or **Provincial Operating Partner (POP)** means an independent Internet service operator admitted to membership in good standing under these By-Laws and the Member Agreement.
 
@@ -66,11 +66,11 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 
 **2.1 Nature of Membership.**
 
-PISPAC SK is a **non-stock, member-based corporation**. Members are **Provincial Operating Partners** — independent operators who:
+SKISP is a **non-stock, member-based corporation**. Members are **Provincial Operating Partners** — independent operators who:
 
 (a) Retain direct responsibility for local subscribers, installations, collections, and customer support within assigned service areas;
 
-(b) Comply with PISPAC SK policies, engineering standards, and regulatory coordination requirements;
+(b) Comply with SKISP policies, engineering standards, and regulatory coordination requirements;
 
 (c) Participate in shared governance through tier-weighted voting at General Membership Meetings.
 
@@ -84,7 +84,7 @@ Membership is open to legally recognized Internet service operators that:
 
 (c) Maintain valid business registration (DTI, SEC, CDA, or equivalent) and BIR registration;
 
-(d) Execute the Member Agreement and comply with all PISPAC SK policies;
+(d) Execute the Member Agreement and comply with all SKISP policies;
 
 (e) Are approved by the Board upon recommendation of the Membership Committee.
 
@@ -139,7 +139,7 @@ Each Member shall:
 
 (g) **Cooperate with DTIP and NTC compliance** as set forth in By-Law 7 and the Member Agreement;
 
-(h) Display approved PISPAC SK branding and certification badges per Branding Guidelines.
+(h) Display approved SKISP branding and certification badges per Branding Guidelines.
 
 **2.6 Good Standing.**
 
@@ -275,7 +275,7 @@ Officers are appointed by the Board, serve at the pleasure of the Board, and hol
 
 (a) Presides over General Membership and Board meetings unless otherwise directed;
 
-(b) Represents PISPAC SK before NTC, DICT, LGUs, media, and partners unless delegated;
+(b) Represents SKISP before NTC, DICT, LGUs, media, and partners unless delegated;
 
 (c) Executes contracts and instruments approved by the Board;
 
@@ -461,7 +461,7 @@ Financial and regulatory records retained minimum **ten (10) years** or as requi
 
 **7.1 Corporate Commitment.**
 
-PISPAC SK shall pursue and maintain **Data Transmission Industry Participant (DTIP)** registration and comply with applicable **NTC** rules, **DICT** directives, and Philippine telecommunications and consumer protection laws, subject to confirmation of the regulatory model with qualified counsel and NTC.
+SKISP shall pursue and maintain **Data Transmission Industry Participant (DTIP)** registration and comply with applicable **NTC** rules, **DICT** directives, and Philippine telecommunications and consumer protection laws, subject to confirmation of the regulatory model with qualified counsel and NTC.
 
 **7.2 Board Responsibilities.**
 
@@ -503,7 +503,7 @@ Members shall:
 
 (c) **Not represent** themselves as the DTIP registrant unless separately authorized by NTC;
 
-(d) Comply with consumer protection, data privacy, and technical standards enforced by PISPAC SK;
+(d) Comply with consumer protection, data privacy, and technical standards enforced by SKISP;
 
 (e) Notify the Compliance Officer within **five (5) business days** of material regulatory actions affecting their operations (NTC orders, permit revocations, etc.).
 
@@ -521,7 +521,7 @@ Members and corporate facilities shall cooperate with **NTC inspections** coordi
 
 **7.7 Limitation.**
 
-PISPAC SK does **not** guarantee DTIP approval, permit issuance, or specific regulatory outcomes. Members acknowledge that regulatory decisions rest with government agencies.
+SKISP does **not** guarantee DTIP approval, permit issuance, or specific regulatory outcomes. Members acknowledge that regulatory decisions rest with government agencies.
 
 ---
 
@@ -588,7 +588,7 @@ Member may appeal to Dispute Resolution Committee within **fifteen (15) days**. 
 
 ### ADOPTION
 
-These By-Laws were adopted on **[Date]** at **[Location]**, Sultan Kudarat, Philippines, by the founding Board / General Membership of PISPAC SK.
+These By-Laws were adopted on **[Date]** at **[Location]**, Sultan Kudarat, Philippines, by the founding Board / General Membership of SKISP.
 
 | Name | Role | Signature | Date |
 |------|------|-----------|------|
@@ -604,7 +604,7 @@ These By-Laws were adopted on **[Date]** at **[Location]**, Sultan Kudarat, Phil
 - [ ] Board adoption resolution (DTIP-BR-007)
 - [ ] Secretary's Certificate issued (DTIP-BR-008)
 - [ ] Filed with SEC as required
-- [ ] Cross-checked with parent PISPAC-GOV-003 Part II
+- [ ] Cross-checked with parent SKISP-GOV-003 Part II
 - [ ] DTIP submission package updated (06-Submission-Package)
 
 ---

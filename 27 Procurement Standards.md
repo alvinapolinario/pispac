@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Procurement Standards
+# SKISP Procurement Standards
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-027 |
+| Document ID | SKISP-OPS-027 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This document defines **technical specifications, quality standards, and Approved Equipment List (AEL)** requirements for items procured through **PISPAC SK** — ensuring compatibility with **06 Technical Standards**, **08 Engineering Standards**, and audit compliance.
+This document defines **technical specifications, quality standards, and Approved Equipment List (AEL)** requirements for items procured through **SKISP** — ensuring compatibility with **06 Technical Standards**, **08 Engineering Standards**, and audit compliance.
 
 Implements technical side of **15 Procurement Policy**.
 
@@ -51,7 +51,7 @@ All network infrastructure items in centralized procurement program.
 
 ```
 International standards (ITU-T, IEEE)
-    → PISPAC SK Technical/Engineering Standards
+    → SKISP Technical/Engineering Standards
         → Procurement Standards (this document)
             → Vendor SKU on AEL
 ```
@@ -143,7 +143,7 @@ Features required: SNMP, config backup export, NTP, syslog.
 
 | Field | Description |
 |-------|-------------|
-| SKU ID | PISPAC-PR-XXXX |
+| SKU ID | SKISP-PR-XXXX |
 | Category | Fiber/GPON/Router/etc. |
 | Manufacturer | |
 | Model | |
@@ -174,7 +174,7 @@ Failed batch quarantined; vendor RMA.
 
 Vendor provides: COO, serial list, compliance certs, warranty card copy.
 
-PISPAC SK labels hub inventory with receipt date and batch.
+SKISP labels hub inventory with receipt date and batch.
 
 ---
 
@@ -236,7 +236,7 @@ Spec changes require **CTO approval**. Major category additions notify members v
 
 1. Pilot compatibility lab with 2 OLT brands
 2. Member feedback on SKU requests quarterly
-3. Standardized **PISPAC SK SKU** stickers on hub inventory
+3. Standardized **SKISP SKU** stickers on hub inventory
 
 ---
 
@@ -264,10 +264,10 @@ Spec changes require **CTO approval**. Major category additions notify members v
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-015 | Procurement Policy |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-TEC-008 | Engineering Standards |
-| PISPAC-TEC-028 | Engineering Handbook |
+| SKISP-OPS-015 | Procurement Policy |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-TEC-008 | Engineering Standards |
+| SKISP-TEC-028 | Engineering Handbook |
 
 ---
 
@@ -276,7 +276,7 @@ Spec changes require **CTO approval**. Major category additions notify members v
 ### Appendix A — Sample AEL Entry
 
 ```
-SKU: PISPAC-PR-0042
+SKU: SKISP-PR-0042
 Category: ONU SFU
 Manufacturer: [Vendor]
 Model: XYZ-1000G
@@ -305,4 +305,4 @@ Status: Active
 
 ---
 
-*Part of PISPAC SK Operational Framework.*
+*Part of SKISP Operational Framework.*

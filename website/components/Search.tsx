@@ -75,7 +75,7 @@ export function SearchDialog({ index }: { index: SearchEntry[] }) {
             <div className="max-h-[50vh] overflow-y-auto p-2">
               {!query.trim() && (
                 <p className="px-3 py-6 text-center text-sm text-slate-500">
-                  Type to search across all PISPAC framework documents.
+                  Type to search across all SKISP framework documents.
                 </p>
               )}
               {query.trim() && results.length === 0 && (

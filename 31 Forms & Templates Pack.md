@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Forms & Templates Pack
+# SKISP Forms & Templates Pack
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-031 |
+| Document ID | SKISP-OPS-031 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Forms & Templates Pack** consolidates all **PISPAC SK standard forms** referenced across the operational framework into a single library. Each form retains its original ID and source document. Completed forms are filed per the retention rules in **05 Governance Framework** and **12 Legal Compliance**.
+This **Forms & Templates Pack** consolidates all **SKISP standard forms** referenced across the operational framework into a single library. Each form retains its original ID and source document. Completed forms are filed per the retention rules in **05 Governance Framework** and **12 Legal Compliance**.
 
 > **Note:** Authoritative policy context for each form remains in its source document. This pack is the **operational copy library** for printing, portal upload, and field use.
 
@@ -69,7 +69,7 @@ This **Forms & Templates Pack** consolidates all **PISPAC SK standard forms** re
 **Source:** 05 Governance Framework · **Frequency:** Annual · **Classification:** Confidential
 
 ```
-PISPAC SK CONFLICT OF INTEREST DISCLOSURE FORM
+SKISP CONFLICT OF INTEREST DISCLOSURE FORM
 Annual Filing — Confidential
 
 Name: ___________________________________
@@ -77,19 +77,19 @@ Position: ☐ Director  ☐ Officer  ☐ Committee Member
 Member Organization (if applicable): ____
 
 1. Do you have any financial interest in a vendor,
-   contractor, or competitor of PISPAC SK?
+   contractor, or competitor of SKISP?
    ☐ No  ☐ Yes — Describe: ________________
 
 2. Do any family members have financial interest in
-   entities doing business with PISPAC SK?
+   entities doing business with SKISP?
    ☐ No  ☐ Yes — Describe: ________________
 
 3. Do you serve on the board of any entity that may
-   conflict with PISPAC SK interests?
+   conflict with SKISP interests?
    ☐ No  ☐ Yes — Describe: ________________
 
 4. Have you received any gifts or favors exceeding
-   PHP 5,000 from PISPAC SK vendors in the past year?
+   PHP 5,000 from SKISP vendors in the past year?
    ☐ No  ☐ Yes — Describe: ________________
 
 I certify this disclosure is complete and accurate.
@@ -105,7 +105,7 @@ Received by Corporate Secretary: __________ Date: _______
 **Source:** 04 Membership Policy · **Submit to:** Membership Committee
 
 ```
-PISPAC SK MEMBERSHIP APPLICATION
+SKISP MEMBERSHIP APPLICATION
 
 Section A — Applicant Information
 Legal Name: ___________________________
@@ -137,7 +137,7 @@ Section C — Attachments Checklist
 ☐ Subscriber Data Privacy Notice in use (see 32)
 
 Section D — Declarations
-☐ I agree to comply with all PISPAC SK policies
+☐ I agree to comply with all SKISP policies
 ☐ I agree to the Member Agreement upon approval
 ☐ I confirm all information is accurate
 
@@ -152,7 +152,7 @@ Membership Committee: _______________ Date: _______
 **Source:** 04 Membership Policy · **Submit to:** Membership Committee
 
 ```
-PISPAC SK SERVICE AREA EXPANSION REQUEST
+SKISP SERVICE AREA EXPANSION REQUEST
 
 Member Name: _________________________
 Member ID: __________________________
@@ -199,7 +199,7 @@ The Parties agree to amend the Member Agreement as follows:
 
 All other terms remain in effect.
 
-PISPAC SK: _________________ Date: ____
+SKISP: _________________ Date: ____
 Member: _________________ Date: ____
 Board Resolution No.: _________________ (if required)
 ```
@@ -242,7 +242,7 @@ Conditions: _________________________________
 **Source:** 15 Procurement Policy · **Submit to:** Procurement Officer
 
 ```
-PISPAC SK PROCUREMENT ORDER
+SKISP PROCUREMENT ORDER
 
 Member: _______________ Order Date: _______
 Order Ref: PR-001-___________
@@ -293,7 +293,7 @@ Credit Amount: __________ Date: _______
 **Source:** 22 Quality Assurance · **Submit within:** 10 days of score notification
 
 ```
-PISPAC SK COMPLIANCE SCORE DISPUTE
+SKISP COMPLIANCE SCORE DISPUTE
 
 Member Name: _________________________
 Audit Year: __________ Final Score: _____
@@ -510,12 +510,12 @@ Member: _______________ Reviewed by: __________ Date: _______
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-000 | Framework Index |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-REG-012 | Legal Compliance Manual |
-| PISPAC-REG-032 | Privacy Policy & Notices |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
+| SKISP-GOV-000 | Framework Index |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-REG-012 | Legal Compliance Manual |
+| SKISP-REG-032 | Privacy Policy & Notices |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
 
 ---
 
@@ -527,4 +527,4 @@ Member: _______________ Reviewed by: __________ Date: _______
 
 ---
 
-*Part of the PISPAC SK Operational Framework. Portal publication planned per **30 Digital Transformation Roadmap**.*
+*Part of the SKISP Operational Framework. Portal publication planned per **30 Digital Transformation Roadmap**.*

@@ -1,8 +1,8 @@
-﻿# PISPAC Sultan Kudarat Governance Framework
+# SKISP Governance Framework
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-005 |
+| Document ID | SKISP-GOV-005 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Founding Committee | | |
+| Prepared By | SKISP Founding Committee | | |
 | Reviewed By | Governance Committee | | |
 | Approved By | Board of Directors | | |
 
@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This Governance Framework defines the structure, authority, decision-making processes, committee system, and accountability mechanisms for PISPAC SK. It implements **Article VI (Board of Directors)**, **Article VII (Officers)**, and **Article VIII (General Membership Meetings)** of the **03 Constitution and By-Laws (PISPAC-GOV-003)**.
+This Governance Framework defines the structure, authority, decision-making processes, committee system, and accountability mechanisms for SKISP. It implements **Article VI (Board of Directors)**, **Article VII (Officers)**, and **Article VIII (General Membership Meetings)** of the **03 Constitution and By-Laws (SKISP-GOV-003)**.
 
-Effective governance ensures PISPAC SK operates with transparency, accountability, and strategic alignment — balancing the interests of diverse member operators (10 to 2,000+ subscribers) while maintaining professional corporate management standards comparable to electric cooperatives, banking associations, and international ISP alliances.
+Effective governance ensures SKISP operates with transparency, accountability, and strategic alignment — balancing the interests of diverse member operators (10 to 2,000+ subscribers) while maintaining professional corporate management standards comparable to electric cooperatives, banking associations, and international ISP alliances.
 
 ---
 
@@ -66,7 +66,7 @@ Related documents:
 
 ### Policy 1 — Governance Principles
 
-PISPAC SK governance is founded on eight principles:
+SKISP governance is founded on eight principles:
 
 | Principle | Application |
 |-----------|-------------|
@@ -199,7 +199,7 @@ President
 | Area | Responsibility |
 |------|---------------|
 | Executive leadership | Chief executive; sets operational tone; executes Board decisions |
-| External relations | Represents PISPAC SK before NTC, DICT, LGU, media, partners |
+| External relations | Represents SKISP before NTC, DICT, LGU, media, partners |
 | Board support | Prepares Board agendas; implements Board resolutions |
 | Strategy | Proposes strategic plan; leads annual planning cycle |
 | Crisis management | Leads corporate crisis response |
@@ -440,8 +440,8 @@ Directors, officers, and committee members must disclose any personal, financial
 
 - Voting on matters where the individual has a direct financial interest
 - Using corporate position for personal business advantage
-- Accepting gifts or favors from vendors bidding on PISPAC SK contracts
-- Directing PISPAC SK business to affiliated entities without competitive process
+- Accepting gifts or favors from vendors bidding on SKISP contracts
+- Directing SKISP business to affiliated entities without competitive process
 
 **8.3 Disclosure Process**
 
@@ -455,7 +455,7 @@ Minutes reflect recusal
 
 **8.4 Annual Disclosure**
 
-All Directors and officers submit annual Conflict of Interest Disclosure Form (PISPAC Form G-001).
+All Directors and officers submit annual Conflict of Interest Disclosure Form (SKISP Form G-001).
 
 ---
 
@@ -465,7 +465,7 @@ All Directors and officers submit annual Conflict of Interest Disclosure Form (P
 
 All Directors, officers, and staff shall:
 
-- Act in the best interest of PISPAC SK and its members
+- Act in the best interest of SKISP and its members
 - Comply with all applicable laws and regulations
 - Maintain confidentiality of member and corporate information
 - Treat all members fairly regardless of tier
@@ -661,7 +661,7 @@ General Membership Vote
 2. Establish all five standing committees within 30 days of Board formation
 3. Conduct Director orientation within 15 days of election
 4. Implement Conflict of Interest Disclosure Forms at first Board meeting
-5. Deploy governance document management in PISPAC SK Portal (Year 1)
+5. Deploy governance document management in SKISP Portal (Year 1)
 6. Engage external CPA as Audit & Finance Committee advisor
 7. Schedule annual governance self-assessment starting Year 2
 
@@ -701,13 +701,13 @@ General Membership Vote
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-OPS-025 | HR Manual |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-REG-016 | Risk Management |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-OPS-025 | HR Manual |
 
 ### External References
 
@@ -720,10 +720,10 @@ General Membership Vote
 
 ## Appendices
 
-### Appendix A — Conflict of Interest Disclosure Form (PISPAC Form G-001)
+### Appendix A — Conflict of Interest Disclosure Form (SKISP Form G-001)
 
 ```
-PISPAC SK CONFLICT OF INTEREST DISCLOSURE FORM
+SKISP CONFLICT OF INTEREST DISCLOSURE FORM
 Annual Filing — Confidential
 
 Name: ___________________________________
@@ -731,19 +731,19 @@ Position: ☐ Director  ☐ Officer  ☐ Committee Member
 Member Organization (if applicable): ____
 
 1. Do you have any financial interest in a vendor,
-   contractor, or competitor of PISPAC SK?
+   contractor, or competitor of SKISP?
    ☐ No  ☐ Yes — Describe: ________________
 
 2. Do any family members have financial interest in
-   entities doing business with PISPAC SK?
+   entities doing business with SKISP?
    ☐ No  ☐ Yes — Describe: ________________
 
 3. Do you serve on the board of any entity that may
-   conflict with PISPAC SK interests?
+   conflict with SKISP interests?
    ☐ No  ☐ Yes — Describe: ________________
 
 4. Have you received any gifts or favors exceeding
-   PHP 5,000 from PISPAC SK vendors in the past year?
+   PHP 5,000 from SKISP vendors in the past year?
    ☐ No  ☐ Yes — Describe: ________________
 
 I certify this disclosure is complete and accurate.
@@ -768,7 +768,7 @@ Signature: _______________ Date: __________
 ### Appendix C — Board Meeting Agenda Template
 
 ```
-PISPAC SK BOARD OF DIRECTORS — MEETING AGENDA
+SKISP BOARD OF DIRECTORS — MEETING AGENDA
 Date: ___________  Time: ___________
 Location: _________________________
 
@@ -827,8 +827,8 @@ Location: _________________________
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Founding Committee | Initial release |
+| 1.0 | [Date] | SKISP Founding Committee | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

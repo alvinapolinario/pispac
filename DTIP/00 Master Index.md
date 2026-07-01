@@ -146,7 +146,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 
 - [ ] All document owners assigned in Tracking Register
 - [ ] NTC pre-consultation completed
-- [ ] Cross-reference to parent PISPAC framework completed
+- [ ] Cross-reference to parent SKISP framework completed
 - [ ] Final submission package indexed
 
 ---

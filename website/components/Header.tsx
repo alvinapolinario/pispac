@@ -28,7 +28,7 @@ export function Header({
           </div>
           <div className="hidden sm:block">
             <p className="text-sm font-bold text-slate-900 dark:text-white">{SITE_NAME}</p>
-            <p className="text-xs text-slate-500">PISPAC Sultan Kudarat</p>
+            <p className="text-xs text-slate-500">SKISP</p>
           </div>
         </Link>
 

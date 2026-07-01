@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **detailed SEC registration checklist** for incorporating a **Provincial Internet Service Providers Alliance Corporation** (e.g., **PISPAC SK**) as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)** — as the **legal prerequisite** to **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**.
+Provide a **detailed SEC registration checklist** for incorporating a **Sultan Kudarat Internet Service Providers Inc.** (e.g., **SKISP**) as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)** — as the **legal prerequisite** to **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**.
 
 This checklist covers **pre-filing preparation**, **incorporator requirements**, **SEC eSPARC** online registration steps, **post-registration organizational actions**, and **initial GIS filing**. Cross-reference: **DTIP-BR-002** (Articles), **DTIP-BR-003** (By-Laws), **DTIP-BR-004** (GIS Guide), **DTIP-BR-005** (BIR).
 
@@ -43,8 +43,8 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 
 | Field | Value |
 |-------|-------|
-| **Target corporation** | Provincial Internet Service Providers Alliance Corporation of [Province] |
-| **Example** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK) |
+| **Target corporation** | Sultan Kudarat Internet Service Providers Inc. of [Province] |
+| **Example** | Sultan Kudarat Internet Service Providers Inc. (SKISP) |
 | **Corporation type** | **Non-stock, non-profit** *(recommended for membership alliance)* |
 | **Legal basis** | RA 11232 — Revised Corporation Code |
 | **Registration portal** | **SEC eSPARC** (Electronic System for Processing Applications for Registration of Companies) |
@@ -80,7 +80,7 @@ PHASE E — DTIP READINESS
 
 | # | Task | Owner | Status | Notes |
 |---|------|-------|--------|-------|
-| A-01 | Propose primary corporate name (province-specific) | Founding Committee | ☐ | e.g., PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT |
+| A-01 | Propose primary corporate name (province-specific) | Founding Committee | ☐ | e.g., SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC. |
 | A-02 | Prepare 2–3 alternate names | Founding Committee | ☐ | In case of conflict |
 | A-03 | Verify name availability via SEC Name Verification Search | Corporate Secretary | ☐ | [sec.gov.ph](https://www.sec.gov.ph) |
 | A-04 | Reserve name through eSPARC *(if reservation required)* | Corporate Secretary | ☐ | Note reservation expiry date: ______ |
@@ -95,12 +95,12 @@ PHASE E — DTIP READINESS
 
 ### 2.2 Corporation Type Decision
 
-| Type | Use for PISPAC model? | Incorporators (RA 11232) | Capital |
+| Type | Use for SKISP model? | Incorporators (RA 11232) | Capital |
 |------|----------------------|--------------------------|---------|
 | **Non-stock, non-profit** | **✔ Recommended** | Minimum **5** | Membership fees / contributions |
 | Stock corporation | Optional (investor model) | Minimum **2**, max **15** | Subscribed capital stock |
 
-> **✔ Corporate Policy:** PISPAC SK is modeled as **non-stock** — members are Provincial Operating Partners, not shareholders. If stock structure is chosen, revise Articles, GIS, and tax model with counsel.
+> **✔ Corporate Policy:** SKISP is modeled as **non-stock** — members are Provincial Operating Partners, not shareholders. If stock structure is chosen, revise Articles, GIS, and tax model with counsel.
 
 ### 2.3 Incorporator Requirements
 
@@ -471,7 +471,7 @@ Ensure GIS matches documents NTC may cross-check:
 - **eSPARC** is used for **new corporation registration**; **SEC Express / eSPAC** is typically used for **post-registration filings** including GIS — portal names change; verify on [sec.gov.ph](https://www.sec.gov.ph).
 - Incorporators are **not** the same as **members** long-term — founding operators may admit additional POPs as members after incorporation.
 - For **stock corporation** alternative path, replace membership affidavits with **Treasurer's Certificate** and stock subscription schedules; revise GIS accordingly.
-- Cross-reference parent **12 Legal Compliance (PISPAC-REG-012)** for ongoing SEC calendar after initial registration.
+- Cross-reference parent **12 Legal Compliance (SKISP-REG-012)** for ongoing SEC calendar after initial registration.
 
 ---
 

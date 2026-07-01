@@ -1,8 +1,8 @@
-﻿# PISPAC Sultan Kudarat Business Proposal
+# SKISP Business Proposal
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-002 |
+| Document ID | SKISP-GOV-002 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Founding Committee | | |
+| Prepared By | SKISP Founding Committee | | |
 | Reviewed By | Board of Directors (Designate) | | |
 | Approved By | President (Designate) | | |
 
@@ -23,11 +23,11 @@
 
 ## Executive Summary
 
-This Business Proposal presents the strategic, operational, financial, and regulatory case for establishing the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**) in **Sultan Kudarat**, Philippines.
+This Business Proposal presents the strategic, operational, financial, and regulatory case for establishing the **Sultan Kudarat Internet Service Providers Inc.** (SKISP) in **Sultan Kudarat**, Philippines.
 
 **Sultan Kudarat** currently hosts an estimated **20–50 independent Internet operators** serving between 10 and more than 2,000 subscribers each. These community operators have expanded connectivity into underserved areas but face systemic challenges: incomplete regulatory compliance, inconsistent technical standards, limited purchasing power, and inability to afford professional legal, accounting, NOC, and cybersecurity services.
 
-PISPAC SK proposes a **unified alliance corporation** that:
+SKISP proposes a **unified alliance corporation** that:
 
 1. Pursues **DTIP registration** and coordinates regulatory compliance for the alliance
 2. Operates **shared professional services** (NOC, engineering, accounting, legal, procurement, training, cybersecurity)
@@ -43,7 +43,7 @@ The alliance model reduces per-operator compliance and operational costs by an e
 
 ## Objectives
 
-1. Present a compelling case for operator unity under PISPAC SK
+1. Present a compelling case for operator unity under SKISP
 2. Define the alliance business model, organizational structure, and shared services
 3. Propose a sustainable financial model with sample computations
 4. Outline regulatory compliance responsibilities and pathways
@@ -55,7 +55,7 @@ The alliance model reduces per-operator compliance and operational costs by an e
 
 ## Scope
 
-This proposal covers the formation, governance, operations, finance, and growth strategy of PISPAC SK. It references but does not duplicate detailed policies in subsequent documents:
+This proposal covers the formation, governance, operations, finance, and growth strategy of SKISP. It references but does not duplicate detailed policies in subsequent documents:
 
 | Area | Primary Reference Document |
 |------|---------------------------|
@@ -121,7 +121,7 @@ The Philippine government has increasingly emphasized **legal compliance**, **qu
 
 **✔ Legal Requirement (Subject to Validation):** Operators providing data transmission services should confirm their registration obligations with NTC and DICT.
 
-**✔ Business Recommendation:** Rather than 30 operators each navigating compliance independently, PISPAC SK provides a coordinated, cost-effective pathway.
+**✔ Business Recommendation:** Rather than 30 operators each navigating compliance independently, SKISP provides a coordinated, cost-effective pathway.
 
 ---
 
@@ -129,11 +129,11 @@ The Philippine government has increasingly emphasized **legal compliance**, **qu
 
 ### 2.1 Vision
 
-**To make Sultan Kudarat the model province for community-driven, legally compliant, and technically excellent Internet service — where every resident has access to reliable connectivity delivered by professional local operators united under PISPAC SK.**
+**To make Sultan Kudarat the model province for community-driven, legally compliant, and technically excellent Internet service — where every resident has access to reliable connectivity delivered by professional local operators united under SKISP.**
 
 ### 2.2 Mission
 
-PISPAC SK transforms community Internet operators into legally compliant, technically excellent, and professionally managed service providers by providing shared governance, regulatory compliance, engineering standards, operational support, and continuous improvement — while preserving local ownership and community service.
+SKISP transforms community Internet operators into legally compliant, technically excellent, and professionally managed service providers by providing shared governance, regulatory compliance, engineering standards, operational support, and continuous improvement — while preserving local ownership and community service.
 
 ### 2.3 Core Values
 
@@ -213,7 +213,7 @@ PISPAC SK transforms community Internet operators into legally compliant, techni
 | **Cybersecurity Team** | Security policies; monitoring; incident response |
 | **Administrative Staff** | HR; admin; communications; portal management |
 
-Detailed governance in **05 Governance Framework (PISPAC-GOV-005)**.
+Detailed governance in **05 Governance Framework (SKISP-GOV-005)**.
 
 ---
 
@@ -232,7 +232,7 @@ Detailed governance in **05 Governance Framework (PISPAC-GOV-005)**.
 
 ### 4.2 Voting Rights
 
-PISPAC SK adopts a **weighted voting model** to balance representation:
+SKISP adopts a **weighted voting model** to balance representation:
 
 | Tier | Vote Units per Member |
 |------|----------------------|
@@ -245,7 +245,7 @@ PISPAC SK adopts a **weighted voting model** to balance representation:
 
 ### 4.3 Member Responsibilities
 
-- Comply with all PISPAC SK policies, standards, and Member Agreement terms
+- Comply with all SKISP policies, standards, and Member Agreement terms
 - Maintain assigned service area boundaries (no poaching)
 - Submit to annual compliance audits
 - Pay membership fees and shared service charges on time
@@ -253,7 +253,7 @@ PISPAC SK adopts a **weighted voting model** to balance representation:
 - Participate in training and certification programs
 - Report subscriber counts and network changes quarterly
 
-Full policy in **04 Membership Policy (PISPAC-GOV-004)**.
+Full policy in **04 Membership Policy (SKISP-GOV-004)**.
 
 ---
 
@@ -261,9 +261,9 @@ Full policy in **04 Membership Policy (PISPAC-GOV-004)**.
 
 ### 5.1 Operating Model
 
-Each Provincial Operating Partner (POP) operates as an **independent local ISP** within the PISPAC SK governance framework:
+Each Provincial Operating Partner (POP) operates as an **independent local ISP** within the SKISP governance framework:
 
-| Function | POP Responsibility | PISPAC SK Responsibility |
+| Function | POP Responsibility | SKISP Responsibility |
 |----------|-------------------|------------------------|
 | Subscriber management | ✔ Local | Oversight via compliance |
 | Billing and collections | ✔ Local | Accounting standards |
@@ -271,10 +271,10 @@ Each Provincial Operating Partner (POP) operates as an **independent local ISP**
 | Installations | ✔ Local | Engineering standards |
 | Network operations | ✔ Local | NOC monitoring; audit |
 | Regulatory registration | Shared/coordinated | Compliance Office lead |
-| Engineering documentation | ✔ Local (PISPAC SK templates) | Review and audit |
-| Procurement | Optional via PISPAC SK | Bulk purchasing program |
+| Engineering documentation | ✔ Local (SKISP templates) | Review and audit |
+| Procurement | Optional via SKISP | Bulk purchasing program |
 | Training | ✔ Staff participation | Training Center delivery |
-| Branding | ✔ Local with PISPAC SK co-brand | Brand guidelines |
+| Branding | ✔ Local with SKISP co-brand | Brand guidelines |
 
 ### 5.2 Service Area Assignment
 
@@ -282,7 +282,7 @@ Each Provincial Operating Partner (POP) operates as an **independent local ISP**
 
 ### 5.3 Practical Example
 
-*BarangayNet (Tier II, 180 subscribers) serves three barangays in [Municipality]. BarangayNet handles all local installs, billing via GCash and cash, and L1 support. PISPAC SK NOC monitors BarangayNet's core router and OLT, escalates fiber cuts, and provides engineering review for new tower deployments. BarangayNet purchases ONU units through PISPAC SK procurement at 22% below retail and displays the PISPAC SK Certified Partner logo.*
+*BarangayNet (Tier II, 180 subscribers) serves three barangays in [Municipality]. BarangayNet handles all local installs, billing via GCash and cash, and L1 support. SKISP NOC monitors BarangayNet's core router and OLT, escalates fiber cuts, and provides engineering review for new tower deployments. BarangayNet purchases ONU units through SKISP procurement at 22% below retail and displays the SKISP Certified Partner logo.*
 
 ---
 
@@ -290,7 +290,7 @@ Each Provincial Operating Partner (POP) operates as an **independent local ISP**
 
 ### 6.1 NOC Design
 
-PISPAC SK operates a **centralized Provincial NOC** providing shared monitoring and incident management for all member networks.
+SKISP operates a **centralized Provincial NOC** providing shared monitoring and incident management for all member networks.
 
 | Function | Description |
 |----------|-------------|
@@ -311,7 +311,7 @@ PISPAC SK operates a **centralized Provincial NOC** providing shared monitoring 
 | Phase 2 | Automated SNMP; 16/7 coverage; alerting | Year 2 |
 | Phase 3 | Full 24/7; integrated dashboards; GIS overlay | Year 3 |
 
-Detailed in **14 NOC Operations (PISPAC-TEC-014)**.
+Detailed in **14 NOC Operations (SKISP-TEC-014)**.
 
 ---
 
@@ -347,7 +347,7 @@ The **Provincial Network Compliance Officer (PNCO)** leads the annual audit prog
 | **Bronze** | 70–79 | Improvement plan required; enhanced monitoring |
 | **Improvement Required** | Below 70 | Restricted privileges; mandatory remediation; Board review |
 
-Detailed in **10 Network Audit Manual (PISPAC-TEC-010)** and **22 Quality Assurance (PISPAC-TEC-022)**.
+Detailed in **10 Network Audit Manual (SKISP-TEC-010)** and **22 Quality Assurance (SKISP-TEC-022)**.
 
 ---
 
@@ -384,14 +384,14 @@ Detailed in **10 Network Audit Manual (PISPAC-TEC-010)** and **22 Quality Assura
 ### 9.2 Procurement Process
 
 ```
-Member Request → PISPAC SK Procurement Office → Vendor Quote →
+Member Request → SKISP Procurement Office → Vendor Quote →
 Bulk Order Aggregation → Board/COO Approval → Delivery →
 Member Billing at Cost + Admin Fee
 ```
 
 **✔ Corporate Policy:** Platinum and Gold members receive priority allocation during supply shortages.
 
-Detailed in **15 Procurement Policy (PISPAC-OPS-015)** and **27 Procurement Standards (PISPAC-OPS-027)**.
+Detailed in **15 Procurement Policy (SKISP-OPS-015)** and **27 Procurement Standards (SKISP-OPS-027)**.
 
 ---
 
@@ -399,11 +399,11 @@ Detailed in **15 Procurement Policy (PISPAC-OPS-015)** and **27 Procurement Stan
 
 ### 10.1 Collective Negotiation Model
 
-**✔ Business Recommendation:** PISPAC SK may negotiate collectively with upstream providers, IP transit carriers, and content delivery networks on behalf of members, subject to applicable commercial contracts and regulatory requirements.
+**✔ Business Recommendation:** SKISP may negotiate collectively with upstream providers, IP transit carriers, and content delivery networks on behalf of members, subject to applicable commercial contracts and regulatory requirements.
 
 ### 10.2 Important Limitations
 
-**✔ Legal Requirement (Subject to Validation):** Members do not automatically share bandwidth authorizations or NTC permits. Each member's authorization scope must be confirmed with NTC and legal counsel. PISPAC SK may facilitate procurement of transit capacity but cannot substitute for individual regulatory authorizations where required.
+**✔ Legal Requirement (Subject to Validation):** Members do not automatically share bandwidth authorizations or NTC permits. Each member's authorization scope must be confirmed with NTC and legal counsel. SKISP may facilitate procurement of transit capacity but cannot substitute for individual regulatory authorizations where required.
 
 ### 10.3 Transit Benefits
 
@@ -466,7 +466,7 @@ Detailed in **15 Procurement Policy (PISPAC-OPS-015)** and **27 Procurement Stan
 
 **Scenario: Tier II operator, 200 subscribers, PHP 699/month ARPU**
 
-| Cost Item | Independent (PHP/year) | With PISPAC SK (PHP/year) | Savings |
+| Cost Item | Independent (PHP/year) | With SKISP (PHP/year) | Savings |
 |-----------|----------------------|----------------------|---------|
 | Legal/compliance | 120,000 | 30,000 (shared) | 75% |
 | Accounting/CPA | 80,000 | 24,000 (shared) | 70% |
@@ -476,7 +476,7 @@ Detailed in **15 Procurement Policy (PISPAC-OPS-015)** and **27 Procurement Stan
 | Training | 20,000 | 10,000 (included) | 50% |
 | **Total** | **830,000** | **499,000 + membership** | **~40%** |
 
-Detailed policies in **11 Finance and Accounting (PISPAC-FIN-011)**.
+Detailed policies in **11 Finance and Accounting (SKISP-FIN-011)**.
 
 ---
 
@@ -484,17 +484,17 @@ Detailed policies in **11 Finance and Accounting (PISPAC-FIN-011)**.
 
 ### 12.1 Corporate Registration
 
-**✔ Legal Requirement (Subject to Validation):** PISPAC SK shall register with the Securities and Exchange Commission (SEC) as a non-stock corporation and obtain necessary BIR registration (TIN, books of accounts, receipt/invoicing authority).
+**✔ Legal Requirement (Subject to Validation):** SKISP shall register with the Securities and Exchange Commission (SEC) as a non-stock corporation and obtain necessary BIR registration (TIN, books of accounts, receipt/invoicing authority).
 
 ### 12.2 Tax Considerations
 
 | Tax Type | Corporate Responsibility | Member Responsibility |
 |----------|-------------------------|----------------------|
-| Corporate Income Tax | PISPAC SK corporate income | Each POP's own income tax |
-| VAT | PISPAC SK VAT on shared services rendered | Each POP's VAT on subscriber revenue |
+| Corporate Income Tax | SKISP corporate income | Each POP's own income tax |
+| VAT | SKISP VAT on shared services rendered | Each POP's VAT on subscriber revenue |
 | Withholding Tax | WHT on payments to vendors, employees | WHT on POP transactions |
-| Local Business Tax | PISPAC SK municipal business tax | Each POP's local business tax |
-| Annual Audit | PISPAC SK financial audit | Each POP's own audit (if required) |
+| Local Business Tax | SKISP municipal business tax | Each POP's local business tax |
+| Annual Audit | SKISP financial audit | Each POP's own audit (if required) |
 
 ### 12.3 Financial Controls
 
@@ -512,7 +512,7 @@ Detailed policies in **11 Finance and Accounting (PISPAC-FIN-011)**.
 
 ### 13.1 Compliance Responsibility Matrix
 
-| Requirement | PISPAC SK (Corporate) | POP (Member) | Validation Required |
+| Requirement | SKISP (Corporate) | POP (Member) | Validation Required |
 |-------------|-------------------|-------------|---------------------|
 | SEC registration | ✔ Lead | — | SEC |
 | DTIP registration | ✔ Lead application | Support documentation | NTC, DICT |
@@ -533,7 +533,7 @@ Detailed policies in **11 Finance and Accounting (PISPAC-FIN-011)**.
 4. **Month 10–12:** NTC review, inspection, and response
 5. **Month 13–18:** Registration approval; member onboarding under compliance framework
 
-Detailed in **07 DTIP Compliance Manual (PISPAC-REG-007)** and **12 Legal Compliance (PISPAC-REG-012)**.
+Detailed in **07 DTIP Compliance Manual (SKISP-REG-007)** and **12 Legal Compliance (SKISP-REG-012)**.
 
 ---
 
@@ -549,7 +549,7 @@ Detailed in **07 DTIP Compliance Manual (PISPAC-REG-007)** and **12 Legal Compli
 | **Procurement** | Bulk pricing; vendor management; inventory |
 | **Legal** | Contract templates; regulatory advice |
 | **Accounting** | Bookkeeping support; tax compliance |
-| **Marketing** | PISPAC SK brand; directory; co-marketing |
+| **Marketing** | SKISP brand; directory; co-marketing |
 | **Government** | Unified representation before NTC, DICT, LGU |
 | **Financing** | Compliance documentation for bank loan applications |
 | **Cybersecurity** | Shared policies; incident response; training |
@@ -574,7 +574,7 @@ Detailed in **07 DTIP Compliance Manual (PISPAC-REG-007)** and **12 Legal Compli
 | R11 | Competition from national telcos | Medium | Medium | Quality differentiation; local service advantage |
 | R12 | NOC infrastructure failure | Low | High | Redundant systems; DR plan; cloud backup |
 
-Full register in **16 Risk Management (PISPAC-REG-016)**.
+Full register in **16 Risk Management (SKISP-REG-016)**.
 
 ---
 
@@ -588,17 +588,17 @@ Full register in **16 Risk Management (PISPAC-REG-016)**.
 | **Year 4: Expansion** | Grow the ecosystem | Digital portal suite; GIS mapping; tower database; asset management; new member onboarding; peering/transit optimization |
 | **Year 5: Leadership** | Provincial digital benchmark | 30+ members; 85%+ average compliance score; AI assistant; automation platform; replication model published; national recognition |
 
-Detailed in **19 Five-Year Strategic Plan (PISPAC-OPS-019)** and **30 Digital Transformation Roadmap (PISPAC-OPS-030)**.
+Detailed in **19 Five-Year Strategic Plan (SKISP-OPS-019)** and **30 Digital Transformation Roadmap (SKISP-OPS-030)**.
 
 ---
 
 ## Section 17 — Digital Ecosystem Vision
 
-PISPAC SK will develop an integrated digital platform:
+SKISP will develop an integrated digital platform:
 
 | Portal | Function |
 |--------|----------|
-| PISPAC SK Portal | Central hub for all services |
+| SKISP Portal | Central hub for all services |
 | Member Dashboard | Compliance status; billing; tickets |
 | Compliance Dashboard | Audit results; scores; remediation tracking |
 | NOC Dashboard | Real-time network monitoring |
@@ -666,7 +666,7 @@ Formation governance follows interim rules until formal By-Laws are adopted:
 - Interim Board serves until first annual meeting (maximum 12 months)
 - All founding documents subject to legal counsel review before adoption
 
-Full framework in **05 Governance Framework (PISPAC-GOV-005)**.
+Full framework in **05 Governance Framework (SKISP-GOV-005)**.
 
 ---
 
@@ -737,14 +737,14 @@ NOC Integration → Full Membership Activation
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-OPS-019 | Five-Year Strategic Plan |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-OPS-019 | Five-Year Strategic Plan |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
 
 ---
 
@@ -753,7 +753,7 @@ NOC Integration → Full Membership Activation
 ### Appendix A — Founding Member Expression of Interest Template
 
 ```
-Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**)
+Sultan Kudarat Internet Service Providers Inc. (SKISP)
 Expression of Interest — Founding Membership
 
 Operator Name: ___________________________
@@ -765,7 +765,7 @@ Service Area (Barangays/Municipalities): ____
 Technology (Fiber/Wireless/Hybrid): _________
 Tier Classification: I / II / III / IV
 
-I express interest in joining PISPAC SK as a founding member and agree
+I express interest in joining SKISP as a founding member and agree
 to participate in the Founding Assembly.
 
 Signature: _______________ Date: ___________
@@ -802,13 +802,13 @@ Impact ↑
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Founding Committee | Initial release |
+| 1.0 | [Date] | SKISP Founding Committee | Initial release |
 
 ---
 
 ## Conclusion
 
-The formation of PISPAC SK represents a transformative opportunity for **Sultan Kudarat**'s community Internet operators. By uniting under one professionally managed corporation, operators can achieve regulatory compliance, technical excellence, and operational sustainability — while retaining the local ownership and community focus that makes them effective.
+The formation of SKISP represents a transformative opportunity for **Sultan Kudarat**'s community Internet operators. By uniting under one professionally managed corporation, operators can achieve regulatory compliance, technical excellence, and operational sustainability — while retaining the local ownership and community focus that makes them effective.
 
 This is not merely about obtaining DTIP registration. It is about building a **provincial digital ecosystem** that strengthens community Internet providers, improves service quality for subscribers, supports legal compliance, and contributes to the province's long-term digital transformation.
 
@@ -816,4 +816,4 @@ This is not merely about obtaining DTIP registration. It is about building a **p
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Unauthorized reproduction is prohibited.*
+*This document is part of the SKISP Operational Framework. Unauthorized reproduction is prohibited.*

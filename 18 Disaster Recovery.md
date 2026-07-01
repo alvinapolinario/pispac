@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Disaster Recovery Plan
+# SKISP Disaster Recovery Plan
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-018 |
+| Document ID | SKISP-REG-018 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,15 +23,15 @@
 
 ## Executive Summary
 
-This **Disaster Recovery (DR) Plan** defines recovery strategies, procedures, and targets for **PISPAC SK** shared services (NOC, portal, compliance systems, corporate IT) and provides **recovery templates** for Provincial Operating Partner networks following disruptive events in **Sultan Kudarat**.
+This **Disaster Recovery (DR) Plan** defines recovery strategies, procedures, and targets for **SKISP** shared services (NOC, portal, compliance systems, corporate IT) and provides **recovery templates** for Provincial Operating Partner networks following disruptive events in **Sultan Kudarat**.
 
-DR integrates with **24 Business Continuity Plan (PISPAC-REG-024)**, **17 Cybersecurity**, and **16 Risk Management** — supporting Compliance Score **Business Continuity** category (5% weight).
+DR integrates with **24 Business Continuity Plan (SKISP-REG-024)**, **17 Cybersecurity**, and **16 Risk Management** — supporting Compliance Score **Business Continuity** category (5% weight).
 
 ---
 
 ## Objectives
 
-1. Define RTO/RPO targets for PISPAC SK critical systems
+1. Define RTO/RPO targets for SKISP critical systems
 2. Establish disaster classification and activation criteria
 3. Document recovery procedures for NOC, portal, and data
 4. Provide member DR guidance for local network recovery
@@ -44,7 +44,7 @@ DR integrates with **24 Business Continuity Plan (PISPAC-REG-024)**, **17 Cybers
 
 ### In Scope
 
-- PISPAC SK NOC facility and monitoring platform
+- SKISP NOC facility and monitoring platform
 - Member Portal and compliance repository
 - Corporate office IT and communications
 - Backup and recovery infrastructure
@@ -83,7 +83,7 @@ DR integrates with **24 Business Continuity Plan (PISPAC-REG-024)**, **17 Cybers
 
 ---
 
-### Policy 2 — Recovery Targets (PISPAC SK Corporate)
+### Policy 2 — Recovery Targets (SKISP Corporate)
 
 | System | Priority | RTO | RPO | Tier |
 |--------|----------|-----|-----|------|
@@ -229,7 +229,7 @@ DR integrates with **24 Business Continuity Plan (PISPAC-REG-024)**, **17 Cybers
 
 ### Policy 8 — Member DR Guidance
 
-**✔ Corporate Policy:** PISPAC SK provides templates; Members execute local recovery.
+**✔ Corporate Policy:** SKISP provides templates; Members execute local recovery.
 
 #### 8.1 Member Minimum DR Requirements (Audit)
 
@@ -242,7 +242,7 @@ DR integrates with **24 Business Continuity Plan (PISPAC-REG-024)**, **17 Cybers
 | Emergency contacts | Posted; shared with NOC |
 | RTO self-declaration | Target documented (recommended: <24 hr core) |
 
-#### 8.2 PISPAC SK Support During Member Disaster
+#### 8.2 SKISP Support During Member Disaster
 
 | Support | Description |
 |---------|----------|
@@ -389,12 +389,12 @@ Failback → Post-Recovery Review → Update Plans
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-024 | Business Continuity Plan |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-OPS-021 | Service Level Agreement |
+| SKISP-REG-024 | Business Continuity Plan |
+| SKISP-REG-016 | Risk Management |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-OPS-021 | Service Level Agreement |
 
 ---
 
@@ -432,7 +432,7 @@ Approved by COO: _______________
 
 | Service | Contact |
 |---------|---------|
-| PISPAC SK DR Hotline | [TBD] |
+| SKISP DR Hotline | [TBD] |
 | NOC Manager | [TBD] |
 | CTO | [TBD] |
 | President | [TBD] |
@@ -447,4 +447,4 @@ Approved by COO: _______________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

@@ -44,7 +44,7 @@ Template for 3–5 year revenue projections.
 
 ## Notes
 
-- Align with main PISPAC SK framework documents in parent repository where applicable.
+- Align with main SKISP framework documents in parent repository where applicable.
 - Validate all regulatory language with NTC, SEC, BIR, NPC, and qualified counsel before submission.
 
 ---

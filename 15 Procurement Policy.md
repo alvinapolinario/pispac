@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Procurement Policy
+# SKISP Procurement Policy
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-015 |
+| Document ID | SKISP-OPS-015 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Procurement Policy** establishes the **Centralized Procurement Program** for **PISPAC SK** — enabling Provincial Operating Partners in **Sultan Kudarat** to purchase equipment and materials at bulk pricing through alliance-negotiated vendor contracts.
+This **Procurement Policy** establishes the **Centralized Procurement Program** for **SKISP** — enabling Provincial Operating Partners in **Sultan Kudarat** to purchase equipment and materials at bulk pricing through alliance-negotiated vendor contracts.
 
 Estimated member savings: **15–30%** vs. individual retail purchasing. Technical specifications: **27 Procurement Standards**.
 
@@ -43,7 +43,7 @@ Estimated member savings: **15–30%** vs. individual retail purchasing. Technic
 ## Scope
 
 - Telecom/ISP equipment and materials for member networks
-- Corporate office procurement for PISPAC SK
+- Corporate office procurement for SKISP
 - Excludes member non-network purchases (vehicles, office furniture unrelated to ISP)
 
 ---
@@ -134,7 +134,7 @@ Quarterly scorecard: price, delivery, defect rate, support.
 4. Quote confirmation to member (3 BD per **21 SLA**)
 5. Member confirms and pays (prepay or credit terms if approved)
 6. PO issued to vendor
-7. Delivery to PISPAC SK hub or direct ship (policy below)
+7. Delivery to SKISP hub or direct ship (policy below)
 8. Member invoiced at cost + admin fee
 ```
 
@@ -168,7 +168,7 @@ No hidden markup beyond published admin fee.
 
 | Model | Use |
 |-------|-----|
-| **Hub delivery** | PISPAC SK office; member pickup |
+| **Hub delivery** | SKISP office; member pickup |
 | **Direct ship** | Large members; CTO-approved |
 | **Provincial run** | Scheduled delivery route Year 2+ |
 
@@ -186,7 +186,7 @@ Member signs delivery receipt; inspect within 48 hours; report defects immediate
 
 ### Policy 9 — Corporate Procurement
 
-PISPAC SK internal purchases follow same thresholds; NOC/office equipment via CFO.
+SKISP internal purchases follow same thresholds; NOC/office equipment via CFO.
 
 ---
 
@@ -296,17 +296,17 @@ Receive → QC sample → Notify pickup/ship → Invoice
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-027 | Procurement Standards |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-GOV-004 | Membership Policy |
+| SKISP-OPS-027 | Procurement Standards |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-GOV-004 | Membership Policy |
 
 ---
 
 ## Appendices
 
-### Appendix A — Order Form (PISPAC Form PR-001)
+### Appendix A — Order Form (SKISP Form PR-001)
 
 ```
 Member: _______________ Order Date: _______
@@ -325,4 +325,4 @@ Payment: ☐ Transfer ref# _______
 
 ---
 
-*Part of PISPAC SK Operational Framework.*
+*Part of SKISP Operational Framework.*

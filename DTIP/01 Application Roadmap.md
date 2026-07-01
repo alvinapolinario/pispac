@@ -88,7 +88,7 @@ Provide a phased roadmap for preparing and submitting **Data Transmission Indust
 |----------|--------|
 | DTIP certificate and conditions | Corporate records |
 | Renewal calendar | Compliance calendar |
-| Align with parent PISPAC framework | Operational manuals live |
+| Align with parent SKISP framework | Operational manuals live |
 
 ### Critical Path
 

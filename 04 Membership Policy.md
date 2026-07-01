@@ -1,8 +1,8 @@
-﻿# PISPAC Sultan Kudarat Membership Policy
+# SKISP Membership Policy
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-004 |
+| Document ID | SKISP-GOV-004 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Founding Committee | | |
+| Prepared By | SKISP Founding Committee | | |
 | Reviewed By | Membership Committee | | |
 | Approved By | Board of Directors | | |
 
@@ -23,11 +23,11 @@
 
 ## Executive Summary
 
-This Membership Policy defines the rules governing admission, classification, rights, obligations, fees, service area assignment, compliance requirements, and exit procedures for all Provincial Operating Partners (POPs) of PISPAC SK.
+This Membership Policy defines the rules governing admission, classification, rights, obligations, fees, service area assignment, compliance requirements, and exit procedures for all Provincial Operating Partners (POPs) of SKISP.
 
-PISPAC SK membership is open to independent Internet service operators in **Sultan Kudarat** who meet qualification criteria, accept the Member Agreement, comply with alliance standards, and maintain good standing. Members are classified into four tiers based on subscriber count, with corresponding fee schedules, voting weights, and service entitlements.
+SKISP membership is open to independent Internet service operators in **Sultan Kudarat** who meet qualification criteria, accept the Member Agreement, comply with alliance standards, and maintain good standing. Members are classified into four tiers based on subscriber count, with corresponding fee schedules, voting weights, and service entitlements.
 
-This policy implements **Article V (Membership)** of the **03 Constitution and By-Laws (PISPAC-GOV-003)** and must be read together with **20 Member Agreement (PISPAC-OPS-020)**.
+This policy implements **Article V (Membership)** of the **03 Constitution and By-Laws (SKISP-GOV-003)** and must be read together with **20 Member Agreement (SKISP-OPS-020)**.
 
 ---
 
@@ -47,9 +47,9 @@ This policy implements **Article V (Membership)** of the **03 Constitution and B
 
 This policy applies to:
 
-- All current and prospective PISPAC SK members
+- All current and prospective SKISP members
 - The Membership Committee and Board of Directors
-- All PISPAC SK departments interacting with members (NOC, Engineering, Accounting, Compliance, Training)
+- All SKISP departments interacting with members (NOC, Engineering, Accounting, Compliance, Training)
 
 This policy does not govern:
 
@@ -66,7 +66,7 @@ This policy does not govern:
 
 **1.1 Eligibility Criteria**
 
-To qualify for PISPAC SK membership, an applicant must:
+To qualify for SKISP membership, an applicant must:
 
 | # | Criterion | Verification Method |
 |---|-----------|-------------------|
@@ -74,8 +74,8 @@ To qualify for PISPAC SK membership, an applicant must:
 | 2 | Provide Internet connectivity in **Sultan Kudarat** or approved adjacent area | Service area map; site verification |
 | 3 | Maintain minimum 10 active paying subscribers | Subscriber list; billing records |
 | 4 | Deploy fiber, wireless, or hybrid network infrastructure | Network topology diagram |
-| 5 | Have no unresolved PISPAC SK suspension or termination history | Membership records |
-| 6 | Agree to all PISPAC SK policies and the Member Agreement | Signed agreement |
+| 5 | Have no unresolved SKISP suspension or termination history | Membership records |
+| 6 | Agree to all SKISP policies and the Member Agreement | Signed agreement |
 | 7 | Pass Membership Committee due diligence | Due diligence report |
 
 **1.2 Disqualification Grounds**
@@ -85,7 +85,7 @@ Applications may be denied for:
 - Fraudulent or misleading application information
 - Unresolved service area overlap with existing member (without agreement)
 - Active regulatory enforcement action preventing lawful operation *(subject to legal counsel guidance)*
-- History of termination from PISPAC SK for cause within the past three years
+- History of termination from SKISP for cause within the past three years
 - Failure to meet minimum technical capability standards
 
 **1.3 Founding Member Status**
@@ -145,7 +145,7 @@ Operators who join during the formation period (defined as within **six (6) mont
 | Legal consultation hours (6/year) | — | — | — | ✔ |
 | Accounting template/support | ✔ | ✔ | ✔ | ✔ |
 | Compliance audit (annual) | ✔ | ✔ | ✔ | ✔ |
-| PISPAC SK co-branding | ✔ | ✔ | ✔ | ✔ |
+| SKISP co-branding | ✔ | ✔ | ✔ | ✔ |
 | Board representation eligibility | ✔ | ✔ | ✔ | ✔ |
 | Vote units | 1 | 2 | 3 | 5 |
 
@@ -263,7 +263,7 @@ Members in good standing have the right to:
 | 7 | Portal access | Member Dashboard and service portals |
 | 8 | Dispute resolution | Access to Dispute Resolution Committee |
 | 9 | Information | Receive quarterly corporate reports and annual audit |
-| 10 | Branding | Use PISPAC SK co-brand per Branding Guidelines |
+| 10 | Branding | Use SKISP co-brand per Branding Guidelines |
 | 11 | Policy input | Submit policy proposals to Governance Committee |
 | 12 | Exit | Withdraw per exit procedures |
 
@@ -278,18 +278,18 @@ All members must:
 | 1 | Pay all fees on time | Per fee schedule |
 | 2 | Comply with technical standards | Per 06, 08, 28 |
 | 3 | Submit to annual compliance audit | Per 10 Network Audit Manual |
-| 4 | Maintain engineering documentation | PISPAC SK templates; updated quarterly |
+| 4 | Maintain engineering documentation | SKISP templates; updated quarterly |
 | 5 | Integrate with NOC monitoring | Per tier requirements |
 | 6 | Report subscriber counts quarterly | By 15th of Jan, Apr, Jul, Oct |
 | 7 | Report material network changes | Within 15 days of change |
 | 8 | Maintain service area boundaries | No unauthorized expansion |
 | 9 | Participate in mandatory training | Minimum 1 course per year per technical staff |
-| 10 | Display PISPAC SK branding | Per 26 Branding Guidelines |
+| 10 | Display SKISP branding | Per 26 Branding Guidelines |
 | 11 | Cooperate with compliance remediation | When score below 80 |
 | 12 | Maintain local customer support | L1 support during business hours minimum |
 | 13 | Follow SLA standards | Per 21 Service Level Agreement |
 | 14 | Protect subscriber data | Per 17 Cybersecurity |
-| 15 | Notify PISPAC SK of regulatory actions | Within 7 days of notice |
+| 15 | Notify SKISP of regulatory actions | Within 7 days of notice |
 
 ---
 
@@ -368,7 +368,7 @@ Probation (90 days) → Suspension → Termination
 | Step | Action | Timeline |
 |------|--------|----------|
 | 1 | Member submits written withdrawal notice | 90 days before intended exit |
-| 2 | PISPAC SK confirms outstanding obligations | Within 15 days |
+| 2 | SKISP confirms outstanding obligations | Within 15 days |
 | 3 | Member completes exit compliance audit | Within 60 days |
 | 4 | NOC de-integration | At exit date |
 | 5 | Service area status determined | Released, transferred, or Board-assigned |
@@ -383,15 +383,15 @@ Grounds for termination:
 - Compliance score below 70 for two consecutive cycles without approved plan
 - Fraud, misrepresentation, or criminal conduct
 - Material breach of Member Agreement after cure period
-- Conduct causing significant harm to PISPAC SK or other members
+- Conduct causing significant harm to SKISP or other members
 - Regulatory action making continued operation unlawful
 
 **10.3 Post-Exit Obligations**
 
 Departing members must:
 
-- Remove PISPAC SK branding within **30 days**
-- Return PISPAC SK-owned equipment (if any)
+- Remove SKISP branding within **30 days**
+- Return SKISP-owned equipment (if any)
 - Settle all outstanding fees
 - Transfer or release service area per Board direction
 - Maintain subscriber data confidentiality per Cybersecurity Policy
@@ -447,7 +447,7 @@ Founding/admission contributions are **non-refundable** except upon dissolution 
 ### Procedure 3 — Service Area Expansion
 
 ```
-1. Member submits PISPAC Form SA-001 (Expansion Request)
+1. Member submits SKISP Form SA-001 (Expansion Request)
 2. Membership Committee checks for overlap (15 business days)
 3. If clear: recommend Board approval
 4. If overlap: initiate mediation (30 business days)
@@ -570,24 +570,24 @@ Policy conflicts with the Constitution and By-Laws are resolved in favor of the 
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-GOV-026 | Branding Guidelines |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-MBR-029 | Training & Certification Program |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-GOV-026 | Branding Guidelines |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-MBR-029 | Training & Certification Program |
 
 ---
 
 ## Appendices
 
-### Appendix A — Application Form (PISPAC Form M-001)
+### Appendix A — Application Form (SKISP Form M-001)
 
 ```
-PISPAC SK MEMBERSHIP APPLICATION
+SKISP MEMBERSHIP APPLICATION
 
 Section A — Applicant Information
 Legal Name: ___________________________
@@ -618,7 +618,7 @@ Section C — Attachments Checklist
 ☐ Owner valid ID
 
 Section D — Declarations
-☐ I agree to comply with all PISPAC SK policies
+☐ I agree to comply with all SKISP policies
 ☐ I agree to the Member Agreement upon approval
 ☐ I confirm all information is accurate
 
@@ -653,8 +653,8 @@ Signature: _______________ Date: _________
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Founding Committee | Initial release |
+| 1.0 | [Date] | SKISP Founding Committee | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Branding Guidelines
+# SKISP Branding Guidelines
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-026 |
+| Document ID | SKISP-GOV-026 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Marketing / Admin Office | | |
+| Prepared By | SKISP Marketing / Admin Office | | |
 | Reviewed By | Board of Directors | | |
 | Approved By | President | | |
 
@@ -23,15 +23,15 @@
 
 ## Executive Summary
 
-These **Branding Guidelines** define the visual identity, naming conventions, co-branding rules, and usage standards for **PISPAC SK** (PISPAC Sultan Kudarat) and its **Certified Provincial Operating Partners**.
+These **Branding Guidelines** define the visual identity, naming conventions, co-branding rules, and usage standards for **SKISP** (SKISP) and its **Certified Provincial Operating Partners**.
 
-Consistent branding builds subscriber confidence, signals regulatory and technical compliance, and distinguishes alliance members from non-certified operators in Sultan Kudarat. All Members in Good Standing shall display approved co-branding per **20 Member Agreement (PISPAC-OPS-020)** and **04 Membership Policy (PISPAC-GOV-004)**.
+Consistent branding builds subscriber confidence, signals regulatory and technical compliance, and distinguishes alliance members from non-certified operators in Sultan Kudarat. All Members in Good Standing shall display approved co-branding per **20 Member Agreement (SKISP-OPS-020)** and **04 Membership Policy (SKISP-GOV-004)**.
 
 ---
 
 ## Objectives
 
-1. Establish unified visual identity for PISPAC SK corporate and member co-branding
+1. Establish unified visual identity for SKISP corporate and member co-branding
 2. Define logo usage, colors, typography, and naming conventions
 3. Specify co-branding requirements by membership tier and compliance rating
 4. Protect brand integrity and prevent unauthorized use
@@ -44,7 +44,7 @@ Consistent branding builds subscriber confidence, signals regulatory and technic
 
 ### In Scope
 
-- PISPAC SK corporate identity (logo, colors, stationery)
+- SKISP corporate identity (logo, colors, stationery)
 - Member co-branding (Certified Partner marks)
 - Compliance certification badges (Platinum, Gold, Silver, Bronze)
 - Digital assets (website, portal, social media)
@@ -54,7 +54,7 @@ Consistent branding builds subscriber confidence, signals regulatory and technic
 ### Out of Scope
 
 - Member proprietary local brand names (allowed as secondary/subordinate)
-- Non-member operators (no PISPAC SK marks permitted)
+- Non-member operators (no SKISP marks permitted)
 - National telco or vendor branding (separate vendor guidelines)
 
 ---
@@ -67,33 +67,33 @@ Consistent branding builds subscriber confidence, signals regulatory and technic
 
 | Level | Name | Usage |
 |-------|------|-------|
-| **Legal** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat | SEC documents, contracts, regulatory filings |
-| **Primary Brand** | PISPAC Sultan Kudarat | Public communications, marketing, signage |
-| **Short Form** | PISPAC SK | Internal documents, technical contexts, space-limited applications |
-| **Member Designation** | PISPAC SK Certified Partner | Member co-brand descriptor |
-| **Certification** | PISPAC SK [Platinum/Gold/Silver/Bronze] Certified | Compliance badge |
+| **Legal** | Sultan Kudarat Internet Service Providers Inc. | SEC documents, contracts, regulatory filings |
+| **Primary Brand** | SKISP | Public communications, marketing, signage |
+| **Short Form** | SKISP | Internal documents, technical contexts, space-limited applications |
+| **Member Designation** | SKISP Certified Partner | Member co-brand descriptor |
+| **Certification** | SKISP [Platinum/Gold/Silver/Bronze] Certified | Compliance badge |
 
 #### 1.2 Naming Rules
 
 **✔ Corporate Policy:**
 
-- First public mention: **PISPAC Sultan Kudarat** (PISPAC SK)
+- First public mention: **SKISP** (SKISP)
 - Do not abbreviate to "SK" alone in public materials (confusion with Sangguniang Kabataan)
-- Always capitalize: **PISPAC SK** — not "Pispac sk" or "pispac sk"
+- Always capitalize: **SKISP** — not "Pispac sk" or "pispac sk"
 - Tagline (optional): *"Connected. Compliant. Community."* or *"Sultan Kudarat's ISP Alliance"*
 
 #### 1.3 Co-Brand Relationship
 
 ```
 ┌─────────────────────────────────────┐
-│  [Member Local Logo]  +  [PISPAC SK   │
+│  [Member Local Logo]  +  [SKISP   │
 │       (Primary local)     Certified   │
 │                           Partner Mark]│
 └─────────────────────────────────────┘
-         "Powered by PISPAC Sultan Kudarat"
+         "Powered by SKISP"
 ```
 
-Member local brand remains **primary** for subscriber-facing local marketing. PISPAC SK mark is **secondary** but **required** on specified materials.
+Member local brand remains **primary** for subscriber-facing local marketing. SKISP mark is **secondary** but **required** on specified materials.
 
 ---
 
@@ -106,7 +106,7 @@ Member local brand remains **primary** for subscriber-facing local marketing. PI
 | Element | Specification |
 |---------|---------------|
 | Symbol | Stylized network node / connectivity mark suggesting provincial unity |
-| Wordmark | **PISPAC** bold + **Sultan Kudarat** regular (or **PISPAC SK** compact version) |
+| Wordmark | **SKISP** wordmark (full or compact version) |
 | Minimum clear space | Height of letter "P" on all sides |
 | Minimum print size | 25 mm width (full logo); 15 mm (compact) |
 | Minimum digital size | 120 px width (full); 80 px (compact) |
@@ -116,7 +116,7 @@ Member local brand remains **primary** for subscriber-facing local marketing. PI
 | Variant | Use |
 |---------|-----|
 | Full horizontal | Letterhead, website header, banners |
-| Compact (PISPAC SK) | Social media avatar, favicon, app icon |
+| Compact (SKISP) | Social media avatar, favicon, app icon |
 | Monochrome (black/white) | Single-color print, emboss, fax |
 | Reversed (white on color) | Dark backgrounds, photo overlays |
 
@@ -189,11 +189,11 @@ Minimum body text: **11 pt** print; **16 px** web for accessibility.
 
 | Application | Requirement |
 |-------------|-------------|
-| Member office/storefront | PISPAC SK Certified Partner plaque or sticker |
+| Member office/storefront | SKISP Certified Partner plaque or sticker |
 | Website / Facebook page | Co-logo in footer or about section |
-| Subscriber welcome email | "Powered by PISPAC Sultan Kudarat" line |
+| Subscriber welcome email | "Powered by SKISP" line |
 | Invoice/receipt (optional Year 1; mandatory Year 2) | Small co-logo or text line |
-| Technical support page | Link to PISPAC SK compliance directory |
+| Technical support page | Link to SKISP compliance directory |
 
 #### 5.2 Recommended Applications
 
@@ -212,8 +212,8 @@ Minimum body text: **11 pt** print; **16 px** web for accessibility.
 
 #### 5.4 Prohibited Member Branding
 
-- Implying PISPAC SK guarantees individual subscriber speeds or unlimited liability
-- Using PISPAC SK logo larger than member's own logo without Marketing approval
+- Implying SKISP guarantees individual subscriber speeds or unlimited liability
+- Using SKISP logo larger than member's own logo without Marketing approval
 - Displaying certification badge when score below threshold
 - Modifying certification badge artwork
 
@@ -225,7 +225,7 @@ Minimum body text: **11 pt** print; **16 px** web for accessibility.
 
 | Element | Standard |
 |---------|----------|
-| Favicon | PISPAC SK compact logo |
+| Favicon | SKISP compact logo |
 | Header | Alliance Blue background; white logo |
 | Member Dashboard | Co-brand slot for member logo upload |
 | Compliance directory | Standard member card template |
@@ -234,8 +234,8 @@ Minimum body text: **11 pt** print; **16 px** web for accessibility.
 
 | Platform | Handle Convention |
 |----------|-------------------|
-| Facebook | PISPAC Sultan Kudarat (corporate); Members link in about |
-| Email | @pispacsk.ph or approved domain *(subject to registration)* |
+| Facebook | SKISP (corporate); Members link in about |
+| Email | @skisp.ph or approved domain *(subject to registration)* |
 
 **✔ Corporate Policy:** Corporate social accounts managed by Admin/President. Members encouraged to share corporate posts; not required.
 
@@ -243,9 +243,9 @@ Minimum body text: **11 pt** print; **16 px** web for accessibility.
 
 ```
 [Name] | [Title]
-PISPAC Sultan Kudarat (PISPAC SK)
+SKISP
 [Phone] | [Email]
-www.pispacsk.ph *(when live)*
+www.skisp.ph *(when live)*
 Connected. Compliant. Community.
 ```
 
@@ -263,13 +263,13 @@ Connected. Compliant. Community.
 
 | Sign Type | Size (Suggested) | Content |
 |-----------|------------------|---------|
-| Certified Partner plaque | 300 × 200 mm | Member name + PISPAC SK mark + QR to directory |
-| Tower tag | 100 × 50 mm | PISPAC SK + member contact |
+| Certified Partner plaque | 300 × 200 mm | Member name + SKISP mark + QR to directory |
+| Tower tag | 100 × 50 mm | SKISP + member contact |
 | Storefront banner | Per locale | Member primary + co-brand strip |
 
 #### 7.3 QR Code
 
-Link to PISPAC SK public member verification page (compliance status). QR on plaques mandatory Year 2+.
+Link to SKISP public member verification page (compliance status). QR on plaques mandatory Year 2+.
 
 ---
 
@@ -286,7 +286,7 @@ Link to PISPAC SK public member verification page (compliance status). QR on pla
 **Process:**
 
 ```
-Member submits draft (PISPAC Form BR-001) →
+Member submits draft (SKISP Form BR-001) →
 Marketing/Compliance review (5 business days) →
 Approval or revision request →
 Member publishes
@@ -298,7 +298,7 @@ Member publishes
 
 **9.1 Unauthorized Use**
 
-Non-members, suspended members, or terminated members using PISPAC SK marks shall receive cease-and-desist notice from Legal Office.
+Non-members, suspended members, or terminated members using SKISP marks shall receive cease-and-desist notice from Legal Office.
 
 **9.2 Member Violations**
 
@@ -308,7 +308,7 @@ Non-members, suspended members, or terminated members using PISPAC SK marks shal
 
 **9.3 Trademark Registration**
 
-**✔ Business Recommendation:** File trademark application for PISPAC SK logo and wordmark with **IPOPHL** when budget permits (Year 2).
+**✔ Business Recommendation:** File trademark application for SKISP logo and wordmark with **IPOPHL** when budget permits (Year 2).
 
 ---
 
@@ -331,7 +331,7 @@ Non-members, suspended members, or terminated members using PISPAC SK marks shal
 
 ```
 1. Member logs into Member Dashboard (Good Standing verified)
-2. Downloads PISPAC SK Brand Kit (logos, templates, guidelines PDF)
+2. Downloads SKISP Brand Kit (logos, templates, guidelines PDF)
 3. Selects appropriate certification badge (auto-filtered by score)
 4. First co-brand design submitted for approval (Form BR-001)
 5. Subsequent uses of approved template — no re-approval required
@@ -351,7 +351,7 @@ Non-members, suspended members, or terminated members using PISPAC SK marks shal
 ```
 1. Termination effective date confirmed
 2. Legal sends brand removal notice (7-day compliance)
-3. Member removes all PISPAC SK marks
+3. Member removes all SKISP marks
 4. Membership Committee verifies via photo or site check
 5. Non-compliance → additional invoice for authorized removal
 ```
@@ -380,10 +380,10 @@ Restore or revoke badge privileges
 
 1. **Download from portal only** — ensures current artwork
 2. **Use vector logos** for print; PNG for web
-3. **Keep local brand primary** — PISPAC SK adds trust, not replaces identity
+3. **Keep local brand primary** — SKISP adds trust, not replaces identity
 4. **Update badges annually** after compliance certification
 5. **Include QR verification** on storefront plaques
-6. **Train front-line staff** to explain "PISPAC SK Certified" to subscribers
+6. **Train front-line staff** to explain "SKISP Certified" to subscribers
 
 ---
 
@@ -391,7 +391,7 @@ Restore or revoke badge privileges
 
 | Risk | Mitigation |
 |------|------------|
-| SK confused with Sangguniang Kabataan | Use full "PISPAC Sultan Kudarat" in public |
+| SK confused with Sangguniang Kabataan | Use full "SKISP" in public |
 | Counterfeit certification | QR verification; directory lookup |
 | Member brand clash (ugly co-brand) | Approval process; templates |
 | Trademark infringement by third parties | IPOPHL registration; legal enforcement |
@@ -402,7 +402,7 @@ Restore or revoke badge privileges
 ## Recommendations
 
 1. Commission professional logo design before public launch (Budget: PHP 50,000–150,000)
-2. Register domain pispacsk.ph or equivalent
+2. Register domain skisp.ph or equivalent
 3. Produce physical Certified Partner plaques for founding members
 4. Include branding checklist in **10 Network Audit Manual**
 5. Launch public member verification page in Year 2
@@ -438,11 +438,11 @@ Restore or revoke badge privileges
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-OPS-021 | Service Level Agreement |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-OPS-021 | Service Level Agreement |
 
 ---
 
@@ -459,7 +459,7 @@ Restore or revoke badge privileges
 | QR code (if applicable) | ☐ | |
 | Terminated/old badges removed | ☐ | |
 
-### Appendix B — Co-Brand Approval Form (PISPAC Form BR-001)
+### Appendix B — Co-Brand Approval Form (SKISP Form BR-001)
 
 ```
 Member Name: _________________________
@@ -476,7 +476,7 @@ Reviewer: _____________________________
 | File | Format |
 |------|--------|
 | Logo full horizontal | SVG, PNG, EPS |
-| Logo compact PISPAC SK | SVG, PNG |
+| Logo compact SKISP | SVG, PNG |
 | Certification badges (5) | PNG, SVG |
 | Color swatches | PDF, ASE |
 | Letterhead template | DOCX, PDF |
@@ -488,15 +488,15 @@ Reviewer: _____________________________
 
 **Website Footer:**
 ```
-[Member Logo]  |  [PISPAC SK Certified Partner Badge]
-               |  Powered by PISPAC Sultan Kudarat
-               |  Verify: pispacsk.ph/verify/[member-id]
+[Member Logo]  |  [SKISP Certified Partner Badge]
+               |  Powered by SKISP
+               |  Verify: skisp.ph/verify/[member-id]
 ```
 
 **Invoice Footer:**
 ```
 [Member trade name] — [Address] — [TIN]
-PISPAC SK Certified Partner | [Year] Compliance Certified
+SKISP Certified Partner | [Year] Compliance Certified
 ```
 
 ---
@@ -505,8 +505,8 @@ PISPAC SK Certified Partner | [Year] Compliance Certified
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Marketing / Admin | Initial release |
+| 1.0 | [Date] | SKISP Marketing / Admin | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Define **bandwidth capacity planning**, **utilization thresholds**, **growth projections**, and **upgrade procedures** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** — covering **upstream Internet links**, **provincial backbone**, **middle-mile / backhaul**, and **member aggregation** capacity in support of **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance engineering compliance.
+Define **bandwidth capacity planning**, **utilization thresholds**, **growth projections**, and **upgrade procedures** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **upstream Internet links**, **provincial backbone**, **middle-mile / backhaul**, and **member aggregation** capacity in support of **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance engineering compliance.
 
 This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Internet Upstream Provider Details**, and **25% headroom / 70% alert** policies in parent **06 Technical Standards**.
 
@@ -42,7 +42,7 @@ This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Intern
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan version** | 1.1 Draft |
 | **Planning horizon** | 2026–2030 (Five-Year Plan) |
 | **Effective date** | [DD Month YYYY] |
@@ -191,7 +191,7 @@ Backbone links connect **POP-000 (NOC Hub, Isulan)** to member municipal aggrega
 | Tier III | GPON primary | 1:8 – 1:12 | ~500–800 |
 | Tier IV | Fiber + dual upstream option | 1:5 – 1:10 | Business-heavy; engineering review |
 
-**Compliance:** Members report **monthly peak** and **subscriber count** to NOC. Alliance audits ratio during **PISPAC-TEC-010** compliance reviews.
+**Compliance:** Members report **monthly peak** and **subscriber count** to NOC. Alliance audits ratio during **SKISP-TEC-010** compliance reviews.
 
 ### 5.3 Member Capacity Worksheet (Template)
 

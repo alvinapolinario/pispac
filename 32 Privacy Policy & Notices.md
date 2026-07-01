@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Privacy Policy & Notices
+# SKISP Privacy Policy & Notices
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-032 |
+| Document ID | SKISP-REG-032 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Legal Review |
@@ -25,16 +25,16 @@
 
 This document contains:
 
-1. **Part A — PISPAC SK Corporate Privacy Policy** — for personal data processed by the alliance corporation (employees, member representatives, portal users, NOC data).
+1. **Part A — SKISP Corporate Privacy Policy** — for personal data processed by the alliance corporation (employees, member representatives, portal users, NOC data).
 2. **Part B — Member Subscriber Data Privacy Notice (Template)** — advisory template for Provincial Operating Partners to provide to their subscribers under **RA 10173 (Data Privacy Act of 2012)**.
 
-> **Validation Notice:** This document is a **framework template**, not legal advice. PISPAC SK must validate its privacy program with qualified **NPC-registered** legal counsel and register a **Data Protection Officer (DPO)** if required under NPC Circular 16-2016 and related issuances before publication.
+> **Validation Notice:** This document is a **framework template**, not legal advice. SKISP must validate its privacy program with qualified **NPC-registered** legal counsel and register a **Data Protection Officer (DPO)** if required under NPC Circular 16-2016 and related issuances before publication.
 
 ---
 
 ## Objectives
 
-1. Comply with **RA 10173** and NPC implementing rules for PISPAC SK corporate processing
+1. Comply with **RA 10173** and NPC implementing rules for SKISP corporate processing
 2. Provide transparent notice of what data is collected, why, and how it is protected
 3. Supply members with a standardized subscriber privacy notice template
 4. Support breach notification procedures in **17 Cybersecurity** and **12 Legal Compliance**
@@ -46,14 +46,14 @@ This document contains:
 
 | Part | Applies To |
 |------|------------|
-| **Part A** | PISPAC SK corporate operations |
+| **Part A** | SKISP corporate operations |
 | **Part B** | Member operators → their subscribers *(member is independent personal information controller)* |
 
-**Out of scope:** Subscriber billing systems operated solely by members without PISPAC SK access — member responsibility under Part B template.
+**Out of scope:** Subscriber billing systems operated solely by members without SKISP access — member responsibility under Part B template.
 
 ---
 
-# Part A — PISPAC SK Corporate Privacy Policy
+# Part A — SKISP Corporate Privacy Policy
 
 *Publish on website, member portal, and office upon Board approval.*
 
@@ -61,14 +61,14 @@ This document contains:
 
 ## A.1 Introduction
 
-The **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**) respects your privacy and is committed to protecting personal data in accordance with **Republic Act No. 10173 (Data Privacy Act of 2012)**, its Implementing Rules and Regulations, and issuances of the **National Privacy Commission (NPC)**.
+The **Sultan Kudarat Internet Service Providers Inc.** (SKISP) respects your privacy and is committed to protecting personal data in accordance with **Republic Act No. 10173 (Data Privacy Act of 2012)**, its Implementing Rules and Regulations, and issuances of the **National Privacy Commission (NPC)**.
 
-This Privacy Policy explains how PISPAC SK collects, uses, stores, shares, and protects personal data when you interact with us as a **member operator representative**, **employee**, **portal user**, or **individual whose data is processed for alliance operations** (e.g., NOC monitoring contacts).
+This Privacy Policy explains how SKISP collects, uses, stores, shares, and protects personal data when you interact with us as a **member operator representative**, **employee**, **portal user**, or **individual whose data is processed for alliance operations** (e.g., NOC monitoring contacts).
 
 **Personal Information Controller:**  
-Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat  
+Sultan Kudarat Internet Service Providers Inc.  
 Principal Office: [Address, Municipality, Sultan Kudarat, Philippines]  
-Privacy contact: privacy@pispacsk.ph *(or designated email)*  
+Privacy contact: privacy@skisp.ph *(or designated email)*  
 Data Protection Officer: [Name / Contact — if registered]
 
 **Effective date:** [Date]  
@@ -89,7 +89,7 @@ Data Protection Officer: [Name / Contact — if registered]
 | **Communications** | Emails, tickets, support correspondence | NOC, helpdesk |
 | **Limited subscriber-related data** | Subscriber contact for escalations only when member provides for P1 support | Member submission |
 
-**✔ Corporate Policy:** PISPAC SK does **not** routinely collect subscriber personal data for marketing. Members remain **controllers** of subscriber data. PISPAC SK processes minimal subscriber contact data only when members authorize escalation support.
+**✔ Corporate Policy:** SKISP does **not** routinely collect subscriber personal data for marketing. Members remain **controllers** of subscriber data. SKISP processes minimal subscriber contact data only when members authorize escalation support.
 
 ---
 
@@ -176,7 +176,7 @@ Under RA 10173, you may request:
 
 ## A.8 Cookies and Portal Tracking
 
-The PISPAC SK member portal may use:
+The SKISP member portal may use:
 
 | Type | Purpose |
 |------|---------|
@@ -191,7 +191,7 @@ A cookie notice will be displayed on first portal visit. Non-essential cookies r
 
 If a personal data breach poses a real risk of serious harm:
 
-1. PISPAC SK will notify the **NPC** within **72 hours** where required
+1. SKISP will notify the **NPC** within **72 hours** where required
 2. Affected data subjects will be notified without undue delay
 3. Members will be informed if breach affects member or subscriber data they control
 4. Procedure: **17 Cybersecurity** · Form **SEC-001** · **12 Legal Compliance** Procedure 3
@@ -200,7 +200,7 @@ If a personal data breach poses a real risk of serious harm:
 
 ## A.10 Children's Privacy
 
-PISPAC SK services are directed to businesses and adults. We do not knowingly collect personal data from children under 18 without parental consent. Members must comply with applicable rules when providing Internet service to households.
+SKISP services are directed to businesses and adults. We do not knowingly collect personal data from children under 18 without parental consent. Members must comply with applicable rules when providing Internet service to households.
 
 ---
 
@@ -214,7 +214,7 @@ This Policy may be updated by Board approval. Material changes will be posted on
 
 | Step | Contact |
 |------|---------|
-| 1 | PISPAC SK Privacy Contact: privacy@pispacsk.ph |
+| 1 | SKISP Privacy Contact: privacy@skisp.ph |
 | 2 | Data Protection Officer: [contact] |
 | 3 | National Privacy Commission: https://privacy.gov.ph |
 
@@ -232,7 +232,7 @@ This Policy may be updated by Board approval. Material changes will be posted on
 2. Post this notice on your website, social media (pinned), and subscriber signup area.
 3. Include a copy with new subscriber agreements.
 4. Review annually and after material changes to your data practices.
-5. Consult your own legal counsel — this template is **non-binding guidance** from PISPAC SK.
+5. Consult your own legal counsel — this template is **non-binding guidance** from SKISP.
 6. Check **LEG-001** (Forms Pack) — "Subscriber Data Privacy Notice posted."
 
 ---
@@ -247,7 +247,7 @@ This Policy may be updated by Board approval. Material changes will be posted on
 
 **Who we are**
 
-**[Member Legal Name]** (doing business as **[Member Trade Name]**), an independent Internet service provider and member of **PISPAC Sultan Kudarat (PISPAC SK)**, provides Internet connectivity services in **[Municipality/City, Sultan Kudarat]**.
+**[Member Legal Name]** (doing business as **[Member Trade Name]**), an independent Internet service provider and member of **SKISP**, provides Internet connectivity services in **[Municipality/City, Sultan Kudarat]**.
 
 We respect your privacy and protect your personal data under **Republic Act No. 10173 (Data Privacy Act of 2012)**.
 
@@ -291,11 +291,11 @@ We collect only data necessary to provide your Internet service, billing, suppor
 |-----------|---------|
 | **[Member Trade Name]** staff | Service delivery |
 | Payment processors / banks | Payment collection |
-| PISPAC SK *(limited)* | NOC escalation contacts you authorize; compliance audits of network *(not marketing)* |
+| SKISP *(limited)* | NOC escalation contacts you authorize; compliance audits of network *(not marketing)* |
 | Equipment vendors | RMA / warranty only when needed |
 | Government agencies | When required by law |
 
-When we share data with **PISPAC SK** for network monitoring, we provide only technical contacts and device data necessary for alliance NOC services — not your full subscriber file.
+When we share data with **SKISP** for network monitoring, we provide only technical contacts and device data necessary for alliance NOC services — not your full subscriber file.
 
 ---
 
@@ -317,7 +317,7 @@ We delete or anonymize data when no longer needed unless law requires longer ret
 - Secure handling of payment information
 - Router/CPE default credentials changed on installation
 - Staff trained on customer data confidentiality
-- Alignment with PISPAC SK cybersecurity minimums (**17 Cybersecurity**)
+- Alignment with SKISP cybersecurity minimums (**17 Cybersecurity**)
 
 ---
 
@@ -351,11 +351,11 @@ Subscriber name: _______________ Date: _______
 
 ## B.3 Co-Branding Footer (Optional)
 
-When using PISPAC SK certified partner branding (**26 Branding Guidelines**), members may add:
+When using SKISP certified partner branding (**26 Branding Guidelines**), members may add:
 
 ```
 [Member Trade Name] is an independent operator and Personal Information
-Controller for subscriber data. PISPAC SK provides alliance services only
+Controller for subscriber data. SKISP provides alliance services only
 and does not sell subscriber personal data.
 ```
 
@@ -421,12 +421,12 @@ Escalate to Legal if dispute or NPC inquiry
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-012 | Legal Compliance Manual |
-| PISPAC-REG-017 | Cybersecurity Manual |
-| PISPAC-OPS-025 | HR Manual |
-| PISPAC-OPS-031 | Forms & Templates Pack |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
-| PISPAC-GOV-026 | Branding Guidelines |
+| SKISP-REG-012 | Legal Compliance Manual |
+| SKISP-REG-017 | Cybersecurity Manual |
+| SKISP-OPS-025 | HR Manual |
+| SKISP-OPS-031 | Forms & Templates Pack |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
+| SKISP-GOV-026 | Branding Guidelines |
 
 ### External References
 
@@ -445,4 +445,4 @@ Escalate to Legal if dispute or NPC inquiry
 
 ---
 
-*Draft for legal review before publication. Not legal advice. Part of the PISPAC SK Operational Framework.*
+*Draft for legal review before publication. Not legal advice. Part of the SKISP Operational Framework.*

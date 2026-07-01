@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Engineering Handbook
+# SKISP Engineering Handbook
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-028 |
+| Document ID | SKISP-TEC-028 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Engineering Handbook** is the practical field and design reference for **PISPAC SK** members and engineering staff — translating **06 Technical Standards** and **08 Engineering Standards** into actionable procedures, formulas, checklists, and troubleshooting guides for fiber, wireless, and hybrid networks in **Sultan Kudarat**.
+This **Engineering Handbook** is the practical field and design reference for **SKISP** members and engineering staff — translating **06 Technical Standards** and **08 Engineering Standards** into actionable procedures, formulas, checklists, and troubleshooting guides for fiber, wireless, and hybrid networks in **Sultan Kudarat**.
 
 It supports installers, field technicians, network administrators, and design reviewers with province-wide consistency.
 
@@ -324,7 +324,7 @@ Full procedure: **14 NOC Operations** Policy 4.
 
 ## Section 8 — Approved Equipment Guidance
 
-**✔ Corporate Policy:** Procurement through PISPAC SK (**15 Procurement Policy**) ensures audit-friendly, standards-compliant equipment.
+**✔ Corporate Policy:** Procurement through SKISP (**15 Procurement Policy**) ensures audit-friendly, standards-compliant equipment.
 
 | Category | Notes |
 |----------|-------|
@@ -343,7 +343,7 @@ Full procedure: **14 NOC Operations** Policy 4.
 - Utility locate before dig
 - Electrical work by licensed electrician for mains
 - First aid kit in service vehicle
-- Report incidents to member supervisor and PISPAC SK if on audit/site visit
+- Report incidents to member supervisor and SKISP if on audit/site visit
 
 ---
 
@@ -451,12 +451,12 @@ Portal Upload → NOC Verify (if new node) → Audit Ready
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-TEC-008 | Engineering Standards |
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-MBR-029 | Training & Certification Program |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-TEC-008 | Engineering Standards |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-MBR-029 | Training & Certification Program |
 
 ### External References
 
@@ -509,4 +509,4 @@ Effective: _______________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Maintained by the PISPAC SK Engineering Office.*
+*This document is part of the SKISP Operational Framework. Maintained by the SKISP Engineering Office.*

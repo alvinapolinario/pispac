@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Define **network redundancy architecture** and **failover procedures** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** — covering **Internet upstream**, **core hub**, **provincial backbone**, **wireless backhaul**, **power**, and **NOC platform** resilience in support of **Data Transmission Industry Participant (DTIP)** registration.
+Define **network redundancy architecture** and **failover procedures** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **Internet upstream**, **core hub**, **provincial backbone**, **wireless backhaul**, **power**, and **NOC platform** resilience in support of **Data Transmission Industry Participant (DTIP)** registration.
 
 This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Upstream Provider Details**, **DTIP-TEC-010 Bandwidth Capacity Plan**, and **DTIP-TEC-012 Disaster Recovery Plan** *(broader business continuity)*.
 
@@ -42,7 +42,7 @@ This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Ups
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan version** | 1.1 Draft |
 | **Hub site** | POP-000 — NOC / Core, Isulan |
 | **Effective date** | [DD Month YYYY] |

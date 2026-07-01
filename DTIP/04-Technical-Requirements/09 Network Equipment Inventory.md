@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **standardized network equipment inventory template** for **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance management — covering **PISPAC SK corporate assets** and **member Provincial Operating Partner (POP) assets** under alliance monitoring, audit, and compliance programs.
+Provide a **standardized network equipment inventory template** for **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance management — covering **SKISP corporate assets** and **member Provincial Operating Partner (POP) assets** under alliance monitoring, audit, and compliance programs.
 
-This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 POP Register**, NOC integration, procurement (**PISPAC-OPS-027**), and annual compliance audits (**PISPAC-TEC-010**).
+This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 POP Register**, NOC integration, procurement (**SKISP-OPS-027**), and annual compliance audits (**SKISP-TEC-010**).
 
 ---
 
@@ -37,7 +37,7 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 
 # NETWORK EQUIPMENT INVENTORY
 
-## Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)
+## Sultan Kudarat Internet Service Providers Inc. (SKISP)
 
 | Field | Value |
 |-------|-------|
@@ -54,7 +54,7 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 
 | Scope | Description | Owner of record |
 |-------|-------------|-----------------|
-| **Corporate** | Equipment owned by PISPAC SK at NOC hub and corporate sites | PISPAC SK |
+| **Corporate** | Equipment owned by SKISP at NOC hub and corporate sites | SKISP |
 | **Member — Alliance-managed** | Equipment owned by member but **monitored/managed** under NOC integration, alliance procurement, or compliance audit scope | Member (reported to alliance) |
 | **Member — Subscriber CPE (summary)** | Aggregate CPE counts by model at member POPs *(not individual serial unless NTC requires)* | Member summary |
 
@@ -68,9 +68,9 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 
 | Code | Meaning |
 |------|---------|
-| **CORP** | Owned by PISPAC SK |
+| **CORP** | Owned by SKISP |
 | **MEM-OWN** | Owned by member operator |
-| **MEM-PROC** | Purchased via PISPAC SK procurement program |
+| **MEM-PROC** | Purchased via SKISP procurement program |
 | **LEASED** | Leased / financed — note lessor in Notes column |
 
 ### 1.4 Asset Status Values
@@ -139,7 +139,7 @@ Use these columns in all detailed inventory tables:
 | **Make** | Yes | Manufacturer |
 | **Model** | Yes | Model number |
 | **Serial number** | Yes | Factory serial |
-| **Asset tag / label** | Recommended | Physical PISPAC SK sticker ID |
+| **Asset tag / label** | Recommended | Physical SKISP sticker ID |
 | **Firmware version** | Recommended | Current firmware |
 | **Management IP** | If applicable | Loopback or management IP |
 | **Hostname** | Recommended | DNS/NOC hostname |
@@ -147,7 +147,7 @@ Use these columns in all detailed inventory tables:
 | **SNMP/syslog** | If monitored | Enabled / Disabled |
 | **Install date** | Yes | Date placed in service |
 | **Warranty expiry** | Recommended | Vendor warranty end |
-| **Supplier** | Recommended | Vendor or PISPAC procurement ref |
+| **Supplier** | Recommended | Vendor or SKISP procurement ref |
 | **Condition** | Yes | New / Good / Fair / Replace |
 | **Status** | Yes | Active / Spare / etc. |
 | **Last audit date** | Recommended | Compliance audit date |
@@ -155,7 +155,7 @@ Use these columns in all detailed inventory tables:
 
 ---
 
-## 4. Corporate Equipment Inventory (PISPAC SK)
+## 4. Corporate Equipment Inventory (SKISP)
 
 ### 4.1 Summary — Corporate Assets
 
@@ -219,7 +219,7 @@ Each member completes **Section 5.x** for their POPs. Engineering consolidates i
 | Asset ID | Ownership | Site ID | Municipality | Cat | Device role | Make | Model | Serial | Mgmt IP | Hostname | NOC | Install date | Status | Notes |
 |----------|-----------|---------|--------------|-----|-------------|------|-------|--------|---------|----------|-----|--------------|--------|-------|
 | M__-POP-___-RTR-001 | MEM-OWN | POP-___ | [Municipality] | RTR | Edge router / gateway | | | | | | Yes | | Active | |
-| M__-POP-___-OLT-001 | MEM-PROC | POP-___ | [Municipality] | OLT | GPON OLT 8-port | | | | | | Yes | | Active | PISPAC SKU |
+| M__-POP-___-OLT-001 | MEM-PROC | POP-___ | [Municipality] | OLT | GPON OLT 8-port | | | | | | Yes | | Active | SKISP SKU |
 | M__-POP-___-SW-001 | MEM-OWN | POP-___ | [Municipality] | SW | Aggregation switch | | | | | | Yes | | Active | |
 | M__-POP-___-RAD-001 | MEM-OWN | POP-___ | [Municipality] | RAD | PtP backhaul radio | | | | | | Yes | | Active | Link to hub |
 | M__-POP-___-AP-001 | MEM-OWN | POP-___ | [Municipality] | AP | PTMP sector 5 GHz | | | | | | Optional | | Active | |
@@ -270,11 +270,11 @@ Minimum inventory categories NTC/alliance audits typically expect:
 
 ---
 
-## 8. Procurement Cross-Reference (PISPAC SK SKU)
+## 8. Procurement Cross-Reference (SKISP SKU)
 
 For equipment purchased through alliance procurement:
 
-| Asset ID | PISPAC SKU (PISPAC-PR-XXXX) | PO / invoice ref | Received date | QC passed |
+| Asset ID | SKISP SKU (SKISP-PR-XXXX) | PO / invoice ref | Received date | QC passed |
 |----------|----------------------------|------------------|---------------|-----------|
 | M01-POP-001-OLT-001 | PR-____ | INV-____ | [Date] | ☐ |
 
@@ -339,7 +339,7 @@ DTIP-TEC-009-Inventory-Members-[YYYY-MM-DD].pdf
 ## 11. Blank Quick-Entry Form (Field Use)
 
 ```
-FIELD EQUIPMENT ADD FORM — PISPAC SK
+FIELD EQUIPMENT ADD FORM — SKISP
 
 Date: __________  Technician: ___________________
 Member ID: M__ / CORP   Site ID: POP-_______

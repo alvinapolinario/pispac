@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Network Audit Manual
+# SKISP Network Audit Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-010 |
+| Document ID | SKISP-TEC-010 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Network Audit Manual** defines the procedures, checklists, scoring inputs, and reporting standards for annual and special compliance audits of **PISPAC SK** Provincial Operating Partners — feeding the **Provincial ISP Compliance Score** per **22 Quality Assurance (PISPAC-TEC-022)**.
+This **Network Audit Manual** defines the procedures, checklists, scoring inputs, and reporting standards for annual and special compliance audits of **SKISP** Provincial Operating Partners — feeding the **Provincial ISP Compliance Score** per **22 Quality Assurance (SKISP-TEC-022)**.
 
 Audits cover engineering, operations, documentation, security, customer service, financial compliance, regulatory compliance, training, and business continuity.
 
@@ -190,7 +190,7 @@ Per **17 Cybersecurity** Appendix A checklist.
 
 | # | Check | Pass Criteria |
 |---|-------|---------------|
-| F1 | PISPAC SK fees current | No overdue >30 days |
+| F1 | SKISP fees current | No overdue >30 days |
 | F2 | BIR OR/invoice | Sample compliant |
 | F3 | Subscriber billing records | Consistent sample |
 | F4 | Basic bookkeeping | Records available |
@@ -371,12 +371,12 @@ Field Audit → Score → Report → Remediation → Follow-up → Close
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-TEC-008 | Engineering Standards |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-GOV-004 | Membership Policy |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-TEC-008 | Engineering Standards |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-GOV-004 | Membership Policy |
 
 ---
 
@@ -418,4 +418,4 @@ Evidence: ______________ Remediation due: ___________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

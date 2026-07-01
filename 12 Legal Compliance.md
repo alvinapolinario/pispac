@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Legal Compliance Manual
+# SKISP Legal Compliance Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-012 |
+| Document ID | SKISP-REG-012 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Legal Office | | |
+| Prepared By | SKISP Legal Office | | |
 | Reviewed By | Compliance Committee | | |
 | Approved By | Board of Directors | | |
 
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Legal Compliance Manual** establishes the legal compliance framework for **PISPAC SK** and its Members — covering corporate law, telecommunications regulation, local government requirements, consumer protection, data privacy, taxation, and contract management.
+This **Legal Compliance Manual** establishes the legal compliance framework for **SKISP** and its Members — covering corporate law, telecommunications regulation, local government requirements, consumer protection, data privacy, taxation, and contract management.
 
 The manual distinguishes **legal requirements** (statutory and regulatory), **best practices**, and **corporate policies** to guide officers, members, and staff in lawful operation across **Sultan Kudarat**.
 
@@ -33,7 +33,7 @@ The manual distinguishes **legal requirements** (statutory and regulatory), **be
 
 ## Objectives
 
-1. Identify applicable legal and regulatory obligations for PISPAC SK and Members
+1. Identify applicable legal and regulatory obligations for SKISP and Members
 2. Establish compliance procedures and responsibility matrix
 3. Define contract and document retention standards
 4. Address consumer protection and data privacy requirements
@@ -44,7 +44,7 @@ The manual distinguishes **legal requirements** (statutory and regulatory), **be
 
 ## Scope
 
-- PISPAC SK corporate legal compliance
+- SKISP corporate legal compliance
 - Member legal obligations (guidance and coordination)
 - Regulatory liaison (NTC, DICT, LGU, BIR, SEC, NPC)
 - Contracts, intellectual property, and dispute management
@@ -60,12 +60,12 @@ The manual distinguishes **legal requirements** (statutory and regulatory), **be
 |--------|---------|
 | **✔ Legal Requirement** | Statute or regulation (subject to counsel confirmation) |
 | **✔ Best Practice** | Recommended industry/governance practice |
-| **✔ Corporate Policy** | PISPAC SK internal rule |
+| **✔ Corporate Policy** | SKISP internal rule |
 | **✔ Business Recommendation** | Strategic guidance |
 
 ---
 
-### Policy 2 — Corporate Legal Compliance (PISPAC SK)
+### Policy 2 — Corporate Legal Compliance (SKISP)
 
 #### 2.1 Securities and Exchange Commission (SEC)
 
@@ -117,11 +117,11 @@ The manual distinguishes **legal requirements** (statutory and regulatory), **be
 | Security measures for personal data | **17 Cybersecurity** |
 | Breach notification | Legal + Compliance Officer |
 
-**✔ Corporate Policy:** PISPAC SK processes member business data and limited subscriber data for NOC/compliance. Members process subscriber personal data as independent controllers — PISPAC SK provides templates only.
+**✔ Corporate Policy:** SKISP processes member business data and limited subscriber data for NOC/compliance. Members process subscriber personal data as independent controllers — SKISP provides templates only.
 
 #### 2.5 Anti-Red Tape / Ease of Doing Business
 
-**✔ Best Practice:** Maintain single business portal (LGU) compliance where PISPAC SK principal office is located.
+**✔ Best Practice:** Maintain single business portal (LGU) compliance where SKISP principal office is located.
 
 ---
 
@@ -131,7 +131,7 @@ The manual distinguishes **legal requirements** (statutory and regulatory), **be
 
 **✔ Legal Requirement (Subject to Validation):**
 
-| Area | PISPAC SK | Member |
+| Area | SKISP | Member |
 |------|-----------|--------|
 | DTIP registration | Lead | Support |
 | Permit/license renewal | Coordinate | Individual where required |
@@ -168,7 +168,7 @@ Detailed: **07 DTIP Compliance Manual**.
 
 ### Policy 4 — Local Government Unit (LGU) Compliance
 
-#### 4.1 PISPAC SK Corporate LGU Requirements
+#### 4.1 SKISP Corporate LGU Requirements
 
 | Requirement | Municipality of Principal Office |
 |-------------|----------------------------------|
@@ -190,7 +190,7 @@ Members typically require *(varies by LGU)*:
 | Excavation/right-of-way | Fiber deployment |
 | Electrical permit | Power installations |
 
-**✔ Corporate Policy:** PISPAC SK provides permit templates and coordination; **Member is applicant of record** for local permits.
+**✔ Corporate Policy:** SKISP provides permit templates and coordination; **Member is applicant of record** for local permits.
 
 #### 4.3 Sultan Kudarat Provincial Coordination
 
@@ -259,12 +259,12 @@ Calendar renewal/termination dates
 
 | IP Type | Owner |
 |---------|-------|
-| PISPAC SK trademarks, logo | PISPAC SK — **26 Branding Guidelines** |
-| Policy documents, portal software | PISPAC SK |
+| SKISP trademarks, logo | SKISP — **26 Branding Guidelines** |
+| Policy documents, portal software | SKISP |
 | Member trade names | Member |
 | Joint marketing materials | License per approval |
 
-**✔ Business Recommendation:** Register PISPAC SK trademark with IPOPHL (Year 2).
+**✔ Business Recommendation:** Register SKISP trademark with IPOPHL (Year 2).
 
 ---
 
@@ -394,7 +394,7 @@ Archive → Update compliance register
 |------|--------|------------|
 | Operating without required NTC authorization | Critical | DTIP program; legal counsel |
 | SEC/BIR late filing penalties | Medium | Compliance calendar |
-| Member unauthorized use of PISPAC SK name | High | Branding enforcement |
+| Member unauthorized use of SKISP name | High | Branding enforcement |
 | Subscriber data privacy breach | High | Cyber policy; NPC compliance |
 | Invalid contracts | Medium | Legal review threshold |
 | LGU permit gaps for towers | High | Member audit; templates |
@@ -439,14 +439,14 @@ Archive → Update compliance register
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-OPS-025 | HR Manual |
-| PISPAC-GOV-026 | Branding Guidelines |
-| PISPAC-REG-032 | Privacy Policy & Notices |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-REG-016 | Risk Management |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-OPS-025 | HR Manual |
+| SKISP-GOV-026 | Branding Guidelines |
+| SKISP-REG-032 | Privacy Policy & Notices |
 
 ### External References
 
@@ -496,8 +496,8 @@ Archive → Update compliance register
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Legal Office | Initial release |
+| 1.0 | [Date] | SKISP Legal Office | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Not legal advice — consult qualified counsel.*
+*This document is part of the SKISP Operational Framework. Not legal advice — consult qualified counsel.*

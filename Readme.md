@@ -1,8 +1,8 @@
-﻿# PISPAC SK Operational Framework
+# SKISP Operational Framework
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Register | PISPAC-GOV-000 |
+| Register | SKISP-GOV-000 |
 |----------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -13,7 +13,7 @@
 
 ## About This Framework
 
-This repository contains the complete **operational framework** for **PISPAC Sultan Kudarat** (PISPAC SK) — a provincial ISP alliance uniting approximately **20–50 community Internet operators** in Sultan Kudarat under shared governance, regulatory compliance, technical standards, and professional services.
+This repository contains the complete **operational framework** for **SKISP** — a provincial ISP alliance uniting approximately **20–50 community Internet operators** in Sultan Kudarat under shared governance, regulatory compliance, technical standards, and professional services.
 
 Each **Provincial Operating Partner (POP)** retains local subscribers, installations, collections, and customer support while complying with alliance policies, engineering standards, and the **Provincial ISP Compliance Score**.
 
@@ -27,12 +27,12 @@ Each **Provincial Operating Partner (POP)** retains local subscribers, installat
 
 | Use | Name |
 |-----|------|
-| Legal / SEC | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
-| SEC filing (Article I) | PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT |
-| Public brand | PISPAC Sultan Kudarat |
-| Shorthand (internal) | PISPAC SK |
+| Legal / SEC | Sultan Kudarat Internet Service Providers Inc. |
+| SEC filing (Article I) | SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC. |
+| Public brand | SKISP |
+| Shorthand (internal) | SKISP |
 
-**First-mention rule:** Full legal name, then *(PISPAC Sultan Kudarat; hereinafter **PISPAC SK**)*.
+**First-mention rule:** Full legal name, then *(SKISP)*.
 
 Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabataan).
 
@@ -54,14 +54,14 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | Prefix | Domain |
 |--------|--------|
-| PISPAC-GOV- | Governance and corporate policy |
-| PISPAC-OPS- | Operations, HR, procurement, SOPs |
-| PISPAC-REG- | Regulatory, risk, security, BCP/DR |
-| PISPAC-TEC- | Technical and engineering |
-| PISPAC-FIN- | Finance and accounting |
-| PISPAC-MBR- | Member services and training |
+| SKISP-GOV- | Governance and corporate policy |
+| SKISP-OPS- | Operations, HR, procurement, SOPs |
+| SKISP-REG- | Regulatory, risk, security, BCP/DR |
+| SKISP-TEC- | Technical and engineering |
+| SKISP-FIN- | Finance and accounting |
+| SKISP-MBR- | Member services and training |
 
-**Forms:** PISPAC Form [CODE] — see [31 Forms & Templates Pack.md](31%20Forms%20%26%20Templates%20Pack.md)
+**Forms:** SKISP Form [CODE] — see [31 Forms & Templates Pack.md](31%20Forms%20%26%20Templates%20Pack.md)
 
 ---
 
@@ -69,11 +69,11 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 01 | [Executive Summary](01%20Executive%20Summary.md) | PISPAC-GOV-001 |
-| 02 | [Business Proposal](02%20Business%20Proposal.md) | PISPAC-GOV-002 |
-| 03 | [Constitution and By-Laws](03%20Constitution%20and%20By-Laws.md) | PISPAC-GOV-003 |
-| 04 | [Membership Policy](04%20Membership%20Policy.md) | PISPAC-GOV-004 |
-| 05 | [Governance Framework](05%20Governance%20Framework.md) | PISPAC-GOV-005 |
+| 01 | [Executive Summary](01%20Executive%20Summary.md) | SKISP-GOV-001 |
+| 02 | [Business Proposal](02%20Business%20Proposal.md) | SKISP-GOV-002 |
+| 03 | [Constitution and By-Laws](03%20Constitution%20and%20By-Laws.md) | SKISP-GOV-003 |
+| 04 | [Membership Policy](04%20Membership%20Policy.md) | SKISP-GOV-004 |
+| 05 | [Governance Framework](05%20Governance%20Framework.md) | SKISP-GOV-005 |
 
 ---
 
@@ -81,10 +81,10 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 20 | [Member Agreement](20%20Member%20Agreement.md) | PISPAC-OPS-020 |
-| 21 | [Service Level Agreement](21%20Service%20Level%20Agreement.md) | PISPAC-OPS-021 |
-| 25 | [Human Resources Manual](25%20HR%20Manual.md) | PISPAC-OPS-025 |
-| 26 | [Branding Guidelines](26%20Branding%20Guidelines.md) | PISPAC-GOV-026 |
+| 20 | [Member Agreement](20%20Member%20Agreement.md) | SKISP-OPS-020 |
+| 21 | [Service Level Agreement](21%20Service%20Level%20Agreement.md) | SKISP-OPS-021 |
+| 25 | [Human Resources Manual](25%20HR%20Manual.md) | SKISP-OPS-025 |
+| 26 | [Branding Guidelines](26%20Branding%20Guidelines.md) | SKISP-GOV-026 |
 
 ---
 
@@ -92,12 +92,12 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 07 | [DTIP Compliance Manual](07%20DTIP%20Compliance%20Manual.md) | PISPAC-REG-007 |
-| 12 | [Legal Compliance Manual](12%20Legal%20Compliance.md) | PISPAC-REG-012 |
-| 16 | [Risk Management Manual](16%20Risk%20Management.md) | PISPAC-REG-016 |
-| 17 | [Cybersecurity Manual](17%20Cybersecurity.md) | PISPAC-REG-017 |
-| 18 | [Disaster Recovery Plan](18%20Disaster%20Recovery.md) | PISPAC-REG-018 |
-| 24 | [Business Continuity Plan](24%20Business%20Continuity%20Plan.md) | PISPAC-REG-024 |
+| 07 | [DTIP Compliance Manual](07%20DTIP%20Compliance%20Manual.md) | SKISP-REG-007 |
+| 12 | [Legal Compliance Manual](12%20Legal%20Compliance.md) | SKISP-REG-012 |
+| 16 | [Risk Management Manual](16%20Risk%20Management.md) | SKISP-REG-016 |
+| 17 | [Cybersecurity Manual](17%20Cybersecurity.md) | SKISP-REG-017 |
+| 18 | [Disaster Recovery Plan](18%20Disaster%20Recovery.md) | SKISP-REG-018 |
+| 24 | [Business Continuity Plan](24%20Business%20Continuity%20Plan.md) | SKISP-REG-024 |
 
 ---
 
@@ -105,12 +105,12 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 06 | [Technical Standards](06%20Technical%20Standards.md) | PISPAC-TEC-006 |
-| 08 | [Engineering Standards](08%20Engineering%20Standards.md) | PISPAC-TEC-008 |
-| 10 | [Network Audit Manual](10%20Network%20Audit%20Manual.md) | PISPAC-TEC-010 |
-| 14 | [NOC Operations Manual](14%20NOC%20Operations.md) | PISPAC-TEC-014 |
-| 22 | [Quality Assurance Manual](22%20Quality%20Assurance.md) | PISPAC-TEC-022 |
-| 28 | [Engineering Handbook](28%20Engineering%20Handbook.md) | PISPAC-TEC-028 |
+| 06 | [Technical Standards](06%20Technical%20Standards.md) | SKISP-TEC-006 |
+| 08 | [Engineering Standards](08%20Engineering%20Standards.md) | SKISP-TEC-008 |
+| 10 | [Network Audit Manual](10%20Network%20Audit%20Manual.md) | SKISP-TEC-010 |
+| 14 | [NOC Operations Manual](14%20NOC%20Operations.md) | SKISP-TEC-014 |
+| 22 | [Quality Assurance Manual](22%20Quality%20Assurance.md) | SKISP-TEC-022 |
+| 28 | [Engineering Handbook](28%20Engineering%20Handbook.md) | SKISP-TEC-028 |
 
 ---
 
@@ -118,12 +118,12 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 09 | [Operations Manual](09%20Operations%20Manual.md) | PISPAC-OPS-009 |
-| 11 | [Finance and Accounting Manual](11%20Finance%20and%20Accounting.md) | PISPAC-FIN-011 |
-| 15 | [Procurement Policy](15%20Procurement%20Policy.md) | PISPAC-OPS-015 |
-| 23 | [SOP Manual](23%20SOP%20Manual.md) | PISPAC-OPS-023 |
-| 27 | [Procurement Standards](27%20Procurement%20Standards.md) | PISPAC-OPS-027 |
-| 30 | [Digital Transformation Roadmap](30%20Digital%20Transformation%20Roadmap.md) | PISPAC-OPS-030 |
+| 09 | [Operations Manual](09%20Operations%20Manual.md) | SKISP-OPS-009 |
+| 11 | [Finance and Accounting Manual](11%20Finance%20and%20Accounting.md) | SKISP-FIN-011 |
+| 15 | [Procurement Policy](15%20Procurement%20Policy.md) | SKISP-OPS-015 |
+| 23 | [SOP Manual](23%20SOP%20Manual.md) | SKISP-OPS-023 |
+| 27 | [Procurement Standards](27%20Procurement%20Standards.md) | SKISP-OPS-027 |
+| 30 | [Digital Transformation Roadmap](30%20Digital%20Transformation%20Roadmap.md) | SKISP-OPS-030 |
 
 ---
 
@@ -131,9 +131,9 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 13 | [Training Manual](13%20Training%20Manual.md) | PISPAC-MBR-013 |
-| 19 | [Five-Year Strategic Plan (2026–2030)](19%20Five-Year%20Strategic%20Plan.md) | PISPAC-OPS-019 |
-| 29 | [Training & Certification Program](29%20Training%20%26%20Certification%20Program.md) | PISPAC-MBR-029 |
+| 13 | [Training Manual](13%20Training%20Manual.md) | SKISP-MBR-013 |
+| 19 | [Five-Year Strategic Plan (2026–2030)](19%20Five-Year%20Strategic%20Plan.md) | SKISP-OPS-019 |
+| 29 | [Training & Certification Program](29%20Training%20%26%20Certification%20Program.md) | SKISP-MBR-029 |
 
 ---
 
@@ -141,9 +141,9 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 | # | Document | ID |
 |---|----------|-----|
-| 00 | [Framework Index](00%20Framework%20Index.md) | PISPAC-GOV-000 |
-| 31 | [Forms & Templates Pack](31%20Forms%20%26%20Templates%20Pack.md) | PISPAC-OPS-031 |
-| 32 | [Privacy Policy & Notices](32%20Privacy%20Policy%20%26%20Notices.md) | PISPAC-REG-032 |
+| 00 | [Framework Index](00%20Framework%20Index.md) | SKISP-GOV-000 |
+| 31 | [Forms & Templates Pack](31%20Forms%20%26%20Templates%20Pack.md) | SKISP-OPS-031 |
+| 32 | [Privacy Policy & Notices](32%20Privacy%20Policy%20%26%20Notices.md) | SKISP-REG-032 |
 
 ---
 
@@ -218,7 +218,7 @@ Before SEC filing, founding assembly, or public launch:
 
 ## Shared Services Model
 
-PISPAC SK functions as the professional backbone providing:
+SKISP functions as the professional backbone providing:
 
 - Shared Network Operations Center (NOC)
 - Shared engineering and technical compliance
@@ -286,4 +286,4 @@ See **[DTIP/README.md](DTIP/README.md)** for usage, status tracking, and submiss
 
 ---
 
-*PISPAC SK Founding Committee · June 2026 · Version 1.0*
+*SKISP Founding Committee · June 2026 · Version 1.0*

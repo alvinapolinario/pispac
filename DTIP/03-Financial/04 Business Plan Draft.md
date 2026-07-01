@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **business plan** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — describing the **member operator model**, **shared services**, **operations strategy**, **regulatory path**, and **five-year financial outlook (2026–2030)**.
+Provide a **business plan** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — describing the **member operator model**, **shared services**, **operations strategy**, **regulatory path**, and **five-year financial outlook (2026–2030)**.
 
-Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-005** (Revenue Projection), **DTIP-FIN-006/007** (CAPEX/OPEX), parent **19 Five-Year Strategic Plan (PISPAC-OPS-019)**, **02 Business Proposal**.
+Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-005** (Revenue Projection), **DTIP-FIN-006/007** (CAPEX/OPEX), parent **19 Five-Year Strategic Plan (SKISP-OPS-019)**, **02 Business Proposal**.
 
 ---
 
@@ -44,8 +44,8 @@ Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-0
 
 | Field | Value |
 |-------|-------|
-| **Legal name** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
-| **Trade names** | PISPAC Sultan Kudarat / PISPAC SK |
+| **Legal name** | Sultan Kudarat Internet Service Providers Inc. |
+| **Trade names** | SKISP |
 | **Corporation type** | Non-stock, member-based alliance |
 | **Province of operation** | Sultan Kudarat, Philippines |
 | **Plan period** | 2026–2030 (Five Years) |
@@ -57,7 +57,7 @@ Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-0
 
 ## 1. Executive Summary
 
-PISPAC SK is a **provincial Internet service providers alliance** formed by **independent community and municipal ISPs** in **Sultan Kudarat** to achieve **lawful, coordinated, and professional** data transmission and Internet service operations through **shared governance**, **regulatory compliance (DTIP)**, **Network Operations Center (NOC)**, **engineering standards**, **procurement**, and **training**.
+SKISP is a **provincial Internet service providers alliance** formed by **independent community and municipal ISPs** in **Sultan Kudarat** to achieve **lawful, coordinated, and professional** data transmission and Internet service operations through **shared governance**, **regulatory compliance (DTIP)**, **Network Operations Center (NOC)**, **engineering standards**, **procurement**, and **training**.
 
 **Problem:** Dozens of small operators serve rural and municipal areas with **inconsistent compliance**, **fragmented documentation**, and **limited access** to NOC, legal, and engineering resources required for modern telecommunications regulation.
 
@@ -92,13 +92,13 @@ PISPAC SK is a **provincial Internet service providers alliance** formed by **in
 | **Governance** | Board of Directors (7–11); General Membership of POPs |
 | **Principal office** | [Isulan / designated hub], Sultan Kudarat |
 | **Core hub** | POP-000 — corporate NOC and alliance core (DTIP-TEC-001) |
-| **Regulatory applicant** | PISPAC SK (corporate DTIP applicant) |
+| **Regulatory applicant** | SKISP (corporate DTIP applicant) |
 
 ### 2.2 Mission and Vision
 
 **Mission:** Transform community Internet operators into **legally compliant, technically excellent, and professionally managed** service providers through shared governance, regulatory coordination, engineering standards, and operational support — while preserving **local ownership**.
 
-**Vision (2030):** Sultan Kudarat recognized as a **benchmark province** for community-driven, compliant Internet service — **30+ professional local operators** united under PISPAC SK with reliable connectivity, transparent compliance, and shared engineering excellence.
+**Vision (2030):** Sultan Kudarat recognized as a **benchmark province** for community-driven, compliant Internet service — **30+ professional local operators** united under SKISP with reliable connectivity, transparent compliance, and shared engineering excellence.
 
 ### 2.3 Strategic Pillars (2026–2030)
 
@@ -140,7 +140,7 @@ PISPAC SK is a **provincial Internet service providers alliance** formed by **in
 |--------------------------|-------------------|
 | National mobile/fixed telcos | Alliance focuses on **local service**, **barangay depth**, and **compliance cost sharing** — not head-to-head on national backbone |
 | Stand-alone illegal / unregistered ops | Alliance offers **legal pathway** and standards |
-| Other informal operator groups | PISPAC SK provides **SEC governance** and **DTIP coordination** |
+| Other informal operator groups | SKISP provides **SEC governance** and **DTIP coordination** |
 | Do-it-yourself compliance | Alliance reduces cost **30–50%** vs. individual DTIP preparation *(estimate — validate)* |
 
 ### 3.4 Stakeholder Value
@@ -160,7 +160,7 @@ PISPAC SK is a **provincial Internet service providers alliance** formed by **in
 ### 4.1 Relationship Structure
 
 ```
-PISPAC SK (Alliance Corporation)
+SKISP (Alliance Corporation)
     │
     ├── DTIP applicant / NOC / compliance / shared services
     │
@@ -174,7 +174,7 @@ PISPAC SK (Alliance Corporation)
 
 ### 4.2 Member Economics
 
-| Responsibility | Member (POP) | PISPAC SK |
+| Responsibility | Member (POP) | SKISP |
 |----------------|--------------|-----------|
 | Subscriber sales & support | **Primary** | Escalation only |
 | Last-mile CAPEX/OPEX | **Primary** | Procurement support |
@@ -232,7 +232,7 @@ PISPAC SK (Alliance Corporation)
 
 ### 5.2 Shared Services Value (Member Perspective)
 
-| Without alliance *(estimate)* | With PISPAC SK |
+| Without alliance *(estimate)* | With SKISP |
 |-------------------------------|----------------|
 | Individual DTIP prep: ₱500k–₱2M+ per operator | Shared corporate application |
 | Dedicated NOC staff: unaffordable for micro ISPs | Shared NOC Phase 1–3 |
@@ -302,7 +302,7 @@ PISPAC SK (Alliance Corporation)
 
 ### 7.1 Regulatory Objective
 
-Obtain and maintain **Data Transmission Industry Participant (DTIP)** registration for PISPAC SK as the **provincial alliance coordination entity**, enabling lawful **data transmission coordination**, **NOC operations**, and **member compliance framework** under NTC oversight.
+Obtain and maintain **Data Transmission Industry Participant (DTIP)** registration for SKISP as the **provincial alliance coordination entity**, enabling lawful **data transmission coordination**, **NOC operations**, and **member compliance framework** under NTC oversight.
 
 ### 7.2 Pre-Application Steps
 
@@ -328,7 +328,7 @@ Obtain and maintain **Data Transmission Industry Participant (DTIP)** registrati
 
 ### 7.4 Regulatory Risk Statement
 
-PISPAC SK **does not guarantee** DTIP approval. Members **remain responsible** for subscriber-facing services and individual permits where required. Alliance model subject to **NTC confirmation** during pre-consultation.
+SKISP **does not guarantee** DTIP approval. Members **remain responsible** for subscriber-facing services and individual permits where required. Alliance model subject to **NTC confirmation** during pre-consultation.
 
 ---
 
@@ -427,7 +427,7 @@ PISPAC SK **does not guarantee** DTIP approval. Members **remain responsible** f
 
 ### 8.8 Financial Capability Statement (Summary)
 
-PISPAC SK declares capacity to:
+SKISP declares capacity to:
 
 1. Establish and maintain **core network and NOC** at POP-000;
 2. Fund **Year 1 CAPEX** of approximately **₱1.65M** and **OPEX** of **₱5.7M**;
@@ -503,7 +503,7 @@ DTIP-FIN-004-Financial-Outlook-2026-2030-[YYYY-MM-DD].pdf
 
 ## Notes
 
-- **Subscriber counts** in this plan are **aggregate member reach**, not PISPAC SK direct subscribers.
+- **Subscriber counts** in this plan are **aggregate member reach**, not SKISP direct subscribers.
 - Replace illustrative peso amounts with **Board-approved budget** before NTC filing.
 - Non-stock corporations present surplus as **reinvestment in mission**, not shareholder return.
 - Cross-reference **02 Business Proposal** in parent framework for investor-oriented narrative.

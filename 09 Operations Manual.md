@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Operations Manual
+# SKISP Operations Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-009 |
+| Document ID | SKISP-OPS-009 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Operations Manual** defines day-to-day operational management of **PISPAC SK** shared services and corporate functions — coordinating NOC, engineering, compliance, procurement, accounting support, training, and member services across **Sultan Kudarat**.
+This **Operations Manual** defines day-to-day operational management of **SKISP** shared services and corporate functions — coordinating NOC, engineering, compliance, procurement, accounting support, training, and member services across **Sultan Kudarat**.
 
 It implements the operational model in **02 Business Proposal** and integrates **14 NOC Operations**, **21 Service Level Agreement**, **23 SOP Manual**, and departmental policies.
 
@@ -42,7 +42,7 @@ It implements the operational model in **02 Business Proposal** and integrates *
 
 ## Scope
 
-- PISPAC SK corporate operations (not member local subscriber operations)
+- SKISP corporate operations (not member local subscriber operations)
 - Shared services delivery to Provincial Operating Partners
 - Internal corporate admin, meetings, and reporting
 - Crisis coordination with **24 Business Continuity Plan**
@@ -342,12 +342,12 @@ Close ticket → KPI log
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-OPS-023 | SOP Manual |
-| PISPAC-OPS-015 | Procurement Policy |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-OPS-023 | SOP Manual |
+| SKISP-OPS-015 | Procurement Policy |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
 
 ---
 
@@ -379,4 +379,4 @@ Close ticket → KPI log
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

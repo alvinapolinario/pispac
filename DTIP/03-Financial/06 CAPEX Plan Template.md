@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **capital expenditure (CAPEX) plan template** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** — covering **core network**, **provincial backbone / middle-mile**, **NOC facility equipment**, and **monitoring infrastructure** in support of **Data Transmission Industry Participant (DTIP)** registration and alliance operations.
+Provide a **capital expenditure (CAPEX) plan template** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **core network**, **provincial backbone / middle-mile**, **NOC facility equipment**, and **monitoring infrastructure** in support of **Data Transmission Industry Participant (DTIP)** registration and alliance operations.
 
 Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DTIP-TEC-001** (Network Architecture), **DTIP-TEC-009** (Equipment Inventory), **DTIP-TEC-014** (Network Monitoring Plan).
 
@@ -23,7 +23,7 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 - Network architecture and equipment design (DTIP-TEC-001)
 - Equipment inventory asset IDs (DTIP-TEC-009)
-- Vendor quotations and procurement records (PISPAC procurement program)
+- Vendor quotations and procurement records (SKISP procurement program)
 - Backbone link plan (DTIP-TEC-003, DTIP-TEC-004)
 - Board-approved capital budget and funding source
 - POP-000 hub facility specifications
@@ -42,7 +42,7 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 | Field | Value |
 |-------|-------|
-| **Entity** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Entity** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan horizon** | 2026–2030 (Five Years) |
 | **CAPEX version** | 1.1 Draft |
 | **Prepared by** | [CTO / Engineering] |
@@ -285,7 +285,7 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 | 1 | Engineering spec / BoQ | CTO | This CAPEX plan line item |
 | 2 | Vendor quote (≥2 for **> ₱100k**) | Procurement | Quote file |
 | 3 | Board / CFO approval | Board | Resolution / memo |
-| 4 | Purchase order (PISPAC SKU) | CFO | PO record |
+| 4 | Purchase order (SKISP SKU) | CFO | PO record |
 | 5 | Incoming QC | Engineering | QC checklist |
 | 6 | Assign **Asset ID** | Engineering | DTIP-TEC-009 row |
 | 7 | Install & commission | CTO | As-built update |
@@ -352,8 +352,7 @@ DTIP-FIN-006-CAPEX-Summary-Y1-[YYYY-MM-DD].pdf
 ### CTO Certification (Template)
 
 ```
-I, [NAME], Chief Technical Officer of Provincial Internet Service Providers
-Alliance Corporation of Sultan Kudarat, certify that the attached CAPEX Plan
+I, [NAME], Chief Technical Officer of Sultan Kudarat Internet Service Providers Inc., certify that the attached CAPEX Plan
 supports the network architecture described in DTIP-TEC-001 and that Year 1
 capital items for core network, NOC, and monitoring infrastructure are
 planned for deployment at POP-000 hub prior to [DTIP milestone date].

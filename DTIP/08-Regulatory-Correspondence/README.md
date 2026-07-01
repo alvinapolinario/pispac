@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Central folder for **outbound and inbound correspondence** with regulatory agencies — primarily the **National Telecommunications Commission (NTC)** — in support of **Data Transmission Industry Participant (DTIP)** registration and member education for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)**.
+Central folder for **outbound and inbound correspondence** with regulatory agencies — primarily the **National Telecommunications Commission (NTC)** — in support of **Data Transmission Industry Participant (DTIP)** registration and member education for **Sultan Kudarat Internet Service Providers Inc. (SKISP)**.
 
 Use this folder to store letter drafts, signed copies, delivery receipts, agency responses, and meeting follow-up records.
 

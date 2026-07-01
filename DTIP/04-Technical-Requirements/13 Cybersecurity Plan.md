@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Define the **cybersecurity program** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — covering **security governance**, **network and NOC controls**, **member minimum security standards**, **incident response**, and **RA 10173 (Data Privacy Act)** alignment.
+Define the **cybersecurity program** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — covering **security governance**, **network and NOC controls**, **member minimum security standards**, **incident response**, and **RA 10173 (Data Privacy Act)** alignment.
 
-This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manual (PISPAC-REG-017)**, and **06 Technical Standards** Policy 6. Operational procedures cross-reference **DTIP-TEC-014 Network Monitoring Plan** and **05-Operations/06 Incident Response Procedure**.
+This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manual (SKISP-REG-017)**, and **06 Technical Standards** Policy 6. Operational procedures cross-reference **DTIP-TEC-014 Network Monitoring Plan** and **05-Operations/06 Incident Response Procedure**.
 
 ---
 
@@ -42,7 +42,7 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan version** | 1.1 Draft |
 | **Effective date** | [DD Month YYYY] |
 | **Security program owner** | Chief Technical Officer (CTO) |
@@ -56,7 +56,7 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 
 | # | Objective |
 |---|-----------|
-| 1 | Protect PISPAC SK corporate, NOC, and alliance-shared information assets |
+| 1 | Protect SKISP corporate, NOC, and alliance-shared information assets |
 | 2 | Secure provincial core, backbone, and monitoring integrations |
 | 3 | Enforce **minimum security standards** on member networks under alliance audit |
 | 4 | Detect, contain, and recover from security incidents with defined timelines |
@@ -90,7 +90,7 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 
 | In scope | Out of scope |
 |----------|--------------|
-| PISPAC SK NOC, core network, corporate IT | National carrier core networks |
+| SKISP NOC, core network, corporate IT | National carrier core networks |
 | Member Portal and compliance systems | Member office LAN beyond demarcation |
 | NOC VPN/SNMP integrations to member POPs | Subscriber home LAN (guidance only) |
 | Alliance audit-enforceable member minimums | End-user device security (best-effort guidance) |
@@ -271,7 +271,7 @@ All members under alliance management must meet these controls — verified at *
 Member signs at admission:
 
 ```
-MEMBER CYBERSECURITY ATTESTATION — PISPAC SK
+MEMBER CYBERSECURITY ATTESTATION — SKISP
 
 Member ID: M__   Trade name: _________________________
 
@@ -383,7 +383,7 @@ DETECT → TRIAGE → CONTAIN → ERADICATE → RECOVER → REPORT → LESSONS L
 |------|--------|
 | **Reporting** | Member reports SEV-1/SEV-2 affecting alliance integration or subscriber data **within 1 hour** to NOC hotline |
 | **Primary response** | Member retains responsibility for member network and subscriber PIC duties |
-| **Alliance support** | PISPAC SK coordinates communication, shared threat intel, optional engineering advisory |
+| **Alliance support** | SKISP coordinates communication, shared threat intel, optional engineering advisory |
 | **NOC isolation** | Alliance may suspend VPN/SNMP pending containment |
 | **Documentation** | Joint incident log if alliance systems involved |
 
@@ -391,14 +391,14 @@ DETECT → TRIAGE → CONTAIN → ERADICATE → RECOVER → REPORT → LESSONS L
 
 | Role | Name | Phone (24/7) | Email |
 |------|------|--------------|-------|
-| Incident Commander (CTO) | [Name] | [+63 ___] | [cto@pispacsk.ph] |
-| NOC Manager | [Name] | [+63 ___] | [noc@pispacsk.ph] |
-| COO | [Name] | [+63 ___] | [coo@pispacsk.ph] |
-| President / CEO | [Name] | [+63 ___] | [president@pispacsk.ph] |
-| Compliance Officer | [Name] | [+63 ___] | [compliance@pispacsk.ph] |
-| Corporate Secretary / Legal | [Name] | [+63 ___] | [legal@pispacsk.ph] |
-| NPC DPO *(if registered)* | [Name] | [+63 ___] | [dpo@pispacsk.ph] |
-| **NOC hotline (members)** | — | **[+63 ___]** | **security@pispacsk.ph** |
+| Incident Commander (CTO) | [Name] | [+63 ___] | [cto@skisp.ph] |
+| NOC Manager | [Name] | [+63 ___] | [noc@skisp.ph] |
+| COO | [Name] | [+63 ___] | [coo@skisp.ph] |
+| President / CEO | [Name] | [+63 ___] | [president@skisp.ph] |
+| Compliance Officer | [Name] | [+63 ___] | [compliance@skisp.ph] |
+| Corporate Secretary / Legal | [Name] | [+63 ___] | [legal@skisp.ph] |
+| NPC DPO *(if registered)* | [Name] | [+63 ___] | [dpo@skisp.ph] |
+| **NOC hotline (members)** | — | **[+63 ___]** | **security@skisp.ph** |
 
 ### 8.6 Data Breach Notification (RA 10173)
 
@@ -461,7 +461,7 @@ Violations subject to HR discipline and membership sanctions per By-Laws.
 | Incident response | §8 | 05-Operations/06 Incident Response Procedure |
 | Data privacy | §4.5, §8.6 | DTIP-LEG-008 |
 | Disaster recovery | §9 | DTIP-TEC-012 |
-| Alliance governance | §1 | 17 Cybersecurity (PISPAC-REG-017) |
+| Alliance governance | §1 | 17 Cybersecurity (SKISP-REG-017) |
 
 ---
 

@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-This document describes the **end-to-end technical network architecture** of the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** and its member **Provincial Operating Partners (POPs)** — submitted in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
+This document describes the **end-to-end technical network architecture** of the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** and its member **Provincial Operating Partners (POPs)** — submitted in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
 
 It covers core network, upstream connectivity, provincial backbone, middle-mile transport, last-mile distribution, site infrastructure, redundancy, monitoring, cybersecurity, IP addressing, and customer access networks across **Sultan Kudarat**.
 
@@ -32,7 +32,7 @@ It covers core network, upstream connectivity, provincial backbone, middle-mile 
 
 ## Draft Content / Template
 
-> **Validation Notice:** This architecture describes the **planned and operational model** for PISPAC SK and member networks. Specific NTC technical requirements, spectrum authorizations, and DTIP scope must be **confirmed with NTC** and qualified telecommunications engineering counsel before submission. Equipment models and capacities shown are **illustrative** until finalized in engineering design documents.
+> **Validation Notice:** This architecture describes the **planned and operational model** for SKISP and member networks. Specific NTC technical requirements, spectrum authorizations, and DTIP scope must be **confirmed with NTC** and qualified telecommunications engineering counsel before submission. Equipment models and capacities shown are **illustrative** until finalized in engineering design documents.
 
 ---
 
@@ -42,7 +42,7 @@ It covers core network, upstream connectivity, provincial backbone, middle-mile 
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Service area** | Sultan Kudarat Province, Philippines |
 | **Architecture model** | Hierarchical — Core / Aggregation / Access |
 | **Member model** | Alliance corporate core + NOC; members operate last-mile POPs |
@@ -53,13 +53,13 @@ It covers core network, upstream connectivity, provincial backbone, middle-mile 
 
 ## 1. Executive Summary
 
-PISPAC SK operates a **provincial data transmission coordination architecture** that combines:
+SKISP operates a **provincial data transmission coordination architecture** that combines:
 
 1. A **corporate core and NOC** at the alliance hub (principal office / NOC facility — **Isulan** or designated municipality);
 2. **Upstream Internet connectivity** via dual national IP transit providers;
 3. **Middle-mile transport** — fiber backbone segments and licensed wireless backhaul links connecting member aggregation sites;
 4. **Last-mile distribution** — member-operated GPON, fixed wireless, and hybrid access networks serving subscribers in assigned municipalities;
-5. **Centralized monitoring, cybersecurity controls, and compliance auditing** via the PISPAC SK NOC.
+5. **Centralized monitoring, cybersecurity controls, and compliance auditing** via the SKISP NOC.
 
 The architecture is designed for **high availability at the core**, **standardized integration at the member edge**, and **scalability** as membership grows from founding operators (~12–20) to provincial coverage (~30+).
 
@@ -92,7 +92,7 @@ The architecture is designed for **high availability at the core**, **standardiz
                              └───────────┬───────────────┘
                                          │ Dual WAN / BGP
 ┌────────────────────────────────────────▼────────────────────────────────────┐
-│                     LAYER 2 — PISPAC SK CORPORATE CORE                         │
+│                     LAYER 2 — SKISP CORPORATE CORE                         │
 │   Core Router (Primary) ◄──► Core Router (Secondary) / HA pair                 │
 │   Edge Firewall │ DDoS mitigation │ BGP route policy │ NOC collectors          │
 │   Location: Alliance NOC Hub — [Isulan / designated site]                    │
@@ -121,7 +121,7 @@ The architecture is designed for **high availability at the core**, **standardiz
                              │
 ┌────────────────────────────▼──────────────────────────────────────────────────┐
 │              LAYER 5 — MANAGEMENT & MONITORING (OVERLAY)                        │
-│   PISPAC SK NOC — SNMP, syslog, NetFlow/sFlow, ticketing, alerting             │
+│   SKISP NOC — SNMP, syslog, NetFlow/sFlow, ticketing, alerting             │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -129,11 +129,11 @@ The architecture is designed for **high availability at the core**, **standardiz
 
 | Traffic Type | Path |
 |--------------|------|
-| **Subscriber Internet** | CPE → member access → member aggregation → middle-mile → PISPAC core (if transit shared) or member direct upstream *(per commercial model)* → Internet |
+| **Subscriber Internet** | CPE → member access → member aggregation → middle-mile → SKISP core (if transit shared) or member direct upstream *(per commercial model)* → Internet |
 | **Management** | Device → management VLAN → VPN or whitelisted IP → NOC monitoring platform |
 | **NOC escalation** | Alert → ticketing → member technical contact → COO/CTO escalation |
 
-> **✔ Business Recommendation:** Initial DTIP architecture presents **PISPAC SK corporate core + NOC** as the alliance transmission coordination point. Members may maintain **direct upstream** or **alliance-negotiated transit** subject to contracts and NTC guidance. Confirm final model with NTC pre-consultation.
+> **✔ Business Recommendation:** Initial DTIP architecture presents **SKISP corporate core + NOC** as the alliance transmission coordination point. Members may maintain **direct upstream** or **alliance-negotiated transit** subject to contracts and NTC guidance. Confirm final model with NTC pre-consultation.
 
 ---
 
@@ -194,7 +194,7 @@ The architecture is designed for **high availability at the core**, **standardiz
 | Parameter | Design |
 |-----------|--------|
 | **Peering type** | BGP multihop or direct peer at provider edge |
-| **Prefix announcement** | PISPAC SK / member aggregate per allocation |
+| **Prefix announcement** | SKISP / member aggregate per allocation |
 | **Default route** | Accepted from both providers with local preference policy |
 | **Failover** | Primary preferred; automatic shift on BGP session loss |
 | **IPv6** | Dual-stack planned Year 2 *(if upstream supports)* |
@@ -301,7 +301,7 @@ Each member operates **exclusive service areas** (barangay/municipality assignme
 
 | Route class | Description | Owner |
 |-------------|-------------|-------|
-| **Class A — Provincial backbone** | Hub to municipal POP | PISPAC SK / shared investment |
+| **Class A — Provincial backbone** | Hub to municipal POP | SKISP / shared investment |
 | **Class B — Member feeder** | POP to barangay aggregation | Member |
 | **Class C — Drop** | Distribution to subscriber | Member |
 
@@ -368,7 +368,7 @@ Wireless backhaul provides connectivity where fiber is **economically or geograp
 
 | Site ID | Name | Type | Municipality | Lat/Long | Power backup | Backhaul | Member |
 |---------|------|------|--------------|----------|--------------|----------|--------|
-| POP-000 | PISPAC NOC Hub | Tier 0 | Isulan | [__.__, __.__] | UPS + gen | Dual upstream | Corporate |
+| POP-000 | SKISP NOC Hub | Tier 0 | Isulan | [__.__, __.__] | UPS + gen | Dual upstream | Corporate |
 | POP-001 | [Member A POP] | Tier 1 | Tacurong | [__.__, __.__] | UPS | Fiber BB-001 | Member A |
 | POP-002 | [Member B POP] | Tier 1 | Lambayong | [__.__, __.__] | UPS | Fiber F-003 | Member B |
 | TOW-001 | [Hilltop relay] | Tower | [__] | [__.__, __.__] | UPS | WB-001 | Shared |
@@ -495,7 +495,7 @@ Network monitoring processes **minimal subscriber-identifying data** — primari
 
 | Block purpose | CIDR (Illustrative) | Assignment |
 |---------------|---------------------|------------|
-| Corporate / NOC infrastructure | 10.100.0.0/16 | PISPAC SK corporate |
+| Corporate / NOC infrastructure | 10.100.0.0/16 | SKISP corporate |
 | Member POP allocations | 10.[101–150].0.0/16 | Per-member blocks |
 | Management VLAN | 10.200.0.0/16 | OOB management |
 | Subscriber CGNAT pools | 100.64.0.0/10 subset | Per-member NAT |
@@ -516,7 +516,7 @@ Network monitoring processes **minimal subscriber-identifying data** — primari
 | Service | Server | Notes |
 |---------|--------|-------|
 | Recursive DNS (corporate) | Internal or 1.1.1.1/8.8.8.8 | Member CPE policy |
-| Authoritative (portal) | Corporate DMZ | pispacsk.ph |
+| Authoritative (portal) | Corporate DMZ | skisp.ph |
 
 ---
 
@@ -596,8 +596,8 @@ The **customer access network** extends from the **member aggregation device** (
 | DTIP-TEC-012 | Disaster Recovery Plan |
 | DTIP-TEC-013 | Cybersecurity Plan |
 | DTIP-TEC-014 | Network Monitoring Plan |
-| PISPAC-TEC-006 | Technical Standards (parent) |
-| PISPAC-TEC-014 | NOC Operations (parent) |
+| SKISP-TEC-006 | Technical Standards (parent) |
+| SKISP-TEC-014 | NOC Operations (parent) |
 
 ---
 

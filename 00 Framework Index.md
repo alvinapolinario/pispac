@@ -1,8 +1,8 @@
-# PISPAC SK Operational Framework — Master Index
+# SKISP Operational Framework — Master Index
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-GOV-000 |
+| Document ID | SKISP-GOV-000 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Active Register |
@@ -16,7 +16,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Founding Committee | | |
+| Prepared By | SKISP Founding Committee | | |
 | Maintained By | Corporate Secretary | | |
 | Approved By | Board of Directors (Designate) | | |
 
@@ -24,11 +24,11 @@
 
 ## Executive Summary
 
-This **Framework Index** is the authoritative register of all PISPAC SK operational documents — core framework (01–30), supporting packs (31–32), and this index (00). It tracks document IDs, development phases, approval status, and cross-references for governance, compliance, and revision control.
+This **Framework Index** is the authoritative register of all SKISP operational documents — core framework (01–30), supporting packs (31–32), and this index (00). It tracks document IDs, development phases, approval status, and cross-references for governance, compliance, and revision control.
 
-**Organization:** Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat  
-**Public brand:** PISPAC Sultan Kudarat  
-**Shorthand:** PISPAC SK  
+**Organization:** Sultan Kudarat Internet Service Providers Inc.  
+**Public brand:** SKISP  
+**Shorthand:** SKISP  
 **Province:** Sultan Kudarat, Philippines
 
 ---
@@ -49,14 +49,14 @@ This **Framework Index** is the authoritative register of all PISPAC SK operatio
 
 | Prefix | Domain | Examples |
 |--------|--------|----------|
-| **PISPAC-GOV-** | Governance, corporate policy | Constitution, Membership Policy |
-| **PISPAC-OPS-** | Operations, HR, procurement, SOPs | Operations Manual, SOP Manual |
-| **PISPAC-REG-** | Regulatory, risk, security, BCP/DR | DTIP Compliance, Cybersecurity |
-| **PISPAC-TEC-** | Technical and engineering standards | Technical Standards, NOC Operations |
-| **PISPAC-FIN-** | Finance and accounting | Finance and Accounting Manual |
-| **PISPAC-MBR-** | Member services, training | Training Manual, Certification Program |
+| **SKISP-GOV-** | Governance, corporate policy | Constitution, Membership Policy |
+| **SKISP-OPS-** | Operations, HR, procurement, SOPs | Operations Manual, SOP Manual |
+| **SKISP-REG-** | Regulatory, risk, security, BCP/DR | DTIP Compliance, Cybersecurity |
+| **SKISP-TEC-** | Technical and engineering standards | Technical Standards, NOC Operations |
+| **SKISP-FIN-** | Finance and accounting | Finance and Accounting Manual |
+| **SKISP-MBR-** | Member services, training | Training Manual, Certification Program |
 
-**Form IDs:** PISPAC Form [CODE] — consolidated in **31 Forms & Templates Pack**.
+**Form IDs:** SKISP Form [CODE] — consolidated in **31 Forms & Templates Pack**.
 
 ---
 
@@ -66,69 +66,69 @@ This **Framework Index** is the authoritative register of all PISPAC SK operatio
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [01 Executive Summary.md](01%20Executive%20Summary.md) | Executive Summary | PISPAC-GOV-001 | 1.0 | Draft for Review | Pending |
-| [02 Business Proposal.md](02%20Business%20Proposal.md) | Business Proposal | PISPAC-GOV-002 | 1.0 | Draft for Review | Pending |
-| [03 Constitution and By-Laws.md](03%20Constitution%20and%20By-Laws.md) | Constitution and By-Laws | PISPAC-GOV-003 | 1.0 | Draft for Legal Review | Pending |
-| [04 Membership Policy.md](04%20Membership%20Policy.md) | Membership Policy | PISPAC-GOV-004 | 1.0 | Draft for Review | Pending |
-| [05 Governance Framework.md](05%20Governance%20Framework.md) | Governance Framework | PISPAC-GOV-005 | 1.0 | Draft for Review | Pending |
+| [01 Executive Summary.md](01%20Executive%20Summary.md) | Executive Summary | SKISP-GOV-001 | 1.0 | Draft for Review | Pending |
+| [02 Business Proposal.md](02%20Business%20Proposal.md) | Business Proposal | SKISP-GOV-002 | 1.0 | Draft for Review | Pending |
+| [03 Constitution and By-Laws.md](03%20Constitution%20and%20By-Laws.md) | Constitution and By-Laws | SKISP-GOV-003 | 1.0 | Draft for Legal Review | Pending |
+| [04 Membership Policy.md](04%20Membership%20Policy.md) | Membership Policy | SKISP-GOV-004 | 1.0 | Draft for Review | Pending |
+| [05 Governance Framework.md](05%20Governance%20Framework.md) | Governance Framework | SKISP-GOV-005 | 1.0 | Draft for Review | Pending |
 
 ### Phase 2 — Member Framework
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [20 Member Agreement.md](20%20Member%20Agreement.md) | Member Agreement | PISPAC-OPS-020 | 1.0 | Draft for Legal Review | Pending |
-| [21 Service Level Agreement.md](21%20Service%20Level%20Agreement.md) | Service Level Agreement | PISPAC-OPS-021 | 1.0 | Draft for Review | Pending |
-| [25 HR Manual.md](25%20HR%20Manual.md) | Human Resources Manual | PISPAC-OPS-025 | 1.0 | Draft for Review | Pending |
-| [26 Branding Guidelines.md](26%20Branding%20Guidelines.md) | Branding Guidelines | PISPAC-GOV-026 | 1.0 | Draft for Review | Pending |
+| [20 Member Agreement.md](20%20Member%20Agreement.md) | Member Agreement | SKISP-OPS-020 | 1.0 | Draft for Legal Review | Pending |
+| [21 Service Level Agreement.md](21%20Service%20Level%20Agreement.md) | Service Level Agreement | SKISP-OPS-021 | 1.0 | Draft for Review | Pending |
+| [25 HR Manual.md](25%20HR%20Manual.md) | Human Resources Manual | SKISP-OPS-025 | 1.0 | Draft for Review | Pending |
+| [26 Branding Guidelines.md](26%20Branding%20Guidelines.md) | Branding Guidelines | SKISP-GOV-026 | 1.0 | Draft for Review | Pending |
 
 ### Phase 3 — Compliance Core
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [07 DTIP Compliance Manual.md](07%20DTIP%20Compliance%20Manual.md) | DTIP Compliance Manual | PISPAC-REG-007 | 1.0 | Draft for Review | Pending |
-| [12 Legal Compliance.md](12%20Legal%20Compliance.md) | Legal Compliance Manual | PISPAC-REG-012 | 1.0 | Draft for Review | Pending |
-| [16 Risk Management.md](16%20Risk%20Management.md) | Risk Management Manual | PISPAC-REG-016 | 1.0 | Draft for Review | Pending |
-| [17 Cybersecurity.md](17%20Cybersecurity.md) | Cybersecurity Manual | PISPAC-REG-017 | 1.0 | Draft for Review | Pending |
-| [18 Disaster Recovery.md](18%20Disaster%20Recovery.md) | Disaster Recovery Plan | PISPAC-REG-018 | 1.0 | Draft for Review | Pending |
-| [24 Business Continuity Plan.md](24%20Business%20Continuity%20Plan.md) | Business Continuity Plan | PISPAC-REG-024 | 1.0 | Draft for Review | Pending |
+| [07 DTIP Compliance Manual.md](07%20DTIP%20Compliance%20Manual.md) | DTIP Compliance Manual | SKISP-REG-007 | 1.0 | Draft for Review | Pending |
+| [12 Legal Compliance.md](12%20Legal%20Compliance.md) | Legal Compliance Manual | SKISP-REG-012 | 1.0 | Draft for Review | Pending |
+| [16 Risk Management.md](16%20Risk%20Management.md) | Risk Management Manual | SKISP-REG-016 | 1.0 | Draft for Review | Pending |
+| [17 Cybersecurity.md](17%20Cybersecurity.md) | Cybersecurity Manual | SKISP-REG-017 | 1.0 | Draft for Review | Pending |
+| [18 Disaster Recovery.md](18%20Disaster%20Recovery.md) | Disaster Recovery Plan | SKISP-REG-018 | 1.0 | Draft for Review | Pending |
+| [24 Business Continuity Plan.md](24%20Business%20Continuity%20Plan.md) | Business Continuity Plan | SKISP-REG-024 | 1.0 | Draft for Review | Pending |
 
 ### Phase 4 — Technical Standards
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [06 Technical Standards.md](06%20Technical%20Standards.md) | Technical Standards | PISPAC-TEC-006 | 1.0 | Draft for Review | Pending |
-| [08 Engineering Standards.md](08%20Engineering%20Standards.md) | Engineering Standards | PISPAC-TEC-008 | 1.0 | Draft for Review | Pending |
-| [10 Network Audit Manual.md](10%20Network%20Audit%20Manual.md) | Network Audit Manual | PISPAC-TEC-010 | 1.0 | Draft for Review | Pending |
-| [14 NOC Operations.md](14%20NOC%20Operations.md) | NOC Operations Manual | PISPAC-TEC-014 | 1.0 | Draft for Review | Pending |
-| [22 Quality Assurance.md](22%20Quality%20Assurance.md) | Quality Assurance Manual | PISPAC-TEC-022 | 1.0 | Draft for Review | Pending |
-| [28 Engineering Handbook.md](28%20Engineering%20Handbook.md) | Engineering Handbook | PISPAC-TEC-028 | 1.0 | Draft for Review | Pending |
+| [06 Technical Standards.md](06%20Technical%20Standards.md) | Technical Standards | SKISP-TEC-006 | 1.0 | Draft for Review | Pending |
+| [08 Engineering Standards.md](08%20Engineering%20Standards.md) | Engineering Standards | SKISP-TEC-008 | 1.0 | Draft for Review | Pending |
+| [10 Network Audit Manual.md](10%20Network%20Audit%20Manual.md) | Network Audit Manual | SKISP-TEC-010 | 1.0 | Draft for Review | Pending |
+| [14 NOC Operations.md](14%20NOC%20Operations.md) | NOC Operations Manual | SKISP-TEC-014 | 1.0 | Draft for Review | Pending |
+| [22 Quality Assurance.md](22%20Quality%20Assurance.md) | Quality Assurance Manual | SKISP-TEC-022 | 1.0 | Draft for Review | Pending |
+| [28 Engineering Handbook.md](28%20Engineering%20Handbook.md) | Engineering Handbook | SKISP-TEC-028 | 1.0 | Draft for Review | Pending |
 
 ### Phase 5 — Operations & Finance
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [09 Operations Manual.md](09%20Operations%20Manual.md) | Operations Manual | PISPAC-OPS-009 | 1.0 | Draft for Review | Pending |
-| [11 Finance and Accounting.md](11%20Finance%20and%20Accounting.md) | Finance and Accounting Manual | PISPAC-FIN-011 | 1.0 | Draft for Review | Pending |
-| [15 Procurement Policy.md](15%20Procurement%20Policy.md) | Procurement Policy | PISPAC-OPS-015 | 1.0 | Draft for Review | Pending |
-| [23 SOP Manual.md](23%20SOP%20Manual.md) | Standard Operating Procedures Manual | PISPAC-OPS-023 | 1.0 | Draft for Review | Pending |
-| [27 Procurement Standards.md](27%20Procurement%20Standards.md) | Procurement Standards | PISPAC-OPS-027 | 1.0 | Draft for Review | Pending |
-| [30 Digital Transformation Roadmap.md](30%20Digital%20Transformation%20Roadmap.md) | Digital Transformation Roadmap | PISPAC-OPS-030 | 1.0 | Draft for Review | Pending |
+| [09 Operations Manual.md](09%20Operations%20Manual.md) | Operations Manual | SKISP-OPS-009 | 1.0 | Draft for Review | Pending |
+| [11 Finance and Accounting.md](11%20Finance%20and%20Accounting.md) | Finance and Accounting Manual | SKISP-FIN-011 | 1.0 | Draft for Review | Pending |
+| [15 Procurement Policy.md](15%20Procurement%20Policy.md) | Procurement Policy | SKISP-OPS-015 | 1.0 | Draft for Review | Pending |
+| [23 SOP Manual.md](23%20SOP%20Manual.md) | Standard Operating Procedures Manual | SKISP-OPS-023 | 1.0 | Draft for Review | Pending |
+| [27 Procurement Standards.md](27%20Procurement%20Standards.md) | Procurement Standards | SKISP-OPS-027 | 1.0 | Draft for Review | Pending |
+| [30 Digital Transformation Roadmap.md](30%20Digital%20Transformation%20Roadmap.md) | Digital Transformation Roadmap | SKISP-OPS-030 | 1.0 | Draft for Review | Pending |
 
 ### Phase 6 — People & Growth
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [13 Training Manual.md](13%20Training%20Manual.md) | Training Manual | PISPAC-MBR-013 | 1.0 | Draft for Review | Pending |
-| [19 Five-Year Strategic Plan.md](19%20Five-Year%20Strategic%20Plan.md) | Five-Year Strategic Plan (2026–2030) | PISPAC-OPS-019 | 1.0 | Draft for Review | Pending |
-| [29 Training & Certification Program.md](29%20Training%20%26%20Certification%20Program.md) | Training & Certification Program | PISPAC-MBR-029 | 1.0 | Draft for Review | Pending |
+| [13 Training Manual.md](13%20Training%20Manual.md) | Training Manual | SKISP-MBR-013 | 1.0 | Draft for Review | Pending |
+| [19 Five-Year Strategic Plan.md](19%20Five-Year%20Strategic%20Plan.md) | Five-Year Strategic Plan (2026–2030) | SKISP-OPS-019 | 1.0 | Draft for Review | Pending |
+| [29 Training & Certification Program.md](29%20Training%20%26%20Certification%20Program.md) | Training & Certification Program | SKISP-MBR-029 | 1.0 | Draft for Review | Pending |
 
 ### Supporting Documents
 
 | File | Title | Document ID | Version | Status | Board Approval |
 |------|-------|-------------|---------|--------|----------------|
-| [00 Framework Index.md](00%20Framework%20Index.md) | Framework Index *(this document)* | PISPAC-GOV-000 | 1.0 | Active Register | N/A |
-| [31 Forms & Templates Pack.md](31%20Forms%20%26%20Templates%20Pack.md) | Forms & Templates Pack | PISPAC-OPS-031 | 1.0 | Draft for Review | Pending |
-| [32 Privacy Policy & Notices.md](32%20Privacy%20Policy%20%26%20Notices.md) | Privacy Policy & Notices | PISPAC-REG-032 | 1.0 | Draft for Legal Review | Pending |
+| [00 Framework Index.md](00%20Framework%20Index.md) | Framework Index *(this document)* | SKISP-GOV-000 | 1.0 | Active Register | N/A |
+| [31 Forms & Templates Pack.md](31%20Forms%20%26%20Templates%20Pack.md) | Forms & Templates Pack | SKISP-OPS-031 | 1.0 | Draft for Review | Pending |
+| [32 Privacy Policy & Notices.md](32%20Privacy%20Policy%20%26%20Notices.md) | Privacy Policy & Notices | SKISP-REG-032 | 1.0 | Draft for Legal Review | Pending |
 
 ---
 
@@ -215,12 +215,12 @@ Register updated in this Index → Portal publication
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-001 | Executive Summary |
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-OPS-019 | Five-Year Strategic Plan (2026–2030) |
-| PISPAC-OPS-031 | Forms & Templates Pack |
-| PISPAC-REG-032 | Privacy Policy & Notices |
+| SKISP-GOV-001 | Executive Summary |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-OPS-019 | Five-Year Strategic Plan (2026–2030) |
+| SKISP-OPS-031 | Forms & Templates Pack |
+| SKISP-REG-032 | Privacy Policy & Notices |
 
 ---
 
@@ -228,7 +228,7 @@ Register updated in this Index → Portal publication
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | June 2026 | PISPAC SK Founding Committee | Initial master register; 30 core + 3 supporting docs |
+| 1.0 | June 2026 | SKISP Founding Committee | Initial master register; 30 core + 3 supporting docs |
 
 ---
 

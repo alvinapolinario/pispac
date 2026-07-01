@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **Member Operator Agreement** template — the binding contract between **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** and each **Provincial Operating Partner (POP)** — for **Data Transmission Industry Participant (DTIP)** registration support and ongoing alliance membership.
+Provide a **Member Operator Agreement** template — the binding contract between **Sultan Kudarat Internet Service Providers Inc. (SKISP)** and each **Provincial Operating Partner (POP)** — for **Data Transmission Industry Participant (DTIP)** registration support and ongoing alliance membership.
 
-This agreement covers **regulatory compliance cooperation**, **exclusive service areas**, **NOC integration**, **quality and technical standards**, fees, audit, and termination. Cross-reference: **DTIP-LEG-003** (Corporate Governance), **DTIP-BR-003** (By-Laws), parent **20 Member Agreement (PISPAC-OPS-020)**.
+This agreement covers **regulatory compliance cooperation**, **exclusive service areas**, **NOC integration**, **quality and technical standards**, fees, audit, and termination. Cross-reference: **DTIP-LEG-003** (Corporate Governance), **DTIP-BR-003** (By-Laws), parent **20 Member Agreement (SKISP-OPS-020)**.
 
 ---
 
@@ -32,23 +32,23 @@ This agreement covers **regulatory compliance cooperation**, **exclusive service
 
 ## Draft Content / Template
 
-> **Validation Notice:** This is a **draft template** for DTIP application and member onboarding. It **must be reviewed and approved by licensed Philippine legal counsel** before execution. Regulatory obligations regarding DTIP, NTC authorizations, and member-level permits must be **confirmed with NTC, DICT, and counsel**. PISPAC SK does not guarantee DTIP approval or NTC outcomes.
+> **Validation Notice:** This is a **draft template** for DTIP application and member onboarding. It **must be reviewed and approved by licensed Philippine legal counsel** before execution. Regulatory obligations regarding DTIP, NTC authorizations, and member-level permits must be **confirmed with NTC, DICT, and counsel**. SKISP does not guarantee DTIP approval or NTC outcomes.
 
 ---
 
 # MEMBER OPERATOR AGREEMENT
 
-## Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat
+## Sultan Kudarat Internet Service Providers Inc.
 
 ---
 
 This **Member Operator Agreement** ("**Agreement**") is entered into as of **[Effective Date]** by and between:
 
-**ALLIANCE CORPORATION ("PISPAC SK")**
+**ALLIANCE CORPORATION ("SKISP")**
 
 | Field | Detail |
 |-------|--------|
-| Legal name | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| Legal name | Sultan Kudarat Internet Service Providers Inc. |
 | Address | [Principal office, Sultan Kudarat, Philippines] |
 | SEC registration no. | [___________] |
 | TIN | [___________] |
@@ -73,9 +73,9 @@ Each a "**Party**"; collectively the "**Parties**."
 
 ## RECITALS
 
-**WHEREAS**, PISPAC SK is a **non-stock, member-based** corporation organized under the **Revised Corporation Code (RA 11232)** to unite independent Internet service operators in **Sultan Kudarat** under shared governance, **DTIP** regulatory coordination, and professional services;
+**WHEREAS**, SKISP is a **non-stock, member-based** corporation organized under the **Revised Corporation Code (RA 11232)** to unite independent Internet service operators in **Sultan Kudarat** under shared governance, **DTIP** regulatory coordination, and professional services;
 
-**WHEREAS**, PISPAC SK is applying for or maintaining registration as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**;
+**WHEREAS**, SKISP is applying for or maintaining registration as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**;
 
 **WHEREAS**, Member operates a lawful Internet service business and seeks admission as a **Provincial Operating Partner**;
 
@@ -90,13 +90,13 @@ Each a "**Party**"; collectively the "**Parties**."
 | Term | Definition |
 |------|------------|
 | **Agreement** | This Member Operator Agreement and all Schedules |
-| **Compliance Officer** | PISPAC SK officer designated for DTIP/NTC compliance |
+| **Compliance Officer** | SKISP officer designated for DTIP/NTC compliance |
 | **Compliance Score** | Annual Provincial ISP Compliance Score (0–100) |
 | **DTIP** | Data Transmission Industry Participant registration with NTC |
 | **Good Standing** | Member status per governance policy — fees current, score ≥ 70 or approved remediation, no active suspension |
 | **Member** / **POP** | Provincial Operating Partner signatory to this Agreement |
-| **NOC** | PISPAC SK Network Operations Center |
-| **Policies** | PISPAC SK By-Laws, governance policy, technical standards, and manuals referenced herein |
+| **NOC** | SKISP Network Operations Center |
+| **Policies** | SKISP By-Laws, governance policy, technical standards, and manuals referenced herein |
 | **Service Area** | Geographic area assigned in **Schedule B** |
 | **Shared Services** | Alliance services per **Article 4** |
 | **Subscriber** | End customer receiving Internet service from Member |
@@ -107,9 +107,9 @@ Each a "**Party**"; collectively the "**Parties**."
 
 ## ARTICLE 2 — MEMBERSHIP GRANT
 
-**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], PISPAC SK admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner**, effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], SKISP admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner**, effective **[Effective Date]**.
 
-**2.2 Member ID.** PISPAC SK assigns Member ID **M[__]** for technical, NOC, and compliance records.
+**2.2 Member ID.** SKISP assigns Member ID **M[__]** for technical, NOC, and compliance records.
 
 **2.3 Founding member.** ☐ Member is designated a **Founding Member** with privileges defined in Membership Policy.
 
@@ -125,13 +125,13 @@ Each a "**Party**"; collectively the "**Parties**."
 
 **3.2 Renewal.** Automatically renews for successive **one (1) year** terms unless either Party gives **ninety (90) days** written non-renewal notice.
 
-**3.3 Policy updates.** PISPAC SK may update referenced Policies with **sixty (60) days** notice where required by law, NTC, or Board resolution. Material adverse changes to this Agreement require mutual written consent.
+**3.3 Policy updates.** SKISP may update referenced Policies with **sixty (60) days** notice where required by law, NTC, or Board resolution. Material adverse changes to this Agreement require mutual written consent.
 
 ---
 
 ## ARTICLE 4 — SHARED SERVICES
 
-PISPAC SK provides Shared Services according to Tier and Good Standing:
+SKISP provides Shared Services according to Tier and Good Standing:
 
 | Service | Description |
 |---------|-------------|
@@ -144,7 +144,7 @@ PISPAC SK provides Shared Services according to Tier and Good Standing:
 | **Cybersecurity program** | Minimum standards, incident coordination |
 | **Member portal** | Dashboard, tickets, document submission |
 
-**4.1 No guarantee.** PISPAC SK does **not** guarantee DTIP approval, NTC permits, or specific financial results. Shared Services are provided using **commercially reasonable efforts**.
+**4.1 No guarantee.** SKISP does **not** guarantee DTIP approval, NTC permits, or specific financial results. Shared Services are provided using **commercially reasonable efforts**.
 
 **4.2 Service levels.** Operational SLAs are defined in alliance **Service Level Agreement** policies and **DTIP-TEC-015** NOC Procedures.
 
@@ -154,7 +154,7 @@ PISPAC SK provides Shared Services according to Tier and Good Standing:
 
 **5.1 Assignment.** Member is granted **exclusive** operating rights within the **Service Area** in **Schedule B** (municipalities, barangays, and map annex).
 
-**5.2 Exclusivity.** PISPAC SK shall not admit another member for the same Service Area except upon Member withdrawal, termination, or Board-approved shared arrangement.
+**5.2 Exclusivity.** SKISP shall not admit another member for the same Service Area except upon Member withdrawal, termination, or Board-approved shared arrangement.
 
 **5.3 Boundaries.** Member shall **not** solicit subscribers or deploy infrastructure outside the Service Area without prior **Board approval** and Schedule B amendment.
 
@@ -170,11 +170,11 @@ PISPAC SK provides Shared Services according to Tier and Good Standing:
 
 ## ARTICLE 6 — DTIP AND REGULATORY COMPLIANCE
 
-**6.1 Cooperation.** Member shall **cooperate** with PISPAC SK DTIP application, renewal, and compliance programs, including:
+**6.1 Cooperation.** Member shall **cooperate** with SKISP DTIP application, renewal, and compliance programs, including:
 
 (a) Providing accurate business, technical, and subscriber information within **ten (10) business days** of request;
 
-(b) Submitting network topology, POP register, equipment inventory, and engineering documents using PISPAC SK templates (**DTIP-TEC-*** series);
+(b) Submitting network topology, POP register, equipment inventory, and engineering documents using SKISP templates (**DTIP-TEC-*** series);
 
 (c) Participating in NTC pre-consultations or inquiries when Member infrastructure or operations are relevant;
 
@@ -189,7 +189,7 @@ PISPAC SK provides Shared Services according to Tier and Good Standing:
 - Subscriber contracts, billing, and consumer complaints at L1;
 - **RA 10173** compliance for subscriber personal data under Member's control.
 
-**6.3 Alliance regulatory role.** PISPAC SK coordinates **alliance-level** DTIP filings and shared infrastructure disclosures. Member authorizes use of Member-supplied technical data for DTIP submissions **to the extent necessary**, subject to confidentiality.
+**6.3 Alliance regulatory role.** SKISP coordinates **alliance-level** DTIP filings and shared infrastructure disclosures. Member authorizes use of Member-supplied technical data for DTIP submissions **to the extent necessary**, subject to confidentiality.
 
 **6.4 Compliance Officer liaison.** Member designates a **technical contact** and **regulatory contact** in Schedule A available **24/7** for NOC and compliance matters.
 
@@ -281,7 +281,7 @@ Updates within **fifteen (15) days** of material network change.
 
 **9.3 Consumer protection.** Member complies with **Consumer Protection Policy (DTIP-LEG-007)**, fair advertising, billing transparency, and complaint handling.
 
-**9.4 Branding.** Member displays PISPAC SK co-branding per alliance branding guidelines.
+**9.4 Branding.** Member displays SKISP co-branding per alliance branding guidelines.
 
 **9.5 Training.** Minimum **one (1)** alliance training course per year per technical staff member.
 
@@ -369,11 +369,11 @@ Updates within **fifteen (15) days** of material network change.
 
 **14.1** Neither Party liable for indirect, incidental, or consequential damages.
 
-**14.2** PISPAC SK total liability capped at fees paid by Member in the **twelve (12) months** preceding the claim.
+**14.2** SKISP total liability capped at fees paid by Member in the **twelve (12) months** preceding the claim.
 
-**14.3** Member **indemnifies** PISPAC SK against claims from Member's local operations, subscribers, Service Area activities, or breach of this Agreement.
+**14.3** Member **indemnifies** SKISP against claims from Member's local operations, subscribers, Service Area activities, or breach of this Agreement.
 
-**14.4** PISPAC SK **indemnifies** Member against claims from PISPAC SK gross negligence or willful misconduct in Shared Services.
+**14.4** SKISP **indemnifies** Member against claims from SKISP gross negligence or willful misconduct in Shared Services.
 
 ---
 
@@ -519,7 +519,7 @@ Signature: _________________________ Date: _________
 
 ## SIGNATURES
 
-**PISPAC SK**
+**SKISP**
 
 | | |
 |---|---|
@@ -576,7 +576,7 @@ Signature: _________________________ Date: _________
 
 - For **sole proprietors** converting to corporate membership structure, counsel may require individual guaranty or business registration upgrade before signing.
 - **Stock corporation** members use same template; verify signatory authority on SEC GIS.
-- Parent **20 Member Agreement (PISPAC-OPS-020)** contains extended commentary — keep both documents synchronized on material terms.
+- Parent **20 Member Agreement (SKISP-OPS-020)** contains extended commentary — keep both documents synchronized on material terms.
 - Store executed agreements **seven (7) years** minimum.
 
 ---

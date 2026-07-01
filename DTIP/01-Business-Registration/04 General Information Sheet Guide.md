@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a practical, step-by-step guide for completing and filing the **Securities and Exchange Commission (SEC) General Information Sheet (GIS)** for a newly registered **Provincial ISP Alliance Corporation** — such as the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** — organized as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)**.
+Provide a practical, step-by-step guide for completing and filing the **Securities and Exchange Commission (SEC) General Information Sheet (GIS)** for a newly registered **Provincial ISP Alliance Corporation** — such as the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — organized as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)**.
 
 This guide supports:
 
@@ -137,14 +137,14 @@ Use this section as an **internal worksheet**. Map each item to the **current SE
 
 #### Section 1 — Corporate Information
 
-| GIS Item | What to Enter | PISPAC SK Example / Source |
+| GIS Item | What to Enter | SKISP Example / Source |
 |----------|---------------|---------------------------|
-| **Registered corporate name** | Exact name on COI (ALL CAPS if SEC registered that way) | PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT |
+| **Registered corporate name** | Exact name on COI (ALL CAPS if SEC registered that way) | SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC. |
 | **SEC registration number** | From COI | [SEC Reg No. ______] |
 | **Date of SEC registration** | From COI | [DD Month YYYY] |
 | **Corporate term / expiry** | From Articles | 50 years from registration |
 | **Principal office address** | Street, barangay, municipality, province, ZIP | [Address, Municipality, Sultan Kudarat, Philippines] |
-| **Email address** | Official corporate email | secretary@pispacsk.ph *(or designated)* |
+| **Email address** | Official corporate email | secretary@skisp.ph *(or designated)* |
 | **Telephone / mobile** | Official contact number | [+63 ___ ________] |
 | **Industry / business activity** | Primary purpose per Articles (plain language) | Telecommunications support / data transmission coordination / ISP alliance services *(confirm SEC industry code with counsel)* |
 | **Type of corporation** | Non-stock | **Non-stock, not for profit** *(if applicable — confirm structure with counsel)* |
@@ -167,7 +167,7 @@ List **all sitting Directors** as of GIS date.
 | Date of expiry of term | Per By-Laws (e.g., 3-year staggered term) |
 | Position | Director / Chairman *(if applicable)* |
 
-**Composition reminders for PISPAC SK (per By-Laws):**
+**Composition reminders for SKISP (per By-Laws):**
 
 - Board size: **7 to 11** Directors
 - At least one Director per tier where tier has ≥2 members
@@ -358,7 +358,7 @@ Principal office move (new municipality in Sultan Kudarat or new site) — amend
 ### Part H — Internal GIS Worksheet (Copy Before Filing)
 
 ```
-SEC GIS WORKSHEET — PISPAC SK
+SEC GIS WORKSHEET — SKISP
 Filing type: ☐ Initial  ☐ Annual  ☐ Amended
 GIS as of date: ___________
 
@@ -423,8 +423,8 @@ Approved for filing by Board/Corp Sec: ☐
 
 ## Notes
 
-- Cross-reference: **01 SEC Registration Checklist (DTIP-BR-001)**, **03 By-Laws Draft (DTIP-BR-003)**, parent **12 Legal Compliance (PISPAC-REG-012)**.
-- For stock corporations, replace "Members" section with "Stockholders" and include authorized capital structure — PISPAC SK is modeled as **non-stock**.
+- Cross-reference: **01 SEC Registration Checklist (DTIP-BR-001)**, **03 By-Laws Draft (DTIP-BR-003)**, parent **12 Legal Compliance (SKISP-REG-012)**.
+- For stock corporations, replace "Members" section with "Stockholders" and include authorized capital structure — SKISP is modeled as **non-stock**.
 - If SEC introduces enhanced GIS fields for telecommunications entities, amend this guide and notify Compliance Officer.
 
 ---

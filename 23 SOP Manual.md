@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Standard Operating Procedures Manual
+# SKISP Standard Operating Procedures Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-023 |
+| Document ID | SKISP-OPS-023 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **SOP Manual** consolidates **Standard Operating Procedures (SOPs)** for **PISPAC SK** corporate and shared service operations — providing step-by-step instructions referenced by **09 Operations Manual**, **14 NOC Operations**, and **25 HR Manual**.
+This **SOP Manual** consolidates **Standard Operating Procedures (SOPs)** for **SKISP** corporate and shared service operations — providing step-by-step instructions referenced by **09 Operations Manual**, **14 NOC Operations**, and **25 HR Manual**.
 
 SOPs support **Compliance Score — Operations category (12%)** and ISO 9001 process documentation requirements.
 
@@ -41,7 +41,7 @@ SOPs support **Compliance Score — Operations category (12%)** and ISO 9001 pro
 
 ## Scope
 
-PISPAC SK corporate procedures. Member local SOPs optional (templates provided).
+SKISP corporate procedures. Member local SOPs optional (templates provided).
 
 ---
 
@@ -449,9 +449,9 @@ New SOPs: COO assigns ID and owner. Retire obsolete SOPs — mark superseded in 
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-009 | Operations Manual |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
+| SKISP-OPS-009 | Operations Manual |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
 
 ---
 
@@ -463,4 +463,4 @@ New SOPs: COO assigns ID and owner. Retire obsolete SOPs — mark superseded in 
 
 ---
 
-*Part of PISPAC SK Operational Framework. Publish to Knowledge Base when portal live.*
+*Part of SKISP Operational Framework. Publish to Knowledge Base when portal live.*

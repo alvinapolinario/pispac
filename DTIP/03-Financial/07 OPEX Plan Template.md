@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide an **operating expenditure (OPEX) plan template** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** — covering recurring costs to operate **NOC**, **compliance / DTIP program**, **corporate administration**, and **shared alliance services** in support of **Data Transmission Industry Participant (DTIP)** registration and ongoing operations.
+Provide an **operating expenditure (OPEX) plan template** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering recurring costs to operate **NOC**, **compliance / DTIP program**, **corporate administration**, and **shared alliance services** in support of **Data Transmission Industry Participant (DTIP)** registration and ongoing operations.
 
 Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-006** (CAPEX), **DTIP-TEC-007** (Upstream), **DTIP-TEC-015** (NOC Procedures), **DTIP-LEG-003** (Governance).
 
@@ -42,7 +42,7 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-006** (CAPEX), **D
 
 | Field | Value |
 |-------|-------|
-| **Entity** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Entity** | Sultan Kudarat Internet Service Providers Inc. |
 | **Plan year** | [FY 2026 / calendar year] |
 | **OPEX version** | 1.1 Draft |
 | **Prepared by** | [CFO / Treasurer] |
@@ -143,7 +143,7 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-006** (CAPEX), **D
 | Line item | Monthly (₱) | Annual (₱) | Notes |
 |-----------|------------:|-----------:|-------|
 | Monitoring platform support / plugins | 4,000 | 48,000 | LibreNMS/Zabbix stack |
-| Domain, SSL, email hosting | 1,500 | 18,000 | pispacsk.ph |
+| Domain, SSL, email hosting | 1,500 | 18,000 | skisp.ph |
 | Member portal hosting (OPEX portion) | 5,000 | 60,000 | Year 2 ramp if MVP live |
 | Antivirus / endpoint security | 2,000 | 24,000 | NOC workstations |
 | **Subtotal OPEX-05** | **12,500** | **150,000** | |
@@ -351,8 +351,7 @@ DTIP-FIN-007-OPEX-Summary-[YYYY-MM-DD].pdf
 ### CFO Certification (Template)
 
 ```
-I, [NAME], Chief Finance Officer / Treasurer of Provincial Internet Service
-Providers Alliance Corporation of Sultan Kudarat, certify that the attached
+I, [NAME], Chief Finance Officer / Treasurer of Sultan Kudarat Internet Service Providers Inc., certify that the attached
 OPEX Plan for [YEAR] represents the Corporation's planned operating expenditures
 for NOC, compliance, and shared alliance services, and is supported by
 budget assumptions reviewed by the Board on [DATE].

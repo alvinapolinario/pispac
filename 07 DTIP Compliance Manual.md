@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat DTIP Compliance Manual
+# SKISP DTIP Compliance Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-007 |
+| Document ID | SKISP-REG-007 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This **DTIP Compliance Manual** defines the framework for **Data Transmission Infrastructure Provider (DTIP)** registration, ongoing compliance, documentation, reporting, and audit requirements for **PISPAC SK** and its Provincial Operating Partners in **Sultan Kudarat**.
+This **DTIP Compliance Manual** defines the framework for **Data Transmission Infrastructure Provider (DTIP)** registration, ongoing compliance, documentation, reporting, and audit requirements for **SKISP** and its Provincial Operating Partners in **Sultan Kudarat**.
 
-PISPAC SK serves as the **coordinating entity** for provincial ISP alliance compliance — consolidating engineering documentation, regulatory liaison, and compliance monitoring while Members retain local operational responsibility and individual obligations as determined by NTC and DICT.
+SKISP serves as the **coordinating entity** for provincial ISP alliance compliance — consolidating engineering documentation, regulatory liaison, and compliance monitoring while Members retain local operational responsibility and individual obligations as determined by NTC and DICT.
 
 > **Validation Notice:** DTIP registration requirements, application forms, fees, technical standards, and the division of responsibilities between an alliance corporation and member operators **must be validated** with the **National Telecommunications Commission (NTC)**, **DICT**, and qualified **telecommunications legal counsel** before implementation. This manual describes a **recommended compliance framework**, not confirmed regulatory requirements.
 
@@ -33,7 +33,7 @@ PISPAC SK serves as the **coordinating entity** for provincial ISP alliance comp
 
 ## Objectives
 
-1. Define DTIP compliance pathway for PISPAC SK alliance model
+1. Define DTIP compliance pathway for SKISP alliance model
 2. Establish documentation standards for registration and renewal
 3. Clarify corporate vs. member compliance responsibilities
 4. Integrate DTIP compliance with Provincial ISP Compliance Score
@@ -46,7 +46,7 @@ PISPAC SK serves as the **coordinating entity** for provincial ISP alliance comp
 
 ### In Scope
 
-- PISPAC SK corporate DTIP application and maintenance
+- SKISP corporate DTIP application and maintenance
 - Member support documentation for regulatory coordination
 - Engineering and network documentation standards for DTIP
 - Compliance monitoring, audit, and reporting
@@ -68,7 +68,7 @@ PISPAC SK serves as the **coordinating entity** for provincial ISP alliance comp
 |------|-------------|
 | **✔ Legal Requirement (Subject to Validation)** | Confirmed only by NTC/DICT/counsel |
 | **✔ Best Practice** | Industry standard (ISO, ITU, vendor CVD) |
-| **✔ Corporate Policy** | PISPAC SK internal rule |
+| **✔ Corporate Policy** | SKISP internal rule |
 | **✔ Business Recommendation** | Strategic guidance |
 
 ### Applicable Authorities
@@ -77,7 +77,7 @@ PISPAC SK serves as the **coordinating entity** for provincial ISP alliance comp
 |--------|------|
 | **NTC** | Primary telecom regulator; DTIP oversight *(scope to be confirmed)* |
 | **DICT** | National ICT policy; rural connectivity programs |
-| **SEC** | Corporate registration of PISPAC SK |
+| **SEC** | Corporate registration of SKISP |
 | **LGU** | Local permits, tower/site clearances |
 | **BIR** | Tax compliance |
 | **NPC** | Data privacy (subscriber data) |
@@ -90,13 +90,13 @@ PISPAC SK serves as the **coordinating entity** for provincial ISP alliance comp
 
 #### 1.1 Conceptual Model
 
-PISPAC SK operates a **coordinated compliance model**:
+SKISP operates a **coordinated compliance model**:
 
 ```
 NTC / DICT
      │
      ▼
-PISPAC SK (Corporate Compliance Office)
+SKISP (Corporate Compliance Office)
      │── DTIP application & corporate registration
      │── Engineering standards & documentation repository
      │── Regulatory liaison & reporting coordination
@@ -107,13 +107,13 @@ PISPAC SK (Corporate Compliance Office)
      └── POP N (Member)
 ```
 
-**✔ Business Recommendation:** PISPAC SK pursues DTIP registration as the alliance entity providing shared data transmission infrastructure services (monitoring, coordination, standards). Members operate last-mile networks under alliance standards.
+**✔ Business Recommendation:** SKISP pursues DTIP registration as the alliance entity providing shared data transmission infrastructure services (monitoring, coordination, standards). Members operate last-mile networks under alliance standards.
 
 **✔ Legal Requirement (Subject to Validation):** Whether members require separate registrations, endorsements, or notices must be confirmed with NTC. Do not assume single registration covers all member networks without regulatory confirmation.
 
 #### 1.2 Compliance Responsibility Matrix
 
-| Requirement | PISPAC SK | Member (POP) | Validation |
+| Requirement | SKISP | Member (POP) | Validation |
 |-------------|-----------|--------------|------------|
 | SEC corporate registration | Lead | — | SEC |
 | DTIP application (corporate) | Lead | Support docs | NTC |
@@ -166,7 +166,7 @@ PISPAC SK (Corporate Compliance Office)
 
 ### Policy 3 — Required Documentation
 
-#### 3.1 Corporate (PISPAC SK) Documentation Package
+#### 3.1 Corporate (SKISP) Documentation Package
 
 | Document | Description | Update Frequency |
 |----------|-------------|------------------|
@@ -202,7 +202,7 @@ PISPAC SK (Corporate Compliance Office)
 
 - All diagrams: dated, versioned, author identified
 - File formats: PDF (official); editable source (Visio, DWG, KML) archived
-- Storage: PISPAC SK compliance repository + Member Dashboard upload
+- Storage: SKISP compliance repository + Member Dashboard upload
 - Retention: **10 years** minimum
 - Language: English or Filipino; English preferred for NTC submissions
 
@@ -216,7 +216,7 @@ Member networks shall comply with:
 
 | Standard | Reference |
 |----------|-----------|
-| PISPAC SK Technical Standards | **06 Technical Standards** |
+| SKISP Technical Standards | **06 Technical Standards** |
 | Engineering Standards | **08 Engineering Standards** |
 | Engineering Handbook | **28 Engineering Handbook** |
 | Fiber and wireless specifications | Per audit manual |
@@ -263,7 +263,7 @@ The **Regulatory Compliance** category (13% weight) evaluates:
 | Cooperation with NTC/DICT inquiries | 15 |
 | Permit renewals current | 15 |
 
-Full methodology: **22 Quality Assurance (PISPAC-TEC-022)**.
+Full methodology: **22 Quality Assurance (SKISP-TEC-022)**.
 
 #### 5.2 Audit Schedule
 
@@ -274,7 +274,7 @@ Full methodology: **22 Quality Assurance (PISPAC-TEC-022)**.
 | Special audit | As needed | Complaint, incident, score <70 |
 | Pre-renewal audit | 60 days before NTC renewal | Regulatory |
 
-Detailed procedures: **10 Network Audit Manual (PISPAC-TEC-010)**.
+Detailed procedures: **10 Network Audit Manual (SKISP-TEC-010)**.
 
 #### 5.3 Non-Compliance Escalation
 
@@ -290,18 +290,18 @@ Membership sanction if unresolved (per **04 Membership Policy**)
 
 ### Policy 6 — NTC and DICT Liaison
 
-#### 6.1 PISPAC SK as Provincial Liaison
+#### 6.1 SKISP as Provincial Liaison
 
-**✔ Corporate Policy:** PISPAC SK Compliance Officer is the **primary contact** for NTC/DICT matters affecting the alliance, unless NTC directs otherwise.
+**✔ Corporate Policy:** SKISP Compliance Officer is the **primary contact** for NTC/DICT matters affecting the alliance, unless NTC directs otherwise.
 
 | Activity | Procedure |
 |----------|-----------|
 | Incoming NTC correspondence | Log within 24 hours; assign to Member if local |
-| Inspection coordination | Schedule with Member; PISPAC SK representative present |
+| Inspection coordination | Schedule with Member; SKISP representative present |
 | Industry consultation | President or Compliance Officer represents alliance |
 | DICT program applications | Coordinated provincial application where eligible |
 
-#### 6.2 Member Reporting to PISPAC SK
+#### 6.2 Member Reporting to SKISP
 
 Members report to Compliance Officer within **7 days**:
 
@@ -318,7 +318,7 @@ Members report to Compliance Officer within **7 days**:
 
 **✔ Legal Requirement (Subject to Validation):** DTIP registration renewal period, fees, and requirements per current NTC rules.
 
-PISPAC SK renewal process:
+SKISP renewal process:
 
 ```
 T-90 days: Compliance Officer initiates renewal checklist
@@ -372,7 +372,7 @@ T-0: Track approval; update certificates
 2. Compliance Officer notifies affected Member(s) and CTO
 3. Prepare documentation package (48 hours)
 4. Pre-inspection internal checklist
-5. PISPAC SK representative attends with Member
+5. SKISP representative attends with Member
 6. Document findings; remediation plan within NTC deadline
 7. Close-out report to Board
 ```
@@ -470,14 +470,14 @@ Continuous Compliance → Renewal Cycle
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-012 | Legal Compliance |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-TEC-008 | Engineering Standards |
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-GOV-004 | Membership Policy |
+| SKISP-REG-012 | Legal Compliance |
+| SKISP-REG-016 | Risk Management |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-TEC-008 | Engineering Standards |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-GOV-004 | Membership Policy |
 
 ### External References
 
@@ -503,7 +503,7 @@ Continuous Compliance → Renewal Cycle
 | 7 | Tower/site permits | ☐ | ☐ | |
 | 8 | NOC integration confirmation | ☐ | ☐ | |
 
-### Appendix B — Material Change Report (PISPAC Form DTIP-001)
+### Appendix B — Material Change Report (SKISP Form DTIP-001)
 
 ```
 Member: _______________ Date: _______
@@ -517,7 +517,7 @@ Compliance Officer: _______________
 ### Appendix C — NTC Pre-Consultation Question List
 
 1. Is the alliance/coordinated compliance model acceptable for DTIP registration?
-2. What is the division of responsibility between PISPAC SK and member operators?
+2. What is the division of responsibility between SKISP and member operators?
 3. What engineering documentation is required for registration and renewal?
 4. Are members required to hold separate authorizations?
 5. What are current fees, timelines, and inspection requirements?
@@ -533,4 +533,4 @@ Compliance Officer: _______________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Validate all regulatory requirements with NTC, DICT, and legal counsel before implementation.*
+*This document is part of the SKISP Operational Framework. Validate all regulatory requirements with NTC, DICT, and legal counsel before implementation.*

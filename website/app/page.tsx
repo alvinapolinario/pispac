@@ -43,7 +43,7 @@ export default function HomePage() {
             </div>
             <div>
               <p className="text-sm font-bold text-slate-900 dark:text-white">{SITE_NAME}</p>
-              <p className="text-xs text-slate-500">PISPAC Sultan Kudarat</p>
+              <p className="text-xs text-slate-500">SKISP</p>
             </div>
           </Link>
           <div className="hidden flex-1 justify-center md:flex">
@@ -147,7 +147,7 @@ export default function HomePage() {
       <footer className="border-t border-slate-200 bg-slate-100 dark:border-slate-800 dark:bg-slate-950">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-8 text-sm text-slate-600 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8 dark:text-slate-400">
           <p>
-            Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat
+            Sultan Kudarat Internet Service Providers Inc.
           </p>
           <p>{NAVIGATION.length} framework documents · Draft for Review</p>
         </div>

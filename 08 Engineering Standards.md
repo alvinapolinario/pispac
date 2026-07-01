@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Engineering Standards
+# SKISP Engineering Standards
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-008 |
+| Document ID | SKISP-TEC-008 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Engineering Standards** document specifies detailed design, construction, labeling, testing, and acceptance criteria for network infrastructure deployed by **PISPAC SK** members in **Sultan Kudarat** — extending **06 Technical Standards** with field-engineering rules for fiber, wireless, towers, cabinets, and customer premises equipment.
+This **Engineering Standards** document specifies detailed design, construction, labeling, testing, and acceptance criteria for network infrastructure deployed by **SKISP** members in **Sultan Kudarat** — extending **06 Technical Standards** with field-engineering rules for fiber, wireless, towers, cabinets, and customer premises equipment.
 
 All new builds and major upgrades require **Engineering Office design review** per tier entitlements in **04 Membership Policy**.
 
@@ -405,11 +405,11 @@ As-Built → NOC Live → Audit
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-TEC-028 | Engineering Handbook |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-015 | Procurement Policy |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-TEC-028 | Engineering Handbook |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-015 | Procurement Policy |
 
 ---
 
@@ -444,4 +444,4 @@ PON: BNET-OLT1-PON07
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

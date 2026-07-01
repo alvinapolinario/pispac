@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Provide a **Board of Directors resolution** authorizing **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**, appointing a **Compliance Officer**, and designating the **authorized NTC representative** — for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** or equivalent provincial ISP alliance corporation.
+Provide a **Board of Directors resolution** authorizing **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**, appointing a **Compliance Officer**, and designating the **authorized NTC representative** — for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** or equivalent provincial ISP alliance corporation.
 
 Use at the **organizational Board meeting** after SEC registration or at a special Board meeting before DTIP submission. Pair with **DTIP-BR-008 Secretary's Certificate** for NTC binder certification.
 
@@ -43,8 +43,8 @@ Use at the **organizational Board meeting** after SEC registration or at a speci
 
 ### RESOLUTION NO. [2026-___]
 
-**PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT**  
-*(PISPAC Sultan Kudarat / PISPAC SK)*
+**SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.**  
+*(SKISP)*
 
 ---
 
@@ -82,7 +82,7 @@ Use at the **organizational Board meeting** after SEC registration or at a speci
 
 #### III. Resolutions
 
-**RESOLVED**, that the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** is hereby **authorized** to prepare, execute, and submit an application for registration as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**, and to take all actions necessary or incidental thereto, including submission of amendments, supplemental filings, and responses to NTC inquiries and deficiency notices;
+**RESOLVED**, that the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** is hereby **authorized** to prepare, execute, and submit an application for registration as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**, and to take all actions necessary or incidental thereto, including submission of amendments, supplemental filings, and responses to NTC inquiries and deficiency notices;
 
 **RESOLVED FURTHER**, that the Board **approves in principle** the DTIP application strategy and document package described in the **DTIP Submission Package Index (DTIP-SUB-004)** and such technical and operational attachments as the **Chief Technical Officer** and **Compliance Officer** shall finalize for filing, subject to final review by legal counsel;
 
@@ -128,7 +128,7 @@ Use at the **organizational Board meeting** after SEC registration or at a speci
 
 #### IV. Certification
 
-I, **[FULL NAME]**, Corporate Secretary of **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)**, hereby certify that the foregoing is a **true and correct copy** of **Board Resolution No. [2026-___]**, duly adopted at a **[Organizational / Regular / Special] Meeting** of the Board of Directors held on **[DD Month YYYY]** at **[Place]**, at which a **quorum** was present and acting.
+I, **[FULL NAME]**, Corporate Secretary of **Sultan Kudarat Internet Service Providers Inc. (SKISP)**, hereby certify that the foregoing is a **true and correct copy** of **Board Resolution No. [2026-___]**, duly adopted at a **[Organizational / Regular / Special] Meeting** of the Board of Directors held on **[DD Month YYYY]** at **[Place]**, at which a **quorum** was present and acting.
 
 **IN WITNESS WHEREOF**, I have hereunto set my hand this **[DD]** day of **[Month YYYY]** at **[City/Municipality, Province]**, Philippines.
 
@@ -167,14 +167,14 @@ The Board acknowledges the following document categories as part of the authoriz
 
 | Field | Information |
 |-------|-------------|
-| **Corporation** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Corporation** | Sultan Kudarat Internet Service Providers Inc. |
 | **SEC registration no.** | [___________] |
 | **Principal office** | [Address, Sultan Kudarat] |
 | **DTIP authorized representative** | [Full name], Compliance Officer |
 | **Position** | Compliance Officer / NTC Liaison |
 | **Office phone** | [+63 ___] |
 | **Mobile (24/7 regulatory)** | [+63 ___] |
-| **Email** | [compliance@pispacsk.ph] |
+| **Email** | [compliance@skisp.ph] |
 | **Alternate representative** | [Name], President — [email / phone] |
 | **Technical contact** | [Name], CTO — [email / phone] |
 | **Legal counsel** | [Firm / Attorney] — [email / phone] |
@@ -188,7 +188,7 @@ The Board acknowledges the following document categories as part of the authoriz
 If NTC application space is limited, the following extract may be attached or quoted:
 
 > **EXTRACT OF BOARD RESOLUTION NO. [2026-___]**  
-> Adopted [DD Month YYYY]. The Board of Directors of **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** authorized the Corporation to apply for **Data Transmission Industry Participant (DTIP)** registration with the **NTC** and appointed **[Name]** as **Compliance Officer** and **authorized NTC representative** with power to sign, submit, receive notices, and coordinate the DTIP application and compliance filings, subject to the full resolution on file with the Corporate Secretary.
+> Adopted [DD Month YYYY]. The Board of Directors of **Sultan Kudarat Internet Service Providers Inc.** authorized the Corporation to apply for **Data Transmission Industry Participant (DTIP)** registration with the **NTC** and appointed **[Name]** as **Compliance Officer** and **authorized NTC representative** with power to sign, submit, receive notices, and coordinate the DTIP application and compliance filings, subject to the full resolution on file with the Corporate Secretary.
 
 ---
 

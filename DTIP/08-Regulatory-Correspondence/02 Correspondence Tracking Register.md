@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Master log for **all regulatory correspondence** sent to or received from agencies — especially **NTC Region 12** — related to PISPAC SK **DTIP** registration, pre-consultation, and member education activities.
+Master log for **all regulatory correspondence** sent to or received from agencies — especially **NTC Region 12** — related to SKISP **DTIP** registration, pre-consultation, and member education activities.
 
 ---
 
@@ -72,12 +72,12 @@ Use this section for the **first correspondence item** (NTC DTIP briefing reques
 | **Reference No.** | COR-2026-001 |
 | **Document ID** | DTIP-COR-001 |
 | **Type** | Formal request letter |
-| **Direction** | Outbound (PISPAC SK → NTC) |
+| **Direction** | Outbound (SKISP → NTC) |
 | **Agency** | National Telecommunications Commission — Region 12 (SOCCSKSARGEN) |
 | **Addressee** | Engr. Froilan B. Jamias, Regional Director |
 | **Agency address** | Macagba St., Brgy. GPS, Koronadal City, South Cotabato |
 | **Subject** | Request for NTC Representative — Briefing on Data Transmission Industry Participant (DTIP) Registration |
-| **Purpose** | Invite NTC to send a representative to a PISPAC SK group meeting so provincial ISPs can learn about DTIP requirements and application process |
+| **Purpose** | Invite NTC to send a representative to a SKISP group meeting so provincial ISPs can learn about DTIP requirements and application process |
 | **Status** | Draft |
 | **Owner** | Compliance Officer |
 | **Reviewer** | President / Board of Directors |
@@ -125,10 +125,10 @@ Use this section for the **first correspondence item** (NTC DTIP briefing reques
 |-------|-------|
 | **Actual meeting date** | [ ] |
 | **NTC attendees** | [Names] |
-| **PISPAC / ISP attendees (count)** | [ ] |
+| **SKISP / ISP attendees (count)** | [ ] |
 | **Minutes reference** | [File path or meeting no.] |
 | **Key topics covered** | DTIP overview, requirements, application process, Q&A |
-| **Action items for PISPAC SK** | [ ] |
+| **Action items for SKISP** | [ ] |
 | **Follow-up with NTC required?** | ☐ Yes  ☐ No |
 
 ---
@@ -170,5 +170,5 @@ Copy this block when adding correspondence:
 ## Cursor Drafting Prompt
 
 ```
-Add a new row to the PISPAC SK Correspondence Tracking Register for an inbound NTC response to COR-2026-001, including confirmed meeting date and assigned NTC representative.
+Add a new row to the SKISP Correspondence Tracking Register for an inbound NTC response to COR-2026-001, including confirmed meeting date and assigned NTC representative.
 ```

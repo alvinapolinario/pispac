@@ -13,7 +13,7 @@ Last Updated: June 2026
 
 ## Purpose
 
-Document **Internet upstream connectivity** for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — including provider identity, **committed capacity**, **ASN and BGP peering**, **public IP allocations**, **contract terms**, and **redundancy / failover** design.
+Document **Internet upstream connectivity** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — including provider identity, **committed capacity**, **ASN and BGP peering**, **public IP allocations**, **contract terms**, and **redundancy / failover** design.
 
 This document expands **DTIP-TEC-001** Section 5 and supports **DTIP-TEC-008 IP Addressing Plan**, **DTIP-TEC-011 Redundancy and Failover Plan**, and **DTIP-TEC-010 Bandwidth Capacity Plan**.
 
@@ -42,7 +42,7 @@ This document expands **DTIP-TEC-001** Section 5 and supports **DTIP-TEC-008 IP 
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **Upstream model** | Dual diverse IP transit at corporate NOC hub |
 | **Hub site** | POP-000 — [Address, Isulan, Sultan Kudarat] |
 | **Document version** | 1.1 Draft |
@@ -52,7 +52,7 @@ This document expands **DTIP-TEC-001** Section 5 and supports **DTIP-TEC-008 IP 
 
 ## 1. Upstream Architecture Summary
 
-PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / core hub** — two independent national **IP transit** or **Dedicated Internet Access (DIA)** providers on **physically diverse paths** where commercially available.
+SKISP operates a **dual-upstream Internet edge** at the alliance **NOC / core hub** — two independent national **IP transit** or **Dedicated Internet Access (DIA)** providers on **physically diverse paths** where commercially available.
 
 ```
                     ┌─────────────────────────────────────┐
@@ -71,7 +71,7 @@ PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / cor
               └──────────┬─────────┘                    │
                          │                              │
               ┌──────────▼──────────────────────────┐  │
-              │   PISPAC SK Core Router Pair         │  │
+              │   SKISP Core Router Pair         │  │
               │   AS[XXXXX] — BGP multihomed         │  │
               │   POP-000 NOC Hub, Isulan            │  │
               └──────────┬──────────────────────────┘  │
@@ -95,7 +95,7 @@ PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / cor
 
 | Model | Description | DTIP reporting |
 |-------|-------------|----------------|
-| **A — Alliance transit (primary)** | Members use PISPAC SK hub as Internet gateway via backbone | Core upstream in this document; members as downstream |
+| **A — Alliance transit (primary)** | Members use SKISP hub as Internet gateway via backbone | Core upstream in this document; members as downstream |
 | **B — Member-direct upstream** | Member maintains own ISP transit contract | Member submits supplemental sheet (Section 10) |
 | **C — Hybrid** | Critical members direct; others via alliance | Both Section 4–9 and Section 10 |
 
@@ -103,11 +103,11 @@ PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / cor
 
 ---
 
-## 2. PISPAC SK Autonomous System (ASN)
+## 2. SKISP Autonomous System (ASN)
 
 | Field | Value |
 |-------|-------|
-| **Organization** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Organization** | Sultan Kudarat Internet Service Providers Inc. |
 | **ASN** | AS[XXXXX] *(apply via APNIC or provider-sponsored)* |
 | **RIR** | APNIC |
 | **Registration status** | ☐ Applied  ☐ Allocated  ☐ Provider-private ASN |
@@ -163,9 +163,9 @@ PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / cor
 | **Peering type** | eBGP |
 | **Session count** | 2 *(primary + secondary router for redundancy)* |
 | **Provider peer IP (primary)** | `[x.x.x.x]` |
-| **PISPAC peer IP (primary)** | `10.100.5.1` *(handoff subnet — TEC-008)* |
+| **SKISP peer IP (primary)** | `10.100.5.1` *(handoff subnet — TEC-008)* |
 | **Provider peer IP (secondary)** | `[x.x.x.x]` |
-| **PISPAC peer IP (secondary)** | `10.100.5.2` |
+| **SKISP peer IP (secondary)** | `10.100.5.2` |
 | **MD5 authentication** | Enabled |
 | **Prefixes sent** | `[203.x.x.0/24]` + aggregates |
 | **Prefixes received** | Full routing table or default `0.0.0.0/0` |
@@ -229,9 +229,9 @@ PISPAC SK operates a **dual-upstream Internet edge** at the alliance **NOC / cor
 | **Peering type** | eBGP |
 | **Session count** | 2 |
 | **Provider peer IP (primary)** | `[y.y.y.y]` |
-| **PISPAC peer IP (primary)** | `10.100.5.5` |
+| **SKISP peer IP (primary)** | `10.100.5.5` |
 | **Provider peer IP (secondary)** | `[y.y.y.y]` |
-| **PISPAC peer IP (secondary)** | `10.100.5.6` |
+| **SKISP peer IP (secondary)** | `10.100.5.6` |
 | **MD5 authentication** | Enabled |
 | **Prefixes sent** | Same as Provider A |
 | **Prefixes received** | Default route or full table |
@@ -423,11 +423,11 @@ For members maintaining **independent upstream** contracts:
 
 ## 11. Master Provider Summary Table
 
-| Provider | Service | Capacity (CIR) | Port | Contract term | Provider ASN | PISPAC peer subnet | Role | Contact |
+| Provider | Service | Capacity (CIR) | Port | Contract term | Provider ASN | SKISP peer subnet | Role | Contact |
 |----------|---------|----------------|------|---------------|--------------|-------------------|------|---------|
 | Provider A | IP transit / DIA | 1 Gbps | 1 G | [24–36 mo] | AS[64500] | 10.100.5.0/29 | Primary | [NOC email] |
 | Provider B | IP transit / DIA | 500 Mbps | 1 G | [24–36 mo] | AS[64501] | 10.100.5.8/29 | Backup | [NOC email] |
-| **PISPAC SK** | — | — | — | — | **AS[XXXXX]** | 10.100.5.0/24 | Applicant ASN | CTO |
+| **SKISP** | — | — | — | — | **AS[XXXXX]** | 10.100.5.0/24 | Applicant ASN | CTO |
 
 ---
 

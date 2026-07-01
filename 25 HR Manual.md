@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Human Resources Manual
+# SKISP Human Resources Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-025 |
+| Document ID | SKISP-OPS-025 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Administrative Office | | |
+| Prepared By | SKISP Administrative Office | | |
 | Reviewed By | Board of Directors | | |
 | Approved By | President | | |
 
@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This **Human Resources Manual** establishes employment policies, organizational staffing standards, recruitment procedures, compensation framework, performance management, and workplace compliance for **PISPAC SK** corporate staff and shared service teams.
+This **Human Resources Manual** establishes employment policies, organizational staffing standards, recruitment procedures, compensation framework, performance management, and workplace compliance for **SKISP** corporate staff and shared service teams.
 
-PISPAC SK employs personnel to operate the shared NOC, Engineering Office, Compliance program, Accounting, Legal coordination, Procurement, Training Center, and Administrative functions. Members (Provincial Operating Partners) are **independent operators** with their own employees; this Manual provides **optional HR templates and guidance** for Members while binding PISPAC SK as employer of its corporate workforce.
+SKISP employs personnel to operate the shared NOC, Engineering Office, Compliance program, Accounting, Legal coordination, Procurement, Training Center, and Administrative functions. Members (Provincial Operating Partners) are **independent operators** with their own employees; this Manual provides **optional HR templates and guidance** for Members while binding SKISP as employer of its corporate workforce.
 
 > **Validation Notice:** Employment practices must comply with the **Labor Code of the Philippines**, **SSS**, **PhilHealth**, **Pag-IBIG**, **BIR** withholding rules, **Data Privacy Act (RA 10173)**, and **DOLE** regulations. This Manual should be validated with qualified HR counsel and a CPA before implementation.
 
@@ -33,7 +33,7 @@ PISPAC SK employs personnel to operate the shared NOC, Engineering Office, Compl
 
 ## Objectives
 
-1. Define organizational structure and staffing for PISPAC SK corporate operations
+1. Define organizational structure and staffing for SKISP corporate operations
 2. Establish recruitment, selection, and onboarding procedures
 3. Define compensation, benefits, and payroll policies
 4. Implement performance management and discipline procedures
@@ -47,9 +47,9 @@ PISPAC SK employs personnel to operate the shared NOC, Engineering Office, Compl
 
 ### In Scope
 
-- All PISPAC SK employees (regular, probationary, contractual, part-time)
+- All SKISP employees (regular, probationary, contractual, part-time)
 - Officers who are also employees (dual role compensation documented separately)
-- Interns and trainees under PISPAC SK programs
+- Interns and trainees under SKISP programs
 - HR templates shared with Members (advisory)
 
 ### Out of Scope
@@ -109,9 +109,9 @@ President
 
 ### Policy 2 — Equal Opportunity and Non-Discrimination
 
-**2.1** PISPAC SK provides equal employment opportunity regardless of gender, age, religion, ethnicity, disability, or political affiliation, consistent with Philippine law.
+**2.1** SKISP provides equal employment opportunity regardless of gender, age, religion, ethnicity, disability, or political affiliation, consistent with Philippine law.
 
-**2.2** PISPAC SK encourages hiring of qualified personnel from Sultan Kudarat province.
+**2.2** SKISP encourages hiring of qualified personnel from Sultan Kudarat province.
 
 **2.3** Harassment, discrimination, and bullying are prohibited. Violations subject to discipline up to termination.
 
@@ -297,14 +297,14 @@ Technical staff performance includes KPIs aligned with NOC uptime, audit quality
 
 **8.1 Mandatory Onboarding (All Employees)**
 
-- PISPAC SK mission, governance, and policies
+- SKISP mission, governance, and policies
 - Data privacy and confidentiality
 - Workplace safety
 - Role-specific systems training (portal, NOC tools)
 
 **8.2 Technical Staff**
 
-- Annual certification maintenance (vendor or PISPAC SK program)
+- Annual certification maintenance (vendor or SKISP program)
 - Minimum **40 hours** continuing education per year
 
 **8.3 Leadership Development**
@@ -314,7 +314,7 @@ Technical staff performance includes KPIs aligned with NOC uptime, audit quality
 
 **8.4 Member HR Support**
 
-PISPAC SK provides **template employment contracts**, job descriptions, and safety checklists for Member use (non-binding advisory).
+SKISP provides **template employment contracts**, job descriptions, and safety checklists for Member use (non-binding advisory).
 
 ---
 
@@ -370,7 +370,7 @@ Termination
 
 ### Policy 11 — Health, Safety, and Welfare
 
-**11.1** PISPAC SK maintains safe office and NOC environments per **OSHC** standards.
+**11.1** SKISP maintains safe office and NOC environments per **OSHC** standards.
 
 **11.2** Field visits (engineering audits) require safety briefing, PPE, and buddy system for tower/fiber work.
 
@@ -382,7 +382,7 @@ Termination
 
 ### Policy 12 — Data Privacy (HR Records)
 
-**12.1** Employee personal data processed per **RA 10173** and **32 Privacy Policy & Notices (PISPAC-REG-032)**.
+**12.1** Employee personal data processed per **RA 10173** and **32 Privacy Policy & Notices (SKISP-REG-032)**.
 
 **12.2** HR records retained **10 years** post-separation minimum (or per BIR/SSS requirements).
 
@@ -420,7 +420,7 @@ Month 5: Probation review
 ### Procedure 2 — Leave Application
 
 ```
-Employee submits PISPAC Form HR-002 →
+Employee submits SKISP Form HR-002 →
 Department Head approves →
 HR records →
 CFO notified for payroll adjustment (if unpaid leave)
@@ -522,13 +522,13 @@ Separation → Clearance → Archive
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-OPS-020 | Member Agreement |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-OPS-024 | Business Continuity Plan |
-| PISPAC-MBR-029 | Training & Certification Program |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-OPS-020 | Member Agreement |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-OPS-024 | Business Continuity Plan |
+| SKISP-MBR-029 | Training & Certification Program |
 
 ### External References
 
@@ -541,7 +541,7 @@ Separation → Clearance → Archive
 
 ## Appendices
 
-### Appendix A — Pre-Employment Checklist (PISPAC Form HR-001)
+### Appendix A — Pre-Employment Checklist (SKISP Form HR-001)
 
 | Item | Received | Verified By |
 |------|----------|-------------|
@@ -554,7 +554,7 @@ Separation → Clearance → Archive
 | Employment contract signed | ☐ | |
 | Policy acknowledgment signed | ☐ | |
 
-### Appendix B — Leave Form (PISPAC Form HR-002)
+### Appendix B — Leave Form (SKISP Form HR-002)
 
 ```
 Employee: _______________ Department: _______________
@@ -582,8 +582,8 @@ Approved: Supervisor _________ HR _________
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Administrative Office | Initial release |
+| 1.0 | [Date] | SKISP Administrative Office | Initial release |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

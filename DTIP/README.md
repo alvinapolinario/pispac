@@ -1,6 +1,6 @@
 # DTIP Registration Application Workspace
 
-**Provincial Internet Service Providers Alliance Corporation — Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
 | Workspace ID | DTIP-WS-001 |
 |--------------|---------------|
@@ -16,7 +16,7 @@ This workspace is a **Markdown-based documentation repository** for preparing, t
 
 It is **not** a web application. There is no database, login system, or frontend app — only folders, Markdown files, checklists, templates, tables, and document drafts.
 
-This workspace complements the main **PISPAC SK Operational Framework** in the parent repository (`../`) by focusing specifically on **regulatory application readiness**.
+This workspace complements the main **SKISP Operational Framework** in the parent repository (`../`) by focusing specifically on **regulatory application readiness**.
 
 ---
 
@@ -119,7 +119,7 @@ DTIP/
 
 ---
 
-## Relationship to PISPAC SK Framework
+## Relationship to SKISP Framework
 
 Many drafts in this workspace can be **cross-filled** from approved documents in the parent repository:
 
@@ -148,4 +148,4 @@ Many drafts in this workspace can be **cross-filled** from approved documents in
 
 ---
 
-*PISPAC SK Founding Committee · June 2026*
+*SKISP Founding Committee · June 2026*

@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Cybersecurity Manual
+# SKISP Cybersecurity Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-017 |
+| Document ID | SKISP-REG-017 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Cybersecurity Manual** establishes the information security program for **PISPAC SK** shared services (NOC, portal, compliance systems) and sets **minimum security standards** for Provincial Operating Partner networks handling subscriber data and alliance integrations.
+This **Cybersecurity Manual** establishes the information security program for **SKISP** shared services (NOC, portal, compliance systems) and sets **minimum security standards** for Provincial Operating Partner networks handling subscriber data and alliance integrations.
 
 The program aligns with **ISO/IEC 27001:2022** control objectives and **RA 10173 (Data Privacy Act)** requirements, integrated with **Provincial ISP Compliance Score** — Security category (15% weight).
 
@@ -33,7 +33,7 @@ The program aligns with **ISO/IEC 27001:2022** control objectives and **RA 10173
 
 ## Objectives
 
-1. Protect PISPAC SK corporate and member-shared information assets
+1. Protect SKISP corporate and member-shared information assets
 2. Define security controls for NOC, portal, and office systems
 3. Establish minimum member network security standards
 4. Provide incident detection, response, and recovery procedures
@@ -46,7 +46,7 @@ The program aligns with **ISO/IEC 27001:2022** control objectives and **RA 10173
 
 ### In Scope
 
-- PISPAC SK corporate IT (NOC, servers, workstations, network)
+- SKISP corporate IT (NOC, servers, workstations, network)
 - Member Portal and compliance dashboards
 - NOC monitoring integrations (SNMP, API, VPN to member core)
 - Security policies, procedures, and training
@@ -131,7 +131,7 @@ The program aligns with **ISO/IEC 27001:2022** control objectives and **RA 10173
 
 ### Policy 4 — Network Security Architecture
 
-#### 4.1 PISPAC SK Corporate Network Zones
+#### 4.1 SKISP Corporate Network Zones
 
 ```
 Internet → Firewall → DMZ (portal, public web) →
@@ -233,7 +233,7 @@ Detect → Contain → Eradicate → Recover → Lessons Learned
 
 #### 8.3 Member Cyber Incidents
 
-Members report SEV-1/SEV-2 affecting alliance integration within **1 hour** to NOC. PISPAC SK provides coordination support; Member retains primary response responsibility for local network.
+Members report SEV-1/SEV-2 affecting alliance integration within **1 hour** to NOC. SKISP provides coordination support; Member retains primary response responsibility for local network.
 
 ---
 
@@ -409,13 +409,13 @@ Compliance log → Audit evidence
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-012 | Legal Compliance |
-| PISPAC-REG-016 | Risk Management |
-| PISPAC-REG-018 | Disaster Recovery |
-| PISPAC-REG-024 | Business Continuity Plan |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-025 | HR Manual |
+| SKISP-REG-012 | Legal Compliance |
+| SKISP-REG-016 | Risk Management |
+| SKISP-REG-018 | Disaster Recovery |
+| SKISP-REG-024 | Business Continuity Plan |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-025 | HR Manual |
 
 ### External References
 
@@ -441,7 +441,7 @@ Compliance log → Audit evidence
 | 7 | Subscriber WiFi isolation | ☐ | ☐ | ☐ |
 | 8 | Syslog enabled | ☐ | ☐ | ☐ |
 
-### Appendix B — Incident Report Form (PISPAC Form SEC-001)
+### Appendix B — Incident Report Form (SKISP Form SEC-001)
 
 ```
 Incident ID: _______ Severity: SEV-___
@@ -467,4 +467,4 @@ NPC notification required: ☐ TBD ☐ Yes ☐ No
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

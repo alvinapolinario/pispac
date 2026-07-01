@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Technical Standards
+# SKISP Technical Standards
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-006 |
+| Document ID | SKISP-TEC-006 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Technical Standards** document defines province-wide baseline technical requirements for all **PISPAC SK** Provincial Operating Partners in **Sultan Kudarat** — covering network architecture, fiber and wireless systems, IP addressing, power, monitoring, performance, and documentation.
+This **Technical Standards** document defines province-wide baseline technical requirements for all **SKISP** Provincial Operating Partners in **Sultan Kudarat** — covering network architecture, fiber and wireless systems, IP addressing, power, monitoring, performance, and documentation.
 
 These standards support **DTIP compliance (07)**, **engineering design (08)**, **network audits (10)**, and the **Provincial ISP Compliance Score — Engineering category (15%)**.
 
@@ -129,7 +129,7 @@ Upstream/Transit ──► Member Core Router/Firewall ──► Distribution (O
 
 #### 3.1 Frequency and Licensing
 
-**✔ Legal Requirement (Subject to Validation):** Operators must hold applicable **NTC radio authorization** for frequencies used. PISPAC SK does not substitute for member spectrum licenses.
+**✔ Legal Requirement (Subject to Validation):** Operators must hold applicable **NTC radio authorization** for frequencies used. SKISP does not substitute for member spectrum licenses.
 
 #### 3.2 Link Design
 
@@ -172,7 +172,7 @@ Upstream/Transit ──► Member Core Router/Firewall ──► Distribution (O
 | CGNAT | Documented if used; subscriber disclosure recommended |
 | IPv6 | Dual-stack or IPv6-ready recommended for new builds |
 | Management IPs | Dedicated subnet; not subscriber-accessible |
-| IP plan format | PISPAC SK template in portal |
+| IP plan format | SKISP template in portal |
 
 #### 4.2 Routing and DNS
 
@@ -303,7 +303,7 @@ Non-compliance with mandatory standards affects **Compliance Score — Engineeri
 ### Procedure 1 — Technical Standards Exception Request
 
 ```
-1. Member submits PISPAC Form TS-001 with engineering justification
+1. Member submits SKISP Form TS-001 with engineering justification
 2. Engineering Team reviews (10 business days)
 3. CTO approves/denies with conditions
 4. Documented exception valid 12 months or until redesign
@@ -344,7 +344,7 @@ Annual audit → Score update → Continuous improvement
 2. **Document before deploy** — not after audit failure
 3. **Test optical levels** at every new ONU activation
 4. **Plan wireless channels** province-wide via engineering coordination
-5. **Use PISPAC SK procurement** for standards-compliant equipment
+5. **Use SKISP procurement** for standards-compliant equipment
 
 ---
 
@@ -395,14 +395,14 @@ Annual audit → Score update → Continuous improvement
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-008 | Engineering Standards |
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-TEC-014 | NOC Operations |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-TEC-028 | Engineering Handbook |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-OPS-021 | Service Level Agreement |
+| SKISP-TEC-008 | Engineering Standards |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-TEC-014 | NOC Operations |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-TEC-028 | Engineering Handbook |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-OPS-021 | Service Level Agreement |
 
 ### External References
 
@@ -425,7 +425,7 @@ Annual audit → Score update → Continuous improvement
 | Aggregation switch | ✔ | Recommended | If present |
 | Critical PTMP AP | ✔ | Optional | Recommended |
 
-### Appendix B — Technical Standards Exception Form (PISPAC Form TS-001)
+### Appendix B — Technical Standards Exception Form (SKISP Form TS-001)
 
 ```
 Member: _______________ Standard reference: _______
@@ -445,4 +445,4 @@ CTO decision: ☐ Approved ☐ Denied  Date: _______
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

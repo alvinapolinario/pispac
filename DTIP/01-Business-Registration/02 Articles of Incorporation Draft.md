@@ -15,7 +15,7 @@ Last Updated: June 2026
 
 Working draft of **Articles of Incorporation** for SEC filing under the **Revised Corporation Code (Republic Act No. 11232)** — for a **non-stock, member-based provincial ISP alliance corporation** formed by independent Internet service operators in one province, to apply as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**.
 
-Cross-reference: **DTIP-BR-001** (SEC Checklist), **DTIP-BR-003** (By-Laws), parent **03 Constitution and By-Laws (PISPAC-GOV-003)**.
+Cross-reference: **DTIP-BR-001** (SEC Checklist), **DTIP-BR-003** (By-Laws), parent **03 Constitution and By-Laws (SKISP-GOV-003)**.
 
 ---
 
@@ -40,9 +40,9 @@ Cross-reference: **DTIP-BR-001** (SEC Checklist), **DTIP-BR-003** (By-Laws), par
 
 ## OF
 
-## PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT
+## SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.
 
-*(hereinafter referred to as **"PISPAC Sultan Kudarat"**, **"PISPAC SK"**, or the **"Corporation"**)*
+*(hereinafter referred to as **"SKISP"**, or the **"Corporation"**)*
 
 ---
 
@@ -56,9 +56,9 @@ We, the undersigned incorporators, all of legal age and majority, Filipinos / ci
 
 **Section 1.** The name of this Corporation shall be:
 
-### **PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT**
+### **SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.**
 
-**Section 2.** The Corporation may use the trade names **"PISPAC Sultan Kudarat"** and **"PISPAC SK"** in commerce, subject to applicable DTI and regulatory rules.
+**Section 2.** The Corporation may use the trade names **"SKISP"** in commerce, subject to applicable DTI and regulatory rules.
 
 ---
 
@@ -462,7 +462,7 @@ CITY/MUNICIPALITY OF ________  )
 BEFORE ME, a Notary Public, personally appeared the above-named persons,
 known to me or proven to me through competent evidence of identity to be
 the same persons who executed the foregoing Articles of Incorporation of
-PROVINCIAL INTERNET SERVICE PROVIDERS ALLIANCE CORPORATION OF SULTAN KUDARAT,
+SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.,
 consisting of ___ pages, including this page, and they acknowledged to me
 that the same is their free and voluntary act and deed.
 

@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Quality Assurance Manual
+# SKISP Quality Assurance Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-022 |
+| Document ID | SKISP-TEC-022 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Quality Assurance Manual** defines the **Provincial ISP Compliance Score** — the annual certification system that rates every **PISPAC SK** Provincial Operating Partner across **nine weighted categories**, producing **Platinum, Gold, Silver, Bronze**, or **Improvement Required** ratings.
+This **Quality Assurance Manual** defines the **Provincial ISP Compliance Score** — the annual certification system that rates every **SKISP** Provincial Operating Partner across **nine weighted categories**, producing **Platinum, Gold, Silver, Bronze**, or **Improvement Required** ratings.
 
 The system aligns with **ISO 9001:2015** quality management principles (customer focus, process approach, continual improvement) and integrates audit procedures from **10 Network Audit Manual**, SLAs from **21 Service Level Agreement**, and policies across the operational framework.
 
@@ -42,7 +42,7 @@ The system aligns with **ISO 9001:2015** quality management principles (customer
 
 ## Scope
 
-- All PISPAC SK members (annual scoring mandatory)
+- All SKISP members (annual scoring mandatory)
 - Compliance Officer and audit team scoring execution
 - Membership Committee and Board use of scores for sanctions/privileges
 - Public directory display (rating level only — not detailed findings)
@@ -213,7 +213,7 @@ Per **17 Cybersecurity** Policy 12 rubric:
 
 | Criterion | Points | Measurement |
 |-----------|--------|-------------|
-| PISPAC SK fees current | 30 | Zero if >30 days overdue |
+| SKISP fees current | 30 | Zero if >30 days overdue |
 | BIR OR/invoice compliance | 25 | Sample |
 | Subscriber billing integrity | 25 | Sample audit |
 | Basic bookkeeping | 20 | Records available |
@@ -271,7 +271,7 @@ Per **07 DTIP** Policy 5.1:
 
 ### Policy 6 — Quality Management System (ISO 9001 Alignment)
 
-| ISO 9001 Theme | PISPAC SK Implementation |
+| ISO 9001 Theme | SKISP Implementation |
 |----------------|-------------------------|
 | Customer focus | Subscriber SLA in Customer Service domain |
 | Leadership | Board oversight of provincial average score |
@@ -281,7 +281,7 @@ Per **07 DTIP** Policy 5.1:
 | Evidence-based decisions | NOC data, ticket samples, test results |
 | Relationship management | Member remediation support |
 
-**✔ Best Practice:** Optional ISO 9001 certification for PISPAC SK corporate office Year 4+.
+**✔ Best Practice:** Optional ISO 9001 certification for SKISP corporate office Year 4+.
 
 ---
 
@@ -300,7 +300,7 @@ Per **07 DTIP** Policy 5.1:
 
 ### Policy 8 — Provincial Benchmarking
 
-**✔ Corporate Policy:** PISPAC SK publishes annually:
+**✔ Corporate Policy:** SKISP publishes annually:
 
 - Provincial average score
 - Percentage by rating tier
@@ -365,7 +365,7 @@ Members scoring Bronze or below receive:
 ### Procedure 2 — Score Dispute
 
 ```
-Member submits PISPAC Form QA-001 within 10 days →
+Member submits SKISP Form QA-001 within 10 days →
 Compliance Committee review →
 Site revisit if needed →
 Decision within 15 days →
@@ -456,12 +456,12 @@ Certification → Public Directory → Remediation → Improve → Re-audit
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-TEC-010 | Network Audit Manual |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-GOV-026 | Branding Guidelines |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-MBR-029 | Training & Certification Program |
-| PISPAC-REG-007 | DTIP Compliance Manual |
+| SKISP-TEC-010 | Network Audit Manual |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-GOV-026 | Branding Guidelines |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-MBR-029 | Training & Certification Program |
+| SKISP-REG-007 | DTIP Compliance Manual |
 
 ### External References
 
@@ -472,7 +472,7 @@ Certification → Public Directory → Remediation → Improve → Re-audit
 
 ## Appendices
 
-### Appendix A — Score Summary Sheet (PISPAC Form QA-002)
+### Appendix A — Score Summary Sheet (SKISP Form QA-002)
 
 | Domain | Raw Score | Weight | Weighted |
 |--------|-----------|--------|----------|
@@ -526,4 +526,4 @@ BCP             █████ 5%
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Approved by the Board of Directors.*
+*This document is part of the SKISP Operational Framework. Approved by the Board of Directors.*

@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Finance and Accounting Manual
+# SKISP Finance and Accounting Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-FIN-011 |
+| Document ID | SKISP-FIN-011 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Finance and Accounting Manual** establishes financial governance, budgeting, accounting policies, member billing, internal controls, tax compliance, and audit requirements for **PISPAC SK** — supporting **Compliance Score — Financial Compliance category (12%)** and **05 Governance Framework** disbursement authority.
+This **Finance and Accounting Manual** establishes financial governance, budgeting, accounting policies, member billing, internal controls, tax compliance, and audit requirements for **SKISP** — supporting **Compliance Score — Financial Compliance category (12%)** and **05 Governance Framework** disbursement authority.
 
 > **Validation Notice:** Tax rates, filing deadlines, and accounting standards must be validated with a **Certified Public Accountant (CPA)** and **BIR** regulations before implementation.
 
@@ -42,7 +42,7 @@ This **Finance and Accounting Manual** establishes financial governance, budgeti
 
 ## Scope
 
-- PISPAC SK corporate finances (non-stock corporation)
+- SKISP corporate finances (non-stock corporation)
 - Member assessments and shared service billing
 - Not member operator individual books (advisory templates only)
 
@@ -247,7 +247,7 @@ Cross-reference **15 Procurement Policy**:
 
 #### 7.1 Member Tax Guidance (Advisory)
 
-Members responsible for own subscriber revenue taxation. PISPAC SK provides **template guidance only** — not tax advice.
+Members responsible for own subscriber revenue taxation. SKISP provides **template guidance only** — not tax advice.
 
 ---
 
@@ -293,7 +293,7 @@ Per **22 Quality Assurance**:
 
 | Criterion | Verification |
 |-----------|--------------|
-| PISPAC SK fees current | AR system |
+| SKISP fees current | AR system |
 | BIR OR/invoice sample | Audit |
 | Subscriber billing sample | Member records |
 | Bookkeeping available | Desk review |
@@ -416,12 +416,12 @@ Reconciliation → Financial reporting
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-OPS-015 | Procurement Policy |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-OPS-030 | Digital Transformation Roadmap |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-OPS-015 | Procurement Policy |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-OPS-030 | Digital Transformation Roadmap |
 
 ---
 
@@ -455,4 +455,4 @@ TOTAL DUE                                 PHP 19,850.00
 
 ---
 
-*Validate tax and accounting treatment with CPA. Part of PISPAC SK Operational Framework.*
+*Validate tax and accounting treatment with CPA. Part of SKISP Operational Framework.*

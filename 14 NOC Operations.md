@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat NOC Operations Manual
+# SKISP NOC Operations Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-TEC-014 |
+| Document ID | SKISP-TEC-014 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **NOC Operations Manual** defines the organization, tools, procedures, and service levels for the **PISPAC SK Provincial Network Operations Center** — providing shared monitoring, incident management, and escalation for member networks across **Sultan Kudarat**.
+This **NOC Operations Manual** defines the organization, tools, procedures, and service levels for the **SKISP Provincial Network Operations Center** — providing shared monitoring, incident management, and escalation for member networks across **Sultan Kudarat**.
 
 NOC operations implement **21 Service Level Agreement** response targets and support **Compliance Score — Operations category (12%)**.
 
@@ -42,7 +42,7 @@ NOC operations implement **21 Service Level Agreement** response targets and sup
 
 ## Scope
 
-- PISPAC SK centralized NOC facility and remote operations
+- SKISP centralized NOC facility and remote operations
 - Monitoring of member core infrastructure (per **06 Technical Standards**)
 - Incident ticketing and escalation to L2/L3
 - NOC platform administration
@@ -88,7 +88,7 @@ COO
 
 | Requirement | Standard |
 |-------------|----------|
-| Location | PISPAC SK office or secured facility |
+| Location | SKISP office or secured facility |
 | Power | UPS + generator backup |
 | Internet | Dual ISP minimum Phase 2 |
 | Physical access | Badge; visitor log |
@@ -222,7 +222,7 @@ Within **48 hours**: timeline, root cause, corrective actions, prevention. Share
 
 | Type | Notice | NOC Action |
 |------|--------|------------|
-| PISPAC SK NOC maintenance | 72 hr to members | Suppress alerts |
+| SKISP NOC maintenance | 72 hr to members | Suppress alerts |
 | Member planned maintenance | 48 hr via portal | Suppress per schedule |
 | Emergency maintenance | ASAP notify | Document in ticket |
 
@@ -374,11 +374,11 @@ Member Notified → Diagnose → Fix/Workaround → Verify → Close
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-TEC-006 | Technical Standards |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-REG-018 | Disaster Recovery |
-| PISPAC-OPS-023 | SOP Manual |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-TEC-006 | Technical Standards |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-REG-018 | Disaster Recovery |
+| SKISP-OPS-023 | SOP Manual |
 
 ---
 
@@ -413,4 +413,4 @@ Go-Live Date: _______________
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

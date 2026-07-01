@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Risk Management Manual
+# SKISP Risk Management Manual
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-REG-016 |
+| Document ID | SKISP-REG-016 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Risk Management Manual** establishes the enterprise risk management (ERM) framework for **PISPAC SK** — identifying, assessing, treating, and monitoring risks across regulatory, financial, operational, technical, cybersecurity, governance, and strategic domains affecting the alliance and its Members in **Sultan Kudarat**.
+This **Risk Management Manual** establishes the enterprise risk management (ERM) framework for **SKISP** — identifying, assessing, treating, and monitoring risks across regulatory, financial, operational, technical, cybersecurity, governance, and strategic domains affecting the alliance and its Members in **Sultan Kudarat**.
 
 The framework aligns with **ISO 31000** principles and integrates with **16 Risk Management** governance through the **Compliance Committee** and **Audit & Finance Committee**.
 
@@ -32,7 +32,7 @@ The framework aligns with **ISO 31000** principles and integrates with **16 Risk
 ## Objectives
 
 1. Establish enterprise risk management governance and methodology
-2. Maintain a living risk register for PISPAC SK and alliance-level risks
+2. Maintain a living risk register for SKISP and alliance-level risks
 3. Define risk appetite and treatment strategies
 4. Integrate risk with Compliance Score and business planning
 5. Enable quarterly risk reporting to the Board
@@ -42,7 +42,7 @@ The framework aligns with **ISO 31000** principles and integrates with **16 Risk
 
 ## Scope
 
-- All PISPAC SK corporate operations and shared services
+- All SKISP corporate operations and shared services
 - Alliance-level risks affecting multiple members
 - Member risk coordination (not substitution for member own risk management)
 - Strategic, financial, operational, compliance, cyber, and reputational risks
@@ -208,9 +208,9 @@ Board of Directors (risk oversight)
 
 ### Policy 6 — Member Risk Coordination
 
-**✔ Corporate Policy:** PISPAC SK provides risk **templates and training**; Members manage local operational risk.
+**✔ Corporate Policy:** SKISP provides risk **templates and training**; Members manage local operational risk.
 
-| PISPAC SK Role | Member Role |
+| SKISP Role | Member Role |
 |----------------|-------------|
 | Alliance-level risk register | Local network and subscriber risk |
 | Shared NOC and cyber program | Local physical security |
@@ -385,13 +385,13 @@ Monitor → Report → Review (quarterly) → Update register
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-REG-012 | Legal Compliance |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-REG-018 | Disaster Recovery |
-| PISPAC-REG-024 | Business Continuity Plan |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-FIN-011 | Finance and Accounting |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-REG-012 | Legal Compliance |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-REG-018 | Disaster Recovery |
+| SKISP-REG-024 | Business Continuity Plan |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-FIN-011 | Finance and Accounting |
 
 ### External References
 
@@ -441,4 +441,4 @@ DICT regional → [contact]
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework.*
+*This document is part of the SKISP Operational Framework.*

@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Digital Transformation Roadmap
+# SKISP Digital Transformation Roadmap
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-030 |
+| Document ID | SKISP-OPS-030 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -23,7 +23,7 @@
 
 ## Executive Summary
 
-This **Digital Transformation Roadmap** defines the **five-year technology evolution** of **PISPAC SK** — from manual founding operations to an integrated **provincial ISP digital ecosystem** serving members, compliance officers, NOC operators, and stakeholders across **Sultan Kudarat**.
+This **Digital Transformation Roadmap** defines the **five-year technology evolution** of **SKISP** — from manual founding operations to an integrated **provincial ISP digital ecosystem** serving members, compliance officers, NOC operators, and stakeholders across **Sultan Kudarat**.
 
 The roadmap implements **Section 17 — Digital Ecosystem Vision** from **02 Business Proposal** and aligns with **19 Five-Year Strategic Plan** themes (Year 4–5 digital leadership).
 
@@ -33,7 +33,7 @@ The roadmap implements **Section 17 — Digital Ecosystem Vision** from **02 Bus
 
 ## Objectives
 
-1. Define phased deployment of PISPAC SK digital platforms
+1. Define phased deployment of SKISP digital platforms
 2. Prioritize high-value modules for members and operations
 3. Establish architecture, security, and governance for digital assets
 4. Reduce manual effort in compliance, billing, and NOC
@@ -44,7 +44,7 @@ The roadmap implements **Section 17 — Digital Ecosystem Vision** from **02 Bus
 
 ## Scope
 
-- All PISPAC SK corporate digital systems and member-facing portals
+- All SKISP corporate digital systems and member-facing portals
 - Integration with member networks (monitoring, not subscriber billing systems)
 - Excludes member internal billing/CRM (optional future API)
 
@@ -52,7 +52,7 @@ The roadmap implements **Section 17 — Digital Ecosystem Vision** from **02 Bus
 
 ## Vision Statement
 
-**By 2030, PISPAC Sultan Kudarat operates as a fully digital provincial ISP alliance — where every member manages compliance, procurement, and network visibility through a single secure portal, subscribers benefit from transparent certified providers, and Sultan Kudarat serves as the replicable model for digital governance of community ISPs in the Philippines.**
+**By 2030, SKISP operates as a fully digital provincial ISP alliance — where every member manages compliance, procurement, and network visibility through a single secure portal, subscribers benefit from transparent certified providers, and Sultan Kudarat serves as the replicable model for digital governance of community ISPs in the Philippines.**
 
 ---
 
@@ -93,7 +93,7 @@ The roadmap implements **Section 17 — Digital Ecosystem Vision** from **02 Bus
 
 | Module | Primary Users | Phase |
 |--------|---------------|-------|
-| **PISPAC SK Portal (Hub)** | All | 1 |
+| **SKISP Portal (Hub)** | All | 1 |
 | **Member Dashboard** | Members | 1 |
 | **Compliance Dashboard** | Compliance, Members | 2 |
 | **NOC Dashboard** | NOC, Members (read-only) | 2 |
@@ -336,7 +336,7 @@ Continuous improvement
 ## Recommendations
 
 1. Hire part-time full-stack developer Year 1 Q3
-2. Domain: pispacsk.ph + SSL
+2. Domain: skisp.ph + SSL
 3. Align DICT e-Government/digital literacy grants
 4. Partner with Sultan Kudarat SPUG/state college for GIS interns
 5. Document replication kit for Year 5 national conference
@@ -371,13 +371,13 @@ Continuous improvement
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-002 | Business Proposal |
-| PISPAC-OPS-019 | Five-Year Strategic Plan |
-| PISPAC-OPS-009 | Operations Manual |
-| PISPAC-REG-017 | Cybersecurity |
-| PISPAC-REG-018 | Disaster Recovery |
-| PISPAC-FIN-011 | Finance and Accounting |
-| PISPAC-MBR-029 | Training & Certification Program |
+| SKISP-GOV-002 | Business Proposal |
+| SKISP-OPS-019 | Five-Year Strategic Plan |
+| SKISP-OPS-009 | Operations Manual |
+| SKISP-REG-017 | Cybersecurity |
+| SKISP-REG-018 | Disaster Recovery |
+| SKISP-FIN-011 | Finance and Accounting |
+| SKISP-MBR-029 | Training & Certification Program |
 
 ### External References
 
@@ -393,7 +393,7 @@ Continuous improvement
 
 ```
         ┌─────────────────┐
-        │  PISPAC SK Hub  │
+        │  SKISP Hub  │
         │  (SSO / RBAC)   │
         └────────┬────────┘
     ┌────────────┼────────────┐
@@ -450,4 +450,4 @@ Engineering  Procurement  Accounting
 
 ---
 
-*Part of PISPAC SK Operational Framework. Review annually at Board strategic session.*
+*Part of SKISP Operational Framework. Review annually at Board strategic session.*

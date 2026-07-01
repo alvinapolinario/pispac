@@ -13,9 +13,9 @@ Last Updated: June 2026
 
 ## Purpose
 
-Define **Network Operations Center (NOC)** operational procedures for **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat (PISPAC SK)** in support of **Data Transmission Industry Participant (DTIP)** registration — including **phased 24/7 monitoring**, **incident classification (P1–P4)**, **escalation matrix**, **shift operations**, and **member integration workflow**.
+Define **Network Operations Center (NOC)** operational procedures for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration — including **phased 24/7 monitoring**, **incident classification (P1–P4)**, **escalation matrix**, **shift operations**, and **member integration workflow**.
 
-This document implements parent **14 NOC Operations (PISPAC-TEC-014)** and cross-references **DTIP-TEC-014 Network Monitoring Plan**, **DTIP-TEC-011 Redundancy and Failover Plan**, and **DTIP-TEC-013 Cybersecurity Plan**.
+This document implements parent **14 NOC Operations (SKISP-TEC-014)** and cross-references **DTIP-TEC-014 Network Monitoring Plan**, **DTIP-TEC-011 Redundancy and Failover Plan**, and **DTIP-TEC-013 Cybersecurity Plan**.
 
 ---
 
@@ -42,13 +42,13 @@ This document implements parent **14 NOC Operations (PISPAC-TEC-014)** and cross
 
 | Field | Value |
 |-------|-------|
-| **Applicant** | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| **Applicant** | Sultan Kudarat Internet Service Providers Inc. |
 | **NOC location** | POP-000 — Isulan hub |
 | **Procedures version** | 1.1 Draft |
 | **Current monitoring phase** | ☐ Phase 1  ☐ Phase 2  ☐ Phase 3 |
 | **Effective date** | [DD Month YYYY] |
 | **NOC hotline** | [+63 ___] |
-| **NOC email** | noc@pispacsk.ph |
+| **NOC email** | noc@skisp.ph |
 
 ---
 
@@ -90,7 +90,7 @@ President / CEO
 
 ## 2. 24/7 Monitoring Phases
 
-PISPAC SK rolls out NOC coverage in **three phases** aligned with membership growth and DTIP operational maturity.
+SKISP rolls out NOC coverage in **three phases** aligned with membership growth and DTIP operational maturity.
 
 ### 2.1 Phase Summary
 
@@ -188,7 +188,7 @@ END SHIFT
 
 | Type | Notice required | NOC action |
 |------|-----------------|------------|
-| PISPAC SK NOC platform | 72 hr to members | Suppress known alerts; ticket reference |
+| SKISP NOC platform | 72 hr to members | Suppress known alerts; ticket reference |
 | Hub core maintenance | 72 hr to members | Suppress; standby operator |
 | Member planned work | 48 hr via portal | Suppress per integration profile |
 | Emergency maintenance | ASAP — phone + ticket | Document; shorten suppression window |
@@ -263,12 +263,12 @@ NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security 
 
 | Level | Role | Name | Phone (24/7) | Email | Backup |
 |-------|------|------|--------------|-------|--------|
-| L1 | NOC Operator (on shift) | [Name] | [+63 ___] | noc@pispacsk.ph | On-call roster |
-| L2 | NOC Manager | [Name] | [+63 ___] | [nocmgr@pispacsk.ph] | COO |
-| L3 | CTO | [Name] | [+63 ___] | [cto@pispacsk.ph] | Engineering lead |
-| L3 | Engineering on-call | [Name] | [+63 ___] | [eng@pispacsk.ph] | CTO |
-| L4 | COO | [Name] | [+63 ___] | [coo@pispacsk.ph] | President |
-| L4 | President / CEO | [Name] | [+63 ___] | [president@pispacsk.ph] | Board Chair |
+| L1 | NOC Operator (on shift) | [Name] | [+63 ___] | noc@skisp.ph | On-call roster |
+| L2 | NOC Manager | [Name] | [+63 ___] | [nocmgr@skisp.ph] | COO |
+| L3 | CTO | [Name] | [+63 ___] | [cto@skisp.ph] | Engineering lead |
+| L3 | Engineering on-call | [Name] | [+63 ___] | [eng@skisp.ph] | CTO |
+| L4 | COO | [Name] | [+63 ___] | [coo@skisp.ph] | President |
+| L4 | President / CEO | [Name] | [+63 ___] | [president@skisp.ph] | Board Chair |
 | Member | Member tech contact | Per M__ profile | Per profile | Per profile | Alternate contact |
 
 ### 5.3 Escalation Triggers (Quick Reference)
@@ -344,7 +344,7 @@ NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security 
 ### 7.3 Handover Log Template
 
 ```
-NOC SHIFT HANDOVER — PISPAC SK
+NOC SHIFT HANDOVER — SKISP
 Date: __________  Outgoing: __________  Incoming: __________
 Phase: [1/2/3]  Shift: [06-14 / 14-22 / 22-06]
 

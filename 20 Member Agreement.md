@@ -1,8 +1,8 @@
-# PISPAC Sultan Kudarat Member Agreement
+# SKISP Member Agreement
 
-**Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat**
+**Sultan Kudarat Internet Service Providers Inc.**
 
-| Document ID | PISPAC-OPS-020 |
+| Document ID | SKISP-OPS-020 |
 |-------------|----------------|
 | Version | 1.0 |
 | Status | Draft for Review |
@@ -15,7 +15,7 @@
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| Prepared By | PISPAC SK Legal Office | | |
+| Prepared By | SKISP Legal Office | | |
 | Reviewed By | Membership Committee | | |
 | Approved By | Board of Directors | | |
 
@@ -23,11 +23,11 @@
 
 ## Executive Summary
 
-This **Member Agreement** is the binding contract between the **Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat** (PISPAC Sultan Kudarat; hereinafter **PISPAC SK**) and each **Provincial Operating Partner (POP)** admitted to membership.
+This **Member Agreement** is the binding contract between the **Sultan Kudarat Internet Service Providers Inc.** (SKISP) and each **Provincial Operating Partner (POP)** admitted to membership.
 
-The Agreement defines the relationship whereby PISPAC SK provides shared governance, regulatory coordination, engineering standards, NOC services, procurement, training, and professional support — while the Member retains responsibility for local subscribers, installations, billing, collections, and L1 customer support within an assigned service area in **Sultan Kudarat**.
+The Agreement defines the relationship whereby SKISP provides shared governance, regulatory coordination, engineering standards, NOC services, procurement, training, and professional support — while the Member retains responsibility for local subscribers, installations, billing, collections, and L1 customer support within an assigned service area in **Sultan Kudarat**.
 
-This Agreement implements **Article V (Membership)** of **03 Constitution and By-Laws (PISPAC-GOV-003)** and **04 Membership Policy (PISPAC-GOV-004)**. It must be read together with **21 Service Level Agreement (PISPAC-OPS-021)** and **26 Branding Guidelines (PISPAC-GOV-026)**.
+This Agreement implements **Article V (Membership)** of **03 Constitution and By-Laws (SKISP-GOV-003)** and **04 Membership Policy (SKISP-GOV-004)**. It must be read together with **21 Service Level Agreement (SKISP-OPS-021)** and **26 Branding Guidelines (SKISP-GOV-026)**.
 
 > **Validation Notice:** This Agreement is a draft template. It must be reviewed and approved by qualified legal counsel before execution. Regulatory obligations regarding DTIP, NTC, and member-level permits should be confirmed with NTC, DICT, and counsel before implementation.
 
@@ -35,7 +35,7 @@ This Agreement implements **Article V (Membership)** of **03 Constitution and By
 
 ## Objectives
 
-1. Establish legally binding terms between PISPAC SK and each Member
+1. Establish legally binding terms between SKISP and each Member
 2. Define scope of shared services and local member responsibilities
 3. Specify fees, payment terms, and financial obligations
 4. Assign service area rights and restrictions
@@ -50,13 +50,13 @@ This Agreement implements **Article V (Membership)** of **03 Constitution and By
 This Agreement applies to:
 
 - The Member identified in **Schedule A**
-- All employees, contractors, and agents acting on behalf of the Member in connection with PISPAC SK membership
-- All network infrastructure within the Member's assigned service area registered with PISPAC SK
+- All employees, contractors, and agents acting on behalf of the Member in connection with SKISP membership
+- All network infrastructure within the Member's assigned service area registered with SKISP
 
 This Agreement does not:
 
-- Transfer ownership of Member network assets to PISPAC SK
-- Make PISPAC SK liable for Member's obligations to end subscribers
+- Transfer ownership of Member network assets to SKISP
+- Make SKISP liable for Member's obligations to end subscribers
 - Substitute for individual regulatory authorizations where required by NTC or other agencies *(subject to validation)*
 
 ---
@@ -69,11 +69,11 @@ This Agreement does not:
 
 This Member Agreement ("**Agreement**") is entered into as of **[Effective Date]** by and between:
 
-**PISPAC SK (Corporation)**
+**SKISP (Corporation)**
 
 | Field | Detail |
 |-------|--------|
-| Legal Name | Provincial Internet Service Providers Alliance Corporation of Sultan Kudarat |
+| Legal Name | Sultan Kudarat Internet Service Providers Inc. |
 | Address | [Corporate Address, Sultan Kudarat, Philippines] |
 | SEC Reg. No. | [To Be Assigned] |
 | TIN | [To Be Assigned] |
@@ -92,15 +92,15 @@ and
 | Address | [Member Address] |
 | Represented By | [Owner/Authorized Representative] |
 
-PISPAC SK and Member are each a "**Party**" and collectively the "**Parties**."
+SKISP and Member are each a "**Party**" and collectively the "**Parties**."
 
 ---
 
 ## Recitals
 
-**WHEREAS**, PISPAC SK is a non-stock corporation organized to unite Internet service operators in Sultan Kudarat under shared governance, compliance, and professional services;
+**WHEREAS**, SKISP is a non-stock corporation organized to unite Internet service operators in Sultan Kudarat under shared governance, compliance, and professional services;
 
-**WHEREAS**, Member operates an Internet service business and seeks to join PISPAC SK as a Provincial Operating Partner;
+**WHEREAS**, Member operates an Internet service business and seeks to join SKISP as a Provincial Operating Partner;
 
 **WHEREAS**, the Parties wish to define their respective rights, obligations, and the terms of shared services;
 
@@ -113,13 +113,13 @@ PISPAC SK and Member are each a "**Party**" and collectively the "**Parties**."
 | Term | Definition |
 |------|------------|
 | **Agreement** | This Member Agreement and all Schedules |
-| **Compliance Score** | Annual Provincial ISP Compliance Score per **22 Quality Assurance (PISPAC-TEC-022)** |
-| **Good Standing** | Status per **04 Membership Policy (PISPAC-GOV-004)**, Policy 8 |
+| **Compliance Score** | Annual Provincial ISP Compliance Score per **22 Quality Assurance (SKISP-TEC-022)** |
+| **Good Standing** | Status per **04 Membership Policy (SKISP-GOV-004)**, Policy 8 |
 | **Member** | The Provincial Operating Partner signatory to this Agreement |
-| **NOC** | PISPAC SK Network Operations Center |
-| **Policies** | All PISPAC SK corporate policies, manuals, and standards referenced herein |
+| **NOC** | SKISP Network Operations Center |
+| **Policies** | All SKISP corporate policies, manuals, and standards referenced herein |
 | **Service Area** | Geographic area assigned in **Schedule B** |
-| **Shared Services** | Services provided by PISPAC SK per **Article 4** |
+| **Shared Services** | Services provided by SKISP per **Article 4** |
 | **Subscriber** | End customer receiving Internet service from Member |
 | **Tier** | Membership classification (I–IV) per subscriber count |
 
@@ -127,7 +127,7 @@ PISPAC SK and Member are each a "**Party**" and collectively the "**Parties**."
 
 ## Article 2 — Membership Grant
 
-**2.1 Admission.** Subject to Board approval, PISPAC SK admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval, SKISP admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** effective **[Effective Date]**.
 
 **2.2 Founding Member.** ☐ Member is designated a **Founding Member** per **04 Membership Policy**, Section 1.3.
 
@@ -143,15 +143,15 @@ PISPAC SK and Member are each a "**Party**" and collectively the "**Parties**."
 
 **3.2 Renewal.** Automatically renews for successive **one (1) year** terms unless either Party gives **ninety (90) days** written non-renewal notice before term end.
 
-**3.3 Amendment.** PISPAC SK may amend standard Agreement terms for new members. Amendments to this executed Agreement require written consent of both Parties, except PISPAC SK may update referenced Policies with **sixty (60) days** notice where required by law or Board resolution for regulatory compliance.
+**3.3 Amendment.** SKISP may amend standard Agreement terms for new members. Amendments to this executed Agreement require written consent of both Parties, except SKISP may update referenced Policies with **sixty (60) days** notice where required by law or Board resolution for regulatory compliance.
 
 ---
 
 ## Article 4 — Shared Services
 
-**4.1 Services Provided by PISPAC SK**
+**4.1 Services Provided by SKISP**
 
-PISPAC SK shall provide Member with access to Shared Services according to Member's Tier and Good Standing status:
+SKISP shall provide Member with access to Shared Services according to Member's Tier and Good Standing status:
 
 | Service | Description | Tier Availability |
 |---------|-------------|-------------------|
@@ -166,11 +166,11 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 | Cybersecurity Program | Policies, assessments, incident coordination | All tiers |
 | Member Portal | Dashboard, compliance, billing, ticketing | All tiers |
 
-**4.2 Service Levels.** Shared Services are subject to **21 Service Level Agreement (PISPAC-OPS-021)**.
+**4.2 Service Levels.** Shared Services are subject to **21 Service Level Agreement (SKISP-OPS-021)**.
 
-**4.3 No Guarantee of Outcomes.** PISPAC SK does not guarantee DTIP registration approval, NTC permit issuance, or specific financial savings. PISPAC SK will use commercially reasonable efforts to support Member compliance.
+**4.3 No Guarantee of Outcomes.** SKISP does not guarantee DTIP registration approval, NTC permit issuance, or specific financial savings. SKISP will use commercially reasonable efforts to support Member compliance.
 
-**4.4 Service Changes.** PISPAC SK may modify Shared Services with **sixty (60) days** notice to Members, except emergency changes for security or regulatory compliance.
+**4.4 Service Changes.** SKISP may modify Shared Services with **sixty (60) days** notice to Members, except emergency changes for security or regulatory compliance.
 
 ---
 
@@ -188,7 +188,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 - Comply with all Policies, technical standards (06, 08, 28), and **21 SLA**
 - Submit to annual and special compliance audits
-- Maintain engineering documentation using PISPAC SK templates
+- Maintain engineering documentation using SKISP templates
 - Integrate network elements with NOC monitoring as required
 - Report subscriber counts quarterly by the **15th** of Jan, Apr, Jul, Oct
 - Report material network changes within **fifteen (15) days**
@@ -198,15 +198,15 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 **5.3 Regulatory.** Member shall:
 
 - Maintain valid business registration and tax compliance
-- Cooperate with PISPAC SK DTIP and regulatory coordination programs
-- Notify PISPAC SK of any regulatory notice, inspection, or enforcement within **seven (7) days**
+- Cooperate with SKISP DTIP and regulatory coordination programs
+- Notify SKISP of any regulatory notice, inspection, or enforcement within **seven (7) days**
 - Maintain all permits required for Member's operations *(scope to be validated with NTC and counsel)*
 
-**5.4 Branding.** Member shall display PISPAC SK co-branding per **26 Branding Guidelines (PISPAC-GOV-026)**.
+**5.4 Branding.** Member shall display SKISP co-branding per **26 Branding Guidelines (SKISP-GOV-026)**.
 
 **5.5 Service Area.** Member shall operate exclusively within **Schedule B** Service Area unless expanded per **04 Membership Policy**, Policy 5.
 
-**5.6 Subscribers.** Member is solely responsible for subscriber agreements, billing disputes, data privacy obligations to subscribers, and consumer complaints at L1. Escalation to PISPAC SK NOC follows **21 SLA**.
+**5.6 Subscribers.** Member is solely responsible for subscriber agreements, billing disputes, data privacy obligations to subscribers, and consumer complaints at L1. Escalation to SKISP NOC follows **21 SLA**.
 
 ---
 
@@ -221,7 +221,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 | Annual Compliance Audit Fee | [Per Schedule C] | Upon audit scheduling |
 | Shared Service Usage Fees | Per invoice | Net 15 days |
 
-**6.2 Fee Schedule.** Current fees are set forth in **Schedule C** and governed by **04 Membership Policy**, Policy 4. PISPAC SK may adjust fees annually with **sixty (60) days** notice; changes exceeding **10%** require General Membership vote per By-Laws.
+**6.2 Fee Schedule.** Current fees are set forth in **Schedule C** and governed by **04 Membership Policy**, Policy 4. SKISP may adjust fees annually with **sixty (60) days** notice; changes exceeding **10%** require General Membership vote per By-Laws.
 
 **6.3 Late Payment.** Overdue amounts accrue **2% monthly** penalty after **30 days**. Non-payment beyond **60 days** after notice may result in suspension per **04 Membership Policy**.
 
@@ -235,7 +235,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 **7.1 Assignment.** Member is assigned the exclusive Service Area described in **Schedule B**.
 
-**7.2 Exclusivity.** PISPAC SK shall not admit another member for the same Service Area except upon Member's withdrawal, termination, or Board-approved shared service arrangement.
+**7.2 Exclusivity.** SKISP shall not admit another member for the same Service Area except upon Member's withdrawal, termination, or Board-approved shared service arrangement.
 
 **7.3 Expansion.** Service area expansion requires written request and Board approval per Membership Policy.
 
@@ -245,7 +245,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 ## Article 8 — Compliance and Audit
 
-**8.1 Annual Audit.** PISPAC SK Compliance Officer shall conduct an annual compliance audit covering engineering, operations, security, documentation, customer service, financial compliance, regulatory compliance, training, and business continuity.
+**8.1 Annual Audit.** SKISP Compliance Officer shall conduct an annual compliance audit covering engineering, operations, security, documentation, customer service, financial compliance, regulatory compliance, training, and business continuity.
 
 **8.2 Compliance Score.** Member receives a score (0–100) and certification level:
 
@@ -259,7 +259,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 **8.3 Remediation.** Scores below **80** require an improvement plan within **thirty (30) days**. Scores below **70** trigger probation per Membership Policy.
 
-**8.4 Special Audits.** PISPAC SK may conduct special audits for cause: complaint, incident, regulatory request, or Board order.
+**8.4 Special Audits.** SKISP may conduct special audits for cause: complaint, incident, regulatory request, or Board order.
 
 **8.5 Cooperation.** Member shall provide access, documentation, and personnel cooperation for all audits within **five (5) business days** of request.
 
@@ -267,13 +267,13 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 ## Article 9 — Intellectual Property and Branding
 
-**9.1 PISPAC SK IP.** PISPAC SK retains all rights to PISPAC SK trademarks, logos, policies, templates, portal software, and documentation. Member receives a **non-exclusive, revocable license** to use co-branding materials during membership in Good Standing.
+**9.1 SKISP IP.** SKISP retains all rights to SKISP trademarks, logos, policies, templates, portal software, and documentation. Member receives a **non-exclusive, revocable license** to use co-branding materials during membership in Good Standing.
 
 **9.2 Member IP.** Member retains all rights to Member trade names, local branding (subject to co-brand rules), and proprietary network configurations.
 
-**9.3 Data.** Network monitoring data collected by NOC is owned by PISPAC SK; Member receives access via portal. Subscriber personal data remains Member's responsibility under applicable data privacy law *(subject to NPC guidance)*.
+**9.3 Data.** Network monitoring data collected by NOC is owned by SKISP; Member receives access via portal. Subscriber personal data remains Member's responsibility under applicable data privacy law *(subject to NPC guidance)*.
 
-**9.4 Upon Termination.** Member shall cease all PISPAC SK branding use within **thirty (30) days** and return or destroy licensed materials.
+**9.4 Upon Termination.** Member shall cease all SKISP branding use within **thirty (30) days** and return or destroy licensed materials.
 
 ---
 
@@ -310,7 +310,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 - Subscriber counts reported are truthful
 - Member will not knowingly violate another member's service area
 
-**11.3 Disclaimer.** EXCEPT AS EXPRESSLY STATED, PISPAC SK PROVIDES SHARED SERVICES "AS IS" WITHOUT WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR UNINTERRUPTED SERVICE.
+**11.3 Disclaimer.** EXCEPT AS EXPRESSLY STATED, SKISP PROVIDES SHARED SERVICES "AS IS" WITHOUT WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR UNINTERRUPTED SERVICE.
 
 ---
 
@@ -318,28 +318,28 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 **12.1** Neither Party shall be liable for indirect, incidental, consequential, or punitive damages arising from this Agreement.
 
-**12.2** PISPAC SK's total liability for any claim shall not exceed the **total fees paid by Member in the twelve (12) months** preceding the claim.
+**12.2** SKISP's total liability for any claim shall not exceed the **total fees paid by Member in the twelve (12) months** preceding the claim.
 
-**12.3** Member indemnifies PISPAC SK against claims arising from Member's local operations, subscriber relationships, Service Area activities, or breach of this Agreement.
+**12.3** Member indemnifies SKISP against claims arising from Member's local operations, subscriber relationships, Service Area activities, or breach of this Agreement.
 
-**12.4** PISPAC SK indemnifies Member against claims arising from PISPAC SK's gross negligence or willful misconduct in providing Shared Services.
+**12.4** SKISP indemnifies Member against claims arising from SKISP's gross negligence or willful misconduct in providing Shared Services.
 
 ---
 
 ## Article 13 — Suspension and Termination
 
-**13.1 Suspension by PISPAC SK.** PISPAC SK may suspend Shared Services for:
+**13.1 Suspension by SKISP.** SKISP may suspend Shared Services for:
 
 - Non-payment beyond **60 days** after notice
 - Compliance Score below **70** without approved improvement plan
 - Material breach not cured within **thirty (30) days** of notice
 - Regulatory action requiring suspension
 
-**13.2 Termination by PISPAC SK.** PISPAC SK may terminate for:
+**13.2 Termination by SKISP.** SKISP may terminate for:
 
 - Repeated suspension or probation failure
 - Fraud or material misrepresentation
-- Conduct harming PISPAC SK or other members
+- Conduct harming SKISP or other members
 - Non-payment beyond **90 days** after formal demand
 
 **13.3 Termination by Member.** Member may terminate with **ninety (90) days** written notice, subject to fee settlement and exit audit.
@@ -359,7 +359,7 @@ PISPAC SK shall provide Member with access to Shared Services according to Membe
 
 **14.1 Negotiation.** Parties shall attempt good-faith negotiation for **thirty (30) days**.
 
-**14.2 Mediation.** Unresolved disputes go to PISPAC SK **Dispute Resolution Committee** per **05 Governance Framework (PISPAC-GOV-005)**.
+**14.2 Mediation.** Unresolved disputes go to SKISP **Dispute Resolution Committee** per **05 Governance Framework (SKISP-GOV-005)**.
 
 **14.3 Arbitration.** If mediation fails, disputes shall be resolved by binding arbitration in **[Isulan/Sultan Kudarat]**, Philippines, under Philippine arbitration rules *(specific rules to be confirmed with legal counsel)*.
 
@@ -385,7 +385,7 @@ Neither Party is liable for delay or failure due to events beyond reasonable con
 
 **16.4 Notices.** Written notice to addresses in Schedule A; email permitted with confirmation.
 
-**16.5 Assignment.** Member may not assign without Board consent. PISPAC SK may assign in connection with merger or reorganization.
+**16.5 Assignment.** Member may not assign without Board consent. SKISP may assign in connection with merger or reorganization.
 
 **16.6 Waiver.** Failure to enforce any provision is not a waiver.
 
@@ -442,7 +442,7 @@ Neither Party is liable for delay or failure due to events beyond reasonable con
 
 ## Signatures
 
-**PISPAC SK**
+**SKISP**
 
 | | |
 |---|---|
@@ -472,7 +472,7 @@ Neither Party is liable for delay or failure due to events beyond reasonable con
 
 ## Policies
 
-This Agreement incorporates by reference all PISPAC SK policies listed in **04 Membership Policy** and subsequent Board-adopted policies, including but not limited to:
+This Agreement incorporates by reference all SKISP policies listed in **04 Membership Policy** and subsequent Board-adopted policies, including but not limited to:
 
 - 06 Technical Standards
 - 07 DTIP Compliance Manual
@@ -488,7 +488,7 @@ This Agreement incorporates by reference all PISPAC SK policies listed in **04 M
 
 | Party | Primary Responsibility |
 |-------|----------------------|
-| PISPAC SK | Shared Services delivery; governance; compliance program |
+| SKISP | Shared Services delivery; governance; compliance program |
 | Member | Local operations; subscribers; Service Area; fee payment |
 | Board | Admission approval; termination; fee schedule approval |
 | Compliance Officer | Audits; Compliance Score |
@@ -537,7 +537,7 @@ Admission → Active (Good Standing) →
 2. Maintain a signed copy and digital copy in Member Dashboard
 3. Review Policy updates when notified (60-day notice)
 4. Schedule baseline audit within 30 days of admission
-5. Integrate NOC monitoring before marketing PISPAC SK certification
+5. Integrate NOC monitoring before marketing SKISP certification
 
 ---
 
@@ -589,20 +589,20 @@ Admission → Active (Good Standing) →
 
 | Document ID | Title |
 |-------------|-------|
-| PISPAC-GOV-003 | Constitution and By-Laws |
-| PISPAC-GOV-004 | Membership Policy |
-| PISPAC-GOV-005 | Governance Framework |
-| PISPAC-GOV-026 | Branding Guidelines |
-| PISPAC-OPS-021 | Service Level Agreement |
-| PISPAC-REG-007 | DTIP Compliance Manual |
-| PISPAC-TEC-022 | Quality Assurance |
-| PISPAC-FIN-011 | Finance and Accounting |
+| SKISP-GOV-003 | Constitution and By-Laws |
+| SKISP-GOV-004 | Membership Policy |
+| SKISP-GOV-005 | Governance Framework |
+| SKISP-GOV-026 | Branding Guidelines |
+| SKISP-OPS-021 | Service Level Agreement |
+| SKISP-REG-007 | DTIP Compliance Manual |
+| SKISP-TEC-022 | Quality Assurance |
+| SKISP-FIN-011 | Finance and Accounting |
 
 ---
 
 ## Appendices
 
-### Appendix A — Agreement Amendment Form (PISPAC Form MA-001)
+### Appendix A — Agreement Amendment Form (SKISP Form MA-001)
 
 ```
 AMENDMENT TO MEMBER AGREEMENT
@@ -617,7 +617,7 @@ The Parties agree to amend the Member Agreement as follows:
 
 All other terms remain in effect.
 
-PISPAC SK: _________________ Date: ____
+SKISP: _________________ Date: ____
 Member: _________________ Date: ____
 ```
 
@@ -640,8 +640,8 @@ Member: _________________ Date: ____
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
-| 1.0 | [Date] | PISPAC SK Legal Office | Initial template |
+| 1.0 | [Date] | SKISP Legal Office | Initial template |
 
 ---
 
-*This document is part of the PISPAC SK Operational Framework. Must be reviewed by legal counsel before execution.*
+*This document is part of the SKISP Operational Framework. Must be reviewed by legal counsel before execution.*
