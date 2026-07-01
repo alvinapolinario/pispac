@@ -117,6 +117,14 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 | [04 Submission Package Index.md](06-Submission-Package/04%20Submission%20Package%20Index.md) | Package Index | DTIP-SUB-004 |
 | [05 NTC Deficiency Response Tracker.md](06-Submission-Package/05%20NTC%20Deficiency%20Response%20Tracker.md) | Deficiency Tracker | DTIP-SUB-005 |
 
+### 08 — Regulatory Correspondence
+
+| File | Title | ID |
+|------|-------|-----|
+| [README.md](08-Regulatory-Correspondence/README.md) | Correspondence Folder Guide | DTIP-COR-000 |
+| [01 Letter to NTC Regional Director - DTIP Briefing Request.md](08-Regulatory-Correspondence/01%20Letter%20to%20NTC%20Regional%20Director%20-%20DTIP%20Briefing%20Request.md) | NTC DTIP Briefing Request Letter | DTIP-COR-001 |
+| [02 Correspondence Tracking Register.md](08-Regulatory-Correspondence/02%20Correspondence%20Tracking%20Register.md) | Correspondence Tracking Register | DTIP-COR-002 |
+
 ### 07 — Cursor Prompts
 
 | File | Title | ID |
@@ -130,7 +138,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 | [07 Disaster Recovery Prompt.md](07-Cursor-Prompts/07%20Disaster%20Recovery%20Prompt.md) | DR Prompt | DTIP-PRM-007 |
 | [08 Consumer Protection Prompt.md](07-Cursor-Prompts/08%20Consumer%20Protection%20Prompt.md) | Consumer Protection Prompt | DTIP-PRM-008 |
 
-**Total application documents:** 59 + 5 workspace control docs
+**Total application documents:** 61 + 5 workspace control docs
 
 ---
 

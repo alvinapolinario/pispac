@@ -111,6 +111,8 @@ Master tracking register for all **Data Transmission Industry Participant (DTIP)
 | 57 | Cursor Prompts | NOC Procedure Prompt | AI drafting aid | COO | Not Started | Medium |  | 07-Cursor-Prompts/06 NOC Procedure Prompt.md |  |
 | 58 | Cursor Prompts | Disaster Recovery Prompt | AI drafting aid | COO | Not Started | Medium |  | 07-Cursor-Prompts/07 Disaster Recovery Prompt.md |  |
 | 59 | Cursor Prompts | Consumer Protection Prompt | AI drafting aid | Compliance Officer | Not Started | Medium |  | 07-Cursor-Prompts/08 Consumer Protection Prompt.md |  |
+| 60 | Regulatory Correspondence | NTC DTIP Briefing Request Letter | Request NTC rep for member DTIP orientation | Compliance Officer | Drafting | High |  | 08-Regulatory-Correspondence/01 Letter to NTC Regional Director - DTIP Briefing Request.md | COR-2026-001 |
+| 61 | Regulatory Correspondence | Correspondence Tracking Register | Log all NTC/agency letters | Compliance Officer | Active | High |  | 08-Regulatory-Correspondence/02 Correspondence Tracking Register.md |  |
 
 ### Summary by Status
 
