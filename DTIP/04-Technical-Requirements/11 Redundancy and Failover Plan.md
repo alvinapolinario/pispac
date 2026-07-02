@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Define **network redundancy architecture** and **failover procedures** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **Internet upstream**, **core hub**, **provincial backbone**, **wireless backhaul**, **power**, and **NOC platform** resilience in support of **Data Transmission Industry Participant (DTIP)** registration.
@@ -18,6 +20,8 @@ Define **network redundancy architecture** and **failover procedures** for **Sul
 This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Upstream Provider Details**, **DTIP-TEC-010 Bandwidth Capacity Plan**, and **DTIP-TEC-012 Disaster Recovery Plan** *(broader business continuity)*.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Ups
 - Power infrastructure at POP-000 (UPS, generator, ATS)
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -49,6 +55,8 @@ This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Ups
 | **Prepared by** | [CTO / Engineering] |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. Design Objectives
 
@@ -72,6 +80,8 @@ This plan expands **DTIP-TEC-001** Section 12 and aligns with **DTIP-TEC-007 Ups
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 2. Redundancy Architecture Overview
 
 ```
@@ -94,6 +104,8 @@ INTERNET ◄───────────────┤                    
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 3. Redundancy Matrix
 
 | Layer | Component | Redundancy mechanism | Auto failover? | RTO target | RPO target |
@@ -113,6 +125,8 @@ INTERNET ◄───────────────┤                    
 *Capacity during upstream failover: **DTIP-TEC-010** — Provider B (500 Mbps) must cover critical peak load.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 4. Upstream Internet Failover
 
@@ -163,6 +177,8 @@ INTERNET ◄───────────────┤                    
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 5. Core Hub Failover (POP-000)
 
 ### 5.1 Core Router High Availability
@@ -195,6 +211,8 @@ INTERNET ◄───────────────┤                    
 - NOC management VLAN (`10.200.0.0/16`) reachable via OOB if production path failed.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 6. Provincial Backbone Failover
 
@@ -240,6 +258,8 @@ INTERNET ◄───────────────┤                    
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 7. Wireless Backhaul Failover
 
 | Link ID | Primary | Backup option | Swap procedure | RTO |
@@ -251,6 +271,8 @@ INTERNET ◄───────────────┤                    
 **Spare inventory:** Minimum **1 spare PtP radio** at hub; **1 spare UPS module** per region *(DTIP-TEC-009)*.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 8. Power Failover
 
@@ -279,6 +301,8 @@ INTERNET ◄───────────────┤                    
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. NOC Platform Failover
 
 | Component | Primary | Backup | RTO | Procedure |
@@ -291,6 +315,8 @@ INTERNET ◄───────────────┤                    
 *Full business continuity: **DTIP-TEC-012**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 10. QoS During Degraded Operation
 
@@ -306,6 +332,8 @@ When operating on **Provider B only** or **constrained backbone link**:
 Engineering enables **P1–P2** shaping template on core during SEV-1 upstream or backbone events.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 11. Failover Scenario Master Table
 
@@ -326,6 +354,8 @@ Engineering enables **P1–P2** shaping template on core during SEV-1 upstream o
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 12. Roles and Escalation
 
 | Severity | Condition | Notify | Decision authority |
@@ -338,6 +368,8 @@ Engineering enables **P1–P2** shaping template on core during SEV-1 upstream o
 *Security incidents during failover: **DTIP-TEC-013**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 13. Failover Testing Program
 
@@ -361,6 +393,8 @@ Engineering enables **P1–P2** shaping template on core during SEV-1 upstream o
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 14. Member Redundancy Expectations
 
 Members are **not required** to dual-home every Tier I POP at launch but must document:
@@ -374,6 +408,8 @@ Members are **not required** to dual-home every Tier I POP at launch but must do
 | Report hub dependency outage | 1 hr | 1 hr | 1 hr |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 15. DTIP Submission Extract
 
@@ -395,6 +431,8 @@ DTIP-TEC-011-Test-Log-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Dual upstream live and BGP Established (DTIP-TEC-007)
@@ -410,6 +448,8 @@ DTIP-TEC-011-Test-Log-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **Founding phase** may have Class A single-path backbone only — document honest RTO (4–24 hr) rather than implying ring topology.
@@ -418,6 +458,8 @@ DTIP-TEC-011-Test-Log-[YYYY-MM-DD].pdf
 - Update this document within **5 business days** of topology or upstream changes.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

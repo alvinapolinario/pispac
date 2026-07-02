@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Cybersecurity Manual** establishes the information security program for **SKISP** shared services (NOC, portal, compliance systems) and sets **minimum security standards** for Provincial Operating Partner networks handling subscriber data and alliance integrations.

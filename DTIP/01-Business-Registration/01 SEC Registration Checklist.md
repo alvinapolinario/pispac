@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a **detailed SEC registration checklist** for incorporating a **Sultan Kudarat Internet Service Providers Inc.** (e.g., **SKISP**) as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)** — as the **legal prerequisite** to **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**.
@@ -18,6 +20,8 @@ Provide a **detailed SEC registration checklist** for incorporating a **Sultan K
 This checklist covers **pre-filing preparation**, **incorporator requirements**, **SEC eSPARC** online registration steps, **post-registration organizational actions**, and **initial GIS filing**. Cross-reference: **DTIP-BR-002** (Articles), **DTIP-BR-003** (By-Laws), **DTIP-BR-004** (GIS Guide), **DTIP-BR-005** (BIR).
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -30,6 +34,8 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 - DTIP purpose clauses validated with counsel and NTC pre-consultation notes
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -53,6 +59,8 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 1. Registration Roadmap Overview
 
 ```
@@ -73,6 +81,8 @@ PHASE E — DTIP READINESS
 ```
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 2. Pre-Filing Checklist (Phase A)
 
@@ -194,6 +204,8 @@ Complete for all founding incorporators (minimum 5):
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 3. SEC eSPARC Filing Steps (Phase B)
 
 **Portal:** SEC **eSPARC** — [https://esparc.sec.gov.ph](https://esparc.sec.gov.ph) *(verify current URL on sec.gov.ph)*
@@ -257,6 +269,8 @@ Complete for all founding incorporators (minimum 5):
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. Certificate of Incorporation (Phase C)
 
 | # | Task | Owner | Status | Date |
@@ -270,6 +284,8 @@ Complete for all founding incorporators (minimum 5):
 | C-07 | File COI copy in **06-Submission-Package** corporate tab | Compliance Officer | ☐ | |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 5. Post-Registration Organizational Actions (Phase D)
 
@@ -324,6 +340,8 @@ Must complete **before** initial GIS and BIR registration in most cases.
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Post-Registration GIS Filing
 
 GIS is filed through **SEC Express / eSPAC** *(post-registration portal — distinct from eSPARC registration module)*. Full field guide: **DTIP-BR-004**.
@@ -365,6 +383,8 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 7. DTIP-Specific SEC Considerations
 
 | Topic | Guidance |
@@ -377,6 +397,8 @@ Ensure GIS matches documents NTC may cross-check:
 | **Timeline** | Complete SEC + initial GIS + BIR **before** final DTIP technical package submission |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 8. Master Step Tracker
 
@@ -406,6 +428,8 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Document Retention Register
 
 | Document | Copies | Storage | DTIP package |
@@ -420,6 +444,8 @@ Ensure GIS matches documents NTC may cross-check:
 | Incorporator IDs (copy) | 1 | Secure file | Internal only |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 10. Common Errors and Prevention
 
@@ -436,6 +462,8 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 11. Timeline Template (Founding Committee)
 
 | Week | Milestone |
@@ -450,6 +478,8 @@ Ensure GIS matches documents NTC may cross-check:
 | 11–12 | Mayor's permit; DTIP document assembly begins |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Checklist — Final Sign-Off
 
@@ -466,6 +496,8 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **eSPARC** is used for **new corporation registration**; **SEC Express / eSPAC** is typically used for **post-registration filings** including GIS — portal names change; verify on [sec.gov.ph](https://www.sec.gov.ph).
@@ -474,6 +506,8 @@ Ensure GIS matches documents NTC may cross-check:
 - Cross-reference parent **12 Legal Compliance (SKISP-REG-012)** for ongoing SEC calendar after initial registration.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

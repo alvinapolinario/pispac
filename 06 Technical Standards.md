@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Technical Standards** document defines province-wide baseline technical requirements for all **SKISP** Provincial Operating Partners in **Sultan Kudarat** — covering network architecture, fiber and wireless systems, IP addressing, power, monitoring, performance, and documentation.

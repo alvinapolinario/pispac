@@ -172,6 +172,16 @@ Each Member:
 
 Members are classified by active subscriber count into tiers (Micro, Small, Medium, Large Partner) with corresponding vote units, as defined in the **By-Laws** and **Membership Policy**.
 
+**Section 4A. Membership Classes — Core Members and Association Members.**
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP has **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the **Board of Directors**. **All corporate officers** are drawn from Core Members. All other admitted operators are **Association Members** with operational membership but without Board or officer eligibility.
+
+**(a) Core Members** — Exactly **twelve (12) official governance members**, each holding one Board seat.
+
+**(b) Association Members** — All other admitted Provincial Operating Partners.
+
+**(c) Officer eligibility** — Limited to Core Member representatives only.
+
 **Section 5. Admission, Withdrawal, and Termination.**
 
 Procedures for admission, withdrawal, suspension, and termination of members shall be set forth in the **By-Laws**, **Membership Policy**, and **Member Agreement**, consistent with these Articles.
@@ -182,17 +192,19 @@ Procedures for admission, withdrawal, suspension, and termination of members sha
 
 **Section 1. Governing Body.**
 
-The affairs of the Corporation shall be managed by a **Board of Directors** consisting of **seven (7) to eleven (11)** directors, as fixed by the General Membership.
+The affairs of the Corporation shall be managed by a **Board of Directors** consisting of **twelve (12) Core Members** — the official governance body of SKISP. Each Core Member holds one Board seat. **Association Members shall not** serve as Directors.
 
 **Section 2. Composition Principles.**
 
-**(a)** The Board shall include representation from membership tiers where feasible;
+**(a)** The Board consists of **twelve (12) Core Members**, including **one (1) ex-officio seat** for the Compliance Officer function (within the twelve);
 
-**(b)** No single member or affiliated entity shall hold more than **one (1)** board seat;
+**(b)** No single member or affiliated entity shall hold more than **one (1)** Core Member or board seat;
 
 **(c)** The Board should include directors with **legal/regulatory** and **finance/accounting** competence;
 
-**(d)** Initial directors shall be the incorporators named herein until the first organizational meeting or as otherwise provided at incorporation.
+**(d)** Initial Core Members and directors shall be the incorporators or designees named herein until the first organizational meeting;
+
+**(e)** **All corporate officers** must be representatives of **Core Members**.
 
 **Section 3. Term.**
 
@@ -224,7 +236,7 @@ Regular Board meetings shall be held **at least quarterly**. Special meetings ma
 
 **Section 1. Required Officers.**
 
-The Board shall appoint at minimum:
+The Board shall appoint from **Core Members only** at minimum:
 
 | Officer | Primary function |
 |---------|------------------|

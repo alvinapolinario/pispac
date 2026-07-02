@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a **business plan** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — describing the **member operator model**, **shared services**, **operations strategy**, **regulatory path**, and **five-year financial outlook (2026–2030)**.
@@ -18,6 +20,8 @@ Provide a **business plan** for **Sultan Kudarat Internet Service Providers Inc.
 Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-005** (Revenue Projection), **DTIP-FIN-006/007** (CAPEX/OPEX), parent **19 Five-Year Strategic Plan (SKISP-OPS-019)**, **02 Business Proposal**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-0
 - CPA review of financial assumptions
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -54,6 +60,8 @@ Cross-reference: **DTIP-FIN-003** (Financial Capability Statement), **DTIP-FIN-0
 | **Date** | [DD Month YYYY] |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. Executive Summary
 
@@ -82,6 +90,8 @@ SKISP is a **provincial Internet service providers alliance** formed by **indepe
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 2. Company Overview
 
 ### 2.1 Legal Structure
@@ -89,7 +99,7 @@ SKISP is a **provincial Internet service providers alliance** formed by **indepe
 | Element | Detail |
 |---------|--------|
 | **Entity** | SEC-registered non-stock corporation (RA 11232) |
-| **Governance** | Board of Directors (7–11); General Membership of POPs |
+| **Governance** | Board of **twelve (12) Core Members** (all officers from core); General Membership of Core + Association POPs |
 | **Principal office** | [Isulan / designated hub], Sultan Kudarat |
 | **Core hub** | POP-000 — corporate NOC and alliance core (DTIP-TEC-001) |
 | **Regulatory applicant** | SKISP (corporate DTIP applicant) |
@@ -112,6 +122,8 @@ SKISP is a **provincial Internet service providers alliance** formed by **indepe
 | **Sustainability** | Fee-funded services; reserve fund; risk management |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Market Analysis
 
@@ -154,6 +166,8 @@ SKISP is a **provincial Internet service providers alliance** formed by **indepe
 | **DICT programs** | Potential grant alignment for middle-mile / training |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 4. Member Operator Model
 
@@ -213,6 +227,8 @@ SKISP (Alliance Corporation)
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 5. Shared Services Portfolio
 
 ### 5.1 Service Catalog
@@ -250,6 +266,8 @@ SKISP (Alliance Corporation)
 *Detail: **DTIP-TEC-015**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 6. Operations Plan
 
@@ -298,6 +316,8 @@ SKISP (Alliance Corporation)
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 7. Regulatory Strategy — DTIP
 
 ### 7.1 Regulatory Objective
@@ -331,6 +351,8 @@ Obtain and maintain **Data Transmission Industry Participant (DTIP)** registrati
 SKISP **does not guarantee** DTIP approval. Members **remain responsible** for subscriber-facing services and individual permits where required. Alliance model subject to **NTC confirmation** during pre-consultation.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 8. Five-Year Financial Outlook (2026–2030)
 
@@ -439,6 +461,8 @@ SKISP declares capacity to:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Risks and Mitigation
 
 | Risk | Impact | Mitigation |
@@ -454,6 +478,8 @@ SKISP declares capacity to:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. Implementation Timeline (Summary)
 
 | Quarter | Milestone |
@@ -466,6 +492,8 @@ SKISP declares capacity to:
 | **2029–2030** | Provincial scale; 24/7 NOC; sustainable operations |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 11. DTIP Submission Extract
 
@@ -488,6 +516,8 @@ DTIP-FIN-004-Financial-Outlook-2026-2030-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Assumptions documented and reviewed by CFO
@@ -501,6 +531,8 @@ DTIP-FIN-004-Financial-Outlook-2026-2030-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **Subscriber counts** in this plan are **aggregate member reach**, not SKISP direct subscribers.
@@ -509,6 +541,8 @@ DTIP-FIN-004-Financial-Outlook-2026-2030-[YYYY-MM-DD].pdf
 - Cross-reference **02 Business Proposal** in parent framework for investor-oriented narrative.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

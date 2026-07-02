@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Engineering Standards** document specifies detailed design, construction, labeling, testing, and acceptance criteria for network infrastructure deployed by **SKISP** members in **Sultan Kudarat** — extending **06 Technical Standards** with field-engineering rules for fiber, wireless, towers, cabinets, and customer premises equipment.

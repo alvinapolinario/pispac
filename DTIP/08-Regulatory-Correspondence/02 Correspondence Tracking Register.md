@@ -11,11 +11,15 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Master log for **all regulatory correspondence** sent to or received from agencies — especially **NTC Region 12** — related to SKISP **DTIP** registration, pre-consultation, and member education activities.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -25,6 +29,8 @@ Master log for **all regulatory correspondence** sent to or received from agenci
 - Response status and follow-up owner
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Status Legend
 
@@ -42,6 +48,8 @@ Master log for **all regulatory correspondence** sent to or received from agenci
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Priority Legend
 
 | Priority | Use When |
@@ -53,6 +61,8 @@ Master log for **all regulatory correspondence** sent to or received from agenci
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Master Correspondence Log
 
 | Ref No. | Date Created | Document ID | Subject / Title | Direction | Agency | Addressee | Status | Priority | Sent Date | Response Date | Owner | File Location | Notes |
@@ -60,6 +70,8 @@ Master log for **all regulatory correspondence** sent to or received from agenci
 | COR-2026-001 | June 2026 | DTIP-COR-001 | Request for NTC Representative — DTIP Briefing for Provincial ISPs | Outbound | NTC Region 12 | Engr. Froilan B. Jamias, Regional Director | Draft | High | — | — | Compliance Officer | 08-Regulatory-Correspondence/01 Letter to NTC Regional Director - DTIP Briefing Request.md | Awaiting completion of meeting date, venue, and signatory |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## COR-2026-001 — Detail Record
 
@@ -133,6 +145,8 @@ Use this section for the **first correspondence item** (NTC DTIP briefing reques
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## New Entry Template
 
 Copy this block when adding correspondence:
@@ -143,12 +157,16 @@ Copy this block when adding correspondence:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Related Registers
 
 - [03 Document Tracking Register](../03%20Document%20Tracking%20Register.md) — DTIP application documents
 - [05 NTC Deficiency Response Tracker](../06-Submission-Package/05%20NTC%20Deficiency%20Response%20Tracker.md) — Post-submission agency feedback
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Checklist
 
@@ -159,6 +177,8 @@ Copy this block when adding correspondence:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - Assign sequential reference numbers: **COR-YYYY-###**
@@ -166,6 +186,8 @@ Copy this block when adding correspondence:
 - Do not include subscriber personal data in correspondence attachments.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

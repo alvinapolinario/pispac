@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Define **Network Operations Center (NOC)** operational procedures for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration — including **phased 24/7 monitoring**, **incident classification (P1–P4)**, **escalation matrix**, **shift operations**, and **member integration workflow**.
@@ -18,6 +20,8 @@ Define **Network Operations Center (NOC)** operational procedures for **Sultan K
 This document implements parent **14 NOC Operations (SKISP-TEC-014)** and cross-references **DTIP-TEC-014 Network Monitoring Plan**, **DTIP-TEC-011 Redundancy and Failover Plan**, and **DTIP-TEC-013 Cybersecurity Plan**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ This document implements parent **14 NOC Operations (SKISP-TEC-014)** and cross-
 - SLA targets (parent **21 Service Level Agreement**)
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -51,6 +57,8 @@ This document implements parent **14 NOC Operations (SKISP-TEC-014)** and cross-
 | **NOC email** | noc@skisp.ph |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. NOC Organization and Roles
 
@@ -87,6 +95,8 @@ President / CEO
 | NOC Administrator | Linux admin; monitoring platform API; VPN integration |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 2. 24/7 Monitoring Phases
 
@@ -139,6 +149,8 @@ SKISP rolls out NOC coverage in **three phases** aligned with membership growth 
 | Phase 2 → 3 | ≥ 25 members; Board-approved NOC budget; Shift Lead hired; failover tests current |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Monitoring Operations
 
@@ -195,6 +207,8 @@ END SHIFT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. Incident Classification (P1–P4)
 
 NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security events** also map to **SEV-1–4** (**DTIP-TEC-013**).
@@ -248,6 +262,8 @@ NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security 
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 5. Escalation Matrix
 
 ### 5.1 Technical Escalation Levels
@@ -296,6 +312,8 @@ NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security 
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Standard Runbooks (Summary)
 
 | Runbook ID | Scenario | Primary doc | First actions |
@@ -311,6 +329,8 @@ NOC operational priorities **P1–P4** align with parent **21 SLA**. **Security 
 | RB-009 | Security incident | DTIP-TEC-013 §8 | Contain; Incident Commander |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 7. Shift Handover Procedure
 
@@ -363,6 +383,8 @@ Outgoing signature: ______________  Incoming signature: ______________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 8. Member NOC Integration Workflow
 
 ### 8.1 Integration Timeline
@@ -406,6 +428,8 @@ Outgoing signature: ______________  Incoming signature: ______________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Incident Ticket Requirements
 
 Every ticket must record:
@@ -429,6 +453,8 @@ Every ticket must record:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. Post-Mortem (P1 and P2)
 
 Within **48 hours** of closure:
@@ -446,6 +472,8 @@ Distribution: Member affected, NOC Manager, CTO, Compliance Officer. Summary to 
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 11. Reporting
 
 | Report | Audience | Frequency | Due |
@@ -459,6 +487,8 @@ Distribution: Member affected, NOC Manager, CTO, Compliance Officer. Summary to 
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 12. On-Call Roster (Phase 1 Template)
 
 | Week | Primary on-call | Backup | Phone |
@@ -470,6 +500,8 @@ Distribution: Member affected, NOC Manager, CTO, Compliance Officer. Summary to 
 **On-call obligations:** P1 ack ≤ 15 min; laptop/VPN access; escalate per Section 5.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 13. DTIP Submission Extract
 
@@ -491,6 +523,8 @@ DTIP-TEC-015-Integration-Workflow-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Current monitoring phase declared (Phase 1 acceptable at launch)
@@ -506,6 +540,8 @@ DTIP-TEC-015-Integration-Workflow-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **Phase 1** operators may be **shared staff** (COO/Engineering backup) at founding — document names and backup chain.
@@ -514,6 +550,8 @@ DTIP-TEC-015-Integration-Workflow-[YYYY-MM-DD].pdf
 - Parent **14 NOC Operations** remains master policy; this document is the **DTIP submission extract** with operational detail.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

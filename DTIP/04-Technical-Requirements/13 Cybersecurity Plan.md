@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Define the **cybersecurity program** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)** — covering **security governance**, **network and NOC controls**, **member minimum security standards**, **incident response**, and **RA 10173 (Data Privacy Act)** alignment.
@@ -18,6 +20,8 @@ Define the **cybersecurity program** for **Sultan Kudarat Internet Service Provi
 This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manual (SKISP-REG-017)**, and **06 Technical Standards** Policy 6. Operational procedures cross-reference **DTIP-TEC-014 Network Monitoring Plan** and **05-Operations/06 Incident Response Procedure**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 - Acceptable Use Policy and staff access roster
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -49,6 +55,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 | **Framework alignment** | ISO/IEC 27001:2022 (control objectives); RA 10173 |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. Security Governance
 
@@ -97,6 +105,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 2. Information Classification and Handling
 
 | Class | Description | Examples | Handling |
@@ -109,6 +119,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 **Policy:** Restricted data encrypted **at rest and in transit** (AES-256 or TLS 1.2+ equivalent).
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Network Security Architecture
 
@@ -175,6 +187,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. NOC Security
 
 ### 4.1 Physical Security (POP-000)
@@ -233,6 +247,8 @@ This plan implements **DTIP-TEC-001** Section 14, parent **17 Cybersecurity Manu
 *Full privacy statement: **DTIP-LEG-008**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 5. Member Minimum Security Controls
 
@@ -296,6 +312,8 @@ Authorized signatory: _________________________  Date: _________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Vulnerability and Patch Management
 
 | Activity | Frequency | Target | Owner |
@@ -311,6 +329,8 @@ Authorized signatory: _________________________  Date: _________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 7. Logging, Monitoring, and Detection
 
 | Log source | Destination | Retention | Alert |
@@ -325,6 +345,8 @@ Authorized signatory: _________________________  Date: _________
 **Detection sources:** NOC monitoring (DTIP-TEC-014), member reports, staff reports, upstream provider notices, NPC/regulatory inquiries.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 8. Incident Response
 
@@ -413,6 +435,8 @@ DETECT → TRIAGE → CONTAIN → ERADICATE → RECOVER → REPORT → LESSONS L
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Business Continuity and Backup (Security-Relevant)
 
 | System | Backup | Retention | Encrypted | Restore test |
@@ -426,6 +450,8 @@ Full recovery: **DTIP-TEC-012 Disaster Recovery Plan**.
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. Security Awareness and Training
 
 | Audience | Content | Frequency | Evidence |
@@ -436,6 +462,8 @@ Full recovery: **DTIP-TEC-012 Disaster Recovery Plan**.
 | Officers / Board | Governance, breach notification duties | Annual | Board minutes |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 11. Acceptable Use (Summary)
 
@@ -451,6 +479,8 @@ Violations subject to HR discipline and membership sanctions per By-Laws.
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 12. Compliance Mapping
 
 | Requirement area | This plan section | Related document |
@@ -464,6 +494,8 @@ Violations subject to HR discipline and membership sanctions per By-Laws.
 | Alliance governance | §1 | 17 Cybersecurity (SKISP-REG-017) |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 13. DTIP Submission Extract
 
@@ -486,6 +518,8 @@ DTIP-TEC-013-Member-Minimums-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Security zones match as-built at POP-000 (DTIP-TEC-001 §14)
@@ -501,6 +535,8 @@ DTIP-TEC-013-Member-Minimums-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **ISO/IEC 27001 certification** is not required for initial DTIP; control objectives guide maturity roadmap (target Year 3 formal ISMS).
@@ -509,6 +545,8 @@ DTIP-TEC-013-Member-Minimums-[YYYY-MM-DD].pdf
 - Review this plan **annually** or within **14 days** of any SEV-1/SEV-2 incident.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

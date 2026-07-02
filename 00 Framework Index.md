@@ -31,6 +31,8 @@ This **Framework Index** is the authoritative register of all SKISP operational 
 **Shorthand:** SKISP  
 **Province:** Sultan Kudarat, Philippines
 
+> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (incl. ex-officio Compliance Officer seat) = Board + **all officers**. Other POPs = **Association Members** (no Board/officer roles). See **03 Constitution and By-Laws** Art. V §2A, **04 Membership Policy** Policy 1A, **05 Governance Framework**.
+
 ---
 
 ## Framework Status Summary

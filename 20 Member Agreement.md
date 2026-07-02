@@ -127,7 +127,9 @@ SKISP and Member are each a "**Party**" and collectively the "**Parties**."
 
 ## Article 2 — Membership Grant
 
-**2.1 Admission.** Subject to Board approval, SKISP admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval, SKISP admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** and as an **[ ] Core Member  [ ] Association Member** (check one) effective **[Effective Date]**.
+
+> **✔ Corporate Policy — Core Member Governance:** New admissions default to **Association Member**. **Core Member** status is limited to the fixed **twelve (12)** governance seats (including ex-officio Compliance Officer). Association Members **may not** serve as Directors or corporate officers.
 
 **2.2 Founding Member.** ☐ Member is designated a **Founding Member** per **04 Membership Policy**, Section 1.3.
 
@@ -410,6 +412,7 @@ Neither Party is liable for delay or failure due to events beyond reasonable con
 | Technology (Fiber/Wireless/Hybrid) | |
 | Initial Subscriber Count | |
 | Tier Classification | |
+| **Membership Class** | **[ ] Core Member  [ ] Association Member** |
 | Founding Member (Y/N) | |
 | Agreement Effective Date | |
 

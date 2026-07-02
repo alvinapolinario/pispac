@@ -23,7 +23,9 @@
 
 ## Executive Summary
 
-This Membership Policy defines the rules governing admission, classification, rights, obligations, fees, service area assignment, compliance requirements, and exit procedures for all Provincial Operating Partners (POPs) of SKISP.
+This Membership Policy defines the rules governing admission, classification, rights, obligations, fees, service area assignment, compliance requirements, and exit procedures for all Provincial Operating Partners (POPs) of SKISP — including **Core Members** (the twelve official governance members) and **Association Members** (all other admitted operators).
+
+> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (including the ex-officio Compliance Officer seat) constitute the Board and supply **all corporate officers**. Other admitted POPs are **Association Members** — full operational members without Board or officer eligibility.
 
 SKISP membership is open to independent Internet service operators in **Sultan Kudarat** who meet qualification criteria, accept the Member Agreement, comply with alliance standards, and maintain good standing. Members are classified into four tiers based on subscriber count, with corresponding fee schedules, voting weights, and service entitlements.
 
@@ -62,6 +64,45 @@ This policy does not govern:
 
 ## Policies
 
+### Policy 1A — Core Members vs Association Members
+
+> **✔ Corporate Policy — Core Member Governance:** This policy implements **Article V, Section 2A** of the **03 Constitution and By-Laws (SKISP-GOV-003)**.
+
+**1A.1 Two Membership Classes**
+
+| Class | Count | Board Seat | Officer Eligible | Typical Role |
+|-------|-------|------------|------------------|--------------|
+| **Core Member** | Fixed at **12** (incl. 1 ex-officio Compliance Officer seat) | Yes — one seat each | **Yes — all officers from Core Members** | Founding/strategic governance partners |
+| **Association Member** | Unlimited (subject to Board admission) | **No** | **No** | Operational POPs using shared services |
+
+**1A.2 Core Member Composition**
+
+The twelve Core Members include:
+
+- **Eleven (11) member-operator seats** — held by designated founding or strategic POPs
+- **One (1) ex-officio seat** — designated for the **Compliance Officer** function (counted within the twelve, not in addition)
+
+**1A.3 Officer Rule**
+
+All corporate officers (President, Vice President, Corporate Secretary, Treasurer, CTO, COO, CFO, Compliance Officer) **must** be owners, partners, or authorized representatives of **Core Members**. No Association Member may hold a corporate officer title.
+
+**1A.4 Admission Default**
+
+New applicants admitted by the Board are **Association Members** unless:
+
+- Designated as a Core Member at incorporation; or
+- Elevated by **By-Laws amendment** (two-thirds General Membership vote)
+
+**1A.5 Core Member Vacancies**
+
+When a Core Member seat becomes vacant (withdrawal, termination, or ISP closure), the Board fills the vacancy by **two-thirds (2/3)** vote of sitting Directors from eligible Core Member designees. Changing the fixed number **twelve (12)** requires By-Laws amendment.
+
+**1A.6 Association Member Rights Preserved**
+
+Association Members retain full rights to: shared services, NOC integration, procurement, training, compliance audits, General Membership voting on reserved matters, tier benefits, and SKISP co-branding — but **not** Board representation or officer appointment.
+
+---
+
 ### Policy 1 — Membership Qualifications
 
 **1.1 Eligibility Criteria**
@@ -97,7 +138,7 @@ Operators who join during the formation period (defined as within **six (6) mont
 - Priority input on initial policy adoption
 - Founding Member plaque/certificate
 
-> **✔ Corporate Policy:** Founding Member privileges do not override compliance requirements or fee obligations.
+> **✔ Corporate Policy:** Founding Member privileges do not override compliance requirements or fee obligations. **Founding Member designation does not confer Core Member, Board, or officer eligibility** — see Policy 1A.
 
 ---
 
@@ -146,8 +187,9 @@ Operators who join during the formation period (defined as within **six (6) mont
 | Accounting template/support | ✔ | ✔ | ✔ | ✔ |
 | Compliance audit (annual) | ✔ | ✔ | ✔ | ✔ |
 | SKISP co-branding | ✔ | ✔ | ✔ | ✔ |
-| Board representation eligibility | ✔ | ✔ | ✔ | ✔ |
-| Vote units | 1 | 2 | 3 | 5 |
+| Core Member / Board eligibility | Core only | Core only | Core only | Core only |
+| Officer eligibility | Core only | Core only | Core only | Core only |
+| Vote units (General Membership) | 1 | 2 | 3 | 5 |
 
 ---
 
@@ -170,7 +212,7 @@ Each member receives vote units based on tier classification (see tier table abo
 
 | Matter | Threshold |
 |--------|-----------|
-| Election of Directors | Plurality of votes cast |
+| Core Member vacancy (Board fill) | Two-thirds (2/3) vote of sitting Core Member Directors |
 | Ordinary resolutions | Simple majority of vote units present |
 | Fee schedule changes (> 10%) | Simple majority of total vote units |
 | By-Laws amendment | Two-thirds of vote units present |
@@ -255,8 +297,8 @@ Members in good standing have the right to:
 | # | Right | Description |
 |---|-------|-------------|
 | 1 | Shared services access | Services per tier benefits matrix |
-| 2 | Voting | At General Membership Meetings per vote units |
-| 3 | Board representation | Eligibility to stand for Director election |
+| 2 | Voting | At General Membership Meetings per vote units (Core + Association Members) |
+| 3 | Board / officer eligibility | **Core Members only** — twelve (12) fixed governance seats; Association Members **not eligible** |
 | 4 | Compliance certification | Annual audit and certification rating |
 | 5 | Procurement | Access to bulk purchasing program |
 | 6 | Training | Enrollment in certification programs |

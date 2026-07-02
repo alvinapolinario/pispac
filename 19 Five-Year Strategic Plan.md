@@ -22,6 +22,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Five-Year Strategic Plan** (2026–2030) charts the growth of the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** from **formation** to **provincial digital leadership** — uniting community ISPs under professional governance, achieving regulatory compliance, delivering shared services, and establishing a **replicable model** for other provinces in the Philippines.

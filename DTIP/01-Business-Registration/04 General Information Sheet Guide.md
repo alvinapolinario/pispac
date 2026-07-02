@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a practical, step-by-step guide for completing and filing the **Securities and Exchange Commission (SEC) General Information Sheet (GIS)** for a newly registered **Provincial ISP Alliance Corporation** — such as the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — organized as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)**.
@@ -24,6 +26,8 @@ This guide supports:
 > **Validation Notice:** SEC forms, eSPAC/SEC Express fields, filing fees, and deadlines **change periodically**. Confirm the **current GIS template, filing portal, and requirements** on [sec.gov.ph](https://www.sec.gov.ph) or with your **corporate secretary / legal counsel** before filing. This guide is a preparation framework, not legal advice.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -46,6 +50,8 @@ Before completing the GIS, gather:
 | Beneficial ownership information (if required) | Counsel guidance | Legal / Secretary |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -169,7 +175,7 @@ List **all sitting Directors** as of GIS date.
 
 **Composition reminders for SKISP (per By-Laws):**
 
-- Board size: **7 to 11** Directors
+- Board size: **twelve (12) Core Member** Directors (fixed governance body; includes ex-officio Compliance Officer seat within the twelve)
 - At least one Director per tier where tier has ≥2 members
 - No single member entity holds more than one seat
 - At least one Director with legal/regulatory background
@@ -407,6 +413,8 @@ Approved for filing by Board/Corp Sec: ☐
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Organizational meeting completed; Directors and Officers appointed
@@ -421,6 +429,8 @@ Approved for filing by Board/Corp Sec: ☐
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - Cross-reference: **01 SEC Registration Checklist (DTIP-BR-001)**, **03 By-Laws Draft (DTIP-BR-003)**, parent **12 Legal Compliance (SKISP-REG-012)**.
@@ -428,6 +438,8 @@ Approved for filing by Board/Corp Sec: ☐
 - If SEC introduces enhanced GIS fields for telecommunications entities, amend this guide and notify Compliance Officer.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

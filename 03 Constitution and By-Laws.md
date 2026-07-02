@@ -147,6 +147,22 @@ Members are classified into four tiers based on active subscriber count:
 | Tier III | Medium Partner | 301–500 |
 | Tier IV | Large Partner | 500 or more |
 
+**Section 2A. Membership Classes — Core Members and Association Members.**
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP distinguishes **twelve (12) Core Members** (the official governance body, including the ex-officio Compliance Officer seat) from **Association Members** (all other admitted operators). **All corporate officers** must be drawn from the Core Members. Association Members are full operational members but **do not** hold Board seats or officer positions.
+
+(a) **Core Members.** The Corporation shall have exactly **twelve (12) Core Members**, constituting the official governance body. The **Board of Directors** consists of **all twelve (12) Core Members**, each holding one seat. The twelve include **eleven (11) member-operator Core Member seats** and **one (1) ex-officio Core Member seat** designated for the **Compliance Officer** function (included within the twelve, not in addition).
+
+(b) **Association Members.** All other Provincial Operating Partners admitted to SKISP after incorporation are **Association Members**. Association Members receive shared services, compliance programs, and General Membership voting rights but **shall not** hold Board seats or serve as corporate officers.
+
+(c) **Officer eligibility.** All corporate officers — including President, Vice President, Corporate Secretary, Treasurer, Chief Technical Officer, Chief Operations Officer, Chief Finance Officer, and Compliance Officer — **must** be owners, partners, or authorized representatives of **Core Members**.
+
+(d) **Core Member roster.** The initial twelve Core Members shall be designated at incorporation. A Core Member vacancy may be filled by **two-thirds (2/3)** vote of the sitting Board. Adding a thirteenth Core Member or changing the fixed number **twelve (12)** requires **By-Laws amendment**.
+
+(e) **Elevation.** An Association Member may be elevated to Core Member status only by **By-Laws amendment** approved by **two-thirds (2/3)** of vote units at a General Membership Meeting.
+
+Detailed procedures in **04 Membership Policy (SKISP-GOV-004)**, Policy 1A.
+
 **Section 3. Rights.**
 
 Each member in good standing shall have the right to:
@@ -159,11 +175,13 @@ Each member in good standing shall have the right to:
 
 (d) Participate in procurement, training, and professional service programs;
 
-(e) Be represented on the Board of Directors (through election or appointment as applicable);
+(e) **Core Members only:** hold a Board seat and be eligible for appointment as a corporate officer;
 
 (f) Access the SKISP Portal and member dashboards;
 
 (g) Petition the Board for policy review or dispute resolution.
+
+Association Members in good standing have rights (a) through (d) and (f) through (g) but **not** (e).
 
 **Section 4. Obligations.**
 
@@ -199,7 +217,7 @@ A member is in good standing if the member:
 
 **Section 6. Admission.**
 
-New members are admitted upon:
+New members are admitted as **Association Members** unless designated as **Core Members** at incorporation or by By-Laws amendment. Admission requires:
 
 (a) Submission of a completed application;
 
@@ -207,7 +225,7 @@ New members are admitted upon:
 
 (c) Board approval by simple majority;
 
-(d) Execution of the Member Agreement;
+(d) Execution of the Member Agreement specifying membership class (**Core Member** or **Association Member**);
 
 (e) Payment of founding/admission contribution and first monthly fee;
 
@@ -234,23 +252,25 @@ Detailed procedures in **04 Membership Policy (SKISP-GOV-004)**.
 
 **Section 1. Composition.**
 
-The Corporation shall be governed by a Board of Directors consisting of **seven (7) to eleven (11)** members, as determined by the General Membership.
+The Corporation shall be governed by a Board of Directors consisting of **twelve (12) Core Members** — the official governance body of SKISP. **Each Core Member holds exactly one (1) Board seat.** The Board includes **eleven (11) member-operator seats** and **one (1) ex-officio seat** for the **Compliance Officer** function (counted within the twelve, not in addition).
 
 **Section 2. Composition Requirements.**
 
-(a) At least **one (1)** Director shall represent each membership tier where a tier has at least two members;
+(a) All Directors **must** be Core Members in good standing;
 
-(b) No single member or affiliated entity may hold more than **one (1)** Board seat;
+(b) No single member entity or affiliated entity may hold more than **one (1)** Core Member seat or Board seat;
 
 (c) At least **one (1)** Director shall have professional legal or regulatory expertise;
 
 (d) At least **one (1)** Director shall have professional finance or accounting expertise;
 
-(e) The **Provincial Network Compliance Officer** may serve as an ex-officio, non-voting Board advisor.
+(e) The **Compliance Officer** occupies the **ex-officio Core Member seat** within the twelve and may attend and vote at Board meetings when acting as the designated Core Member representative for that seat;
+
+(f) **Association Members shall not** serve as Directors.
 
 **Section 3. Term.**
 
-Directors shall serve **three (3) year** staggered terms. Initial Board terms shall be staggered: one-third for one year, one-third for two years, one-third for three years.
+Core Member Directors shall serve **three (3) year** staggered terms. Initial Board terms shall be staggered: one-third for one year, one-third for two years, one-third for three years.
 
 **Section 4. Powers.**
 
@@ -282,7 +302,7 @@ The Board shall have full authority to manage the business and affairs of the Co
 
 **Section 6. Removal.**
 
-A Director may be removed by **two-thirds (2/3)** vote of the General Membership for cause, including neglect of duty, conflict of interest, or conduct harmful to the Corporation.
+A Core Member Director may be removed for cause by **two-thirds (2/3)** vote of the General Membership, or by **two-thirds (2/3)** vote of the sitting Board if the Director's member entity is terminated or withdrawn, including for neglect of duty, conflict of interest, or conduct harmful to the Corporation. Removal triggers a Core Member vacancy filled per **Section 2A(d)**.
 
 ---
 
@@ -290,7 +310,7 @@ A Director may be removed by **two-thirds (2/3)** vote of the General Membership
 
 **Section 1. Required Officers.**
 
-The Corporation shall have the following officers appointed by the Board:
+The Corporation shall have the following officers appointed by the Board from among **Core Members only** — no Association Member representative may hold a corporate officer position:
 
 | Officer | Function |
 |---------|----------|
@@ -434,7 +454,9 @@ No part of the net earnings of the Corporation shall inure to the benefit of any
 
 **1.2** "Member" or "POP" means a Provincial Operating Partner in good standing.
 
-**1.3** "Board" means the Board of Directors.
+**1.2A** "**Core Member**" means one of the **twelve (12) official governance members** entitled to a Board seat and officer eligibility. "**Association Member**" means any other admitted Member without Board or officer eligibility.
+
+**1.3** "Board" means the Board of Directors, composed of all twelve (12) Core Members.
 
 **1.4** "General Membership" means all members in good standing.
 

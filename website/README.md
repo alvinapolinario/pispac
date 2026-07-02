@@ -6,6 +6,8 @@ Professional responsive documentation portal for the **SKISP Operational Framewo
 
 This website converts all SKISP framework `.md` documents into a searchable, category-organized documentation portal with:
 
+> **✔ Corporate Policy — Core Member Governance:** Documentation reflects SKISP's **twelve (12) Core Member** governance model (Board + all officers). See parent **03 Constitution and By-Laws** and **04 Membership Policy** Policy 1A.
+
 - Homepage with featured documents and category cards
 - Collapsible sidebar navigation grouped by domain
 - Document pages with table of contents, print support, and prev/next navigation

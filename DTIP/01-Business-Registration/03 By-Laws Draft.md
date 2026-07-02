@@ -46,6 +46,15 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 
 **1.2 Member / Provincial Operating Partner.** "Member" or **Provincial Operating Partner (POP)** means an independent Internet service operator admitted to membership in good standing under these By-Laws and the Member Agreement.
 
+**1.2A Core Member and Association Member.**
+
+| Class | Definition |
+|-------|------------|
+| **Core Member** | One of **twelve (12) official governance members**; holds one Board seat; eligible for corporate officer appointment |
+| **Association Member** | Any other admitted POP; full operational membership; **no** Board seat or officer eligibility |
+
+> **✔ Corporate Policy — Core Member Governance:** All **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) constitute the Board. **All corporate officers** must be drawn from Core Members. Other operators join as **Association Members**.
+
 **1.3 Regulatory Terms.**
 
 | Term | Meaning |
@@ -54,7 +63,7 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 | **NTC** | National Telecommunications Commission |
 | **DICT** | Department of Information and Communications Technology |
 
-**1.4 Other Definitions.** "Board" means the Board of Directors; "General Membership" means all Members in good standing; "Compliance Score" means the annual Provincial ISP Compliance Score; "Officer" means an officer appointed by the Board.
+**1.4 Other Definitions.** "Board" means the Board of Directors composed of **all twelve (12) Core Members**; "General Membership" means all Members in good standing (Core and Association); "Compliance Score" means the annual Provincial ISP Compliance Score; "Officer" means an officer appointed by the Board from among **Core Members only**.
 
 **1.5 Gender-Neutral Language.** Singular includes plural; masculine includes feminine and non-binary references unless context requires otherwise.
 
@@ -72,7 +81,13 @@ SKISP is a **non-stock, member-based corporation**. Members are **Provincial Ope
 
 (b) Comply with SKISP policies, engineering standards, and regulatory coordination requirements;
 
-(c) Participate in shared governance through tier-weighted voting at General Membership Meetings.
+(c) Participate in General Membership governance through tier-weighted voting on reserved matters; **Core Members** additionally govern through the Board and officer roles.
+
+**2.2A Membership Classes.**
+
+(a) **Core Members (12).** The official governance body. The Board consists of all twelve Core Members — **eleven (11) member-operator seats** and **one (1) ex-officio seat** for the Compliance Officer (within the twelve). All officers must be Core Member representatives.
+
+(b) **Association Members.** Admitted POPs without Board or officer eligibility. New admissions default to Association Member unless designated Core Member at incorporation or by By-Laws amendment.
 
 **2.2 Qualifications.**
 
@@ -117,9 +132,11 @@ Each Member in good standing may:
 
 (d) Receive annual compliance certification and audit summaries pertaining to the Member's own operations;
 
-(e) Nominate and vote for Directors subject to Board composition rules;
+(e) **Core Members only:** hold a Board seat and be eligible for corporate officer appointment;
 
 (f) Petition the Board or Dispute Resolution Committee for policy review or dispute mediation.
+
+Association Members have rights (a) through (d) and (f) but **not** (e).
 
 **2.5 Obligations of Members.**
 
@@ -153,7 +170,7 @@ A Member is in good standing if the Member: (a) has paid all fees currently due;
 
 (c) Board approves by simple majority;
 
-(d) Applicant executes Member Agreement and pays required fees;
+(d) Applicant executes Member Agreement (as **Association Member** unless Core Member designation applies) and pays required fees;
 
 (e) Baseline compliance audit completed within **90 days** of admission.
 
@@ -179,29 +196,33 @@ A Member is in good standing if the Member: (a) has paid all fees currently due;
 
 **3.1 Composition.**
 
-The Corporation shall be governed by a Board of Directors of **seven (7) to eleven (11)** members, as determined by the General Membership.
+The Corporation shall be governed by a Board of Directors of **twelve (12) Core Members** — the official governance body. Each Core Member holds one Board seat. The twelve include **eleven (11) member-operator seats** and **one (1) ex-officio seat** for the **Compliance Officer** function (included within the twelve, not in addition). **Association Members shall not** serve as Directors.
 
 **3.2 Composition Requirements.**
 
-(a) At least **one (1) Director** shall represent each membership tier where that tier has at least two Members;
+(a) All Directors **must** be Core Members in good standing;
 
-(b) No single Member or affiliated entity may hold more than **one (1)** Board seat;
+(b) No single Member or affiliated entity may hold more than **one (1)** Core Member or Board seat;
 
 (c) At least **one (1) Director** shall have professional legal or regulatory expertise;
 
 (d) At least **one (1) Director** shall have professional finance or accounting expertise;
 
-(e) The **Compliance Officer** may attend Board meetings as an **ex-officio, non-voting** advisor on regulatory matters.
+(e) The **Compliance Officer** occupies the **ex-officio Core Member seat** within the twelve;
+
+(f) **All corporate officers** must be owners, partners, or authorized representatives of **Core Members**.
 
 **3.3 Election and Term.**
 
-(a) Directors elected at General Membership Meetings by plurality of vote units cast;
+(a) Initial Core Members and Directors designated at incorporation; thereafter Core Member vacancies filled by **two-thirds (2/3)** Board vote;
 
 (b) Term: **three (3) years**, staggered;
 
 (c) Initial Board: one-third one-year, one-third two-year, one-third three-year terms;
 
-(d) Director may serve consecutive terms unless removed for cause.
+(d) Director may serve consecutive terms unless removed for cause;
+
+(e) Adding a thirteenth Core Member requires **By-Laws amendment**.
 
 **3.4 Powers of the Board.**
 
@@ -256,7 +277,7 @@ The Board may create ad hoc committees as needed.
 
 **4.1 Appointment.**
 
-Officers are appointed by the Board, serve at the pleasure of the Board, and hold office for **one (1) year**, renewable.
+Officers are appointed by the Board **from among Core Members only**, serve at the pleasure of the Board, and hold office for **one (1) year**, renewable. **No Association Member representative may hold a corporate officer position.**
 
 **4.2 Required Officers.**
 

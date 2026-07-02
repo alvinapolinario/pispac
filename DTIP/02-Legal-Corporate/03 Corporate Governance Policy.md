@@ -51,6 +51,8 @@ This policy implements **Articles VI–VIII** of **DTIP-BR-002** (Articles of In
 
 ## 1. Policy Statement
 
+> **✔ Corporate Policy — Core Member Governance:** The **Board of Directors** consists of **twelve (12) Core Members** (including one ex-officio Compliance Officer seat within the twelve). **All corporate officers** are appointed from Core Members only. **Association Members** participate in alliance operations and General Membership voting but **do not** hold Board seats or officer positions.
+
 SKISP is a **non-stock, member-based** provincial Internet service providers alliance. Governance shall balance:
 
 - **Professional corporate management** at the alliance level (Board, officers, compliance, NOC); and
@@ -83,7 +85,7 @@ while ensuring **regulatory compliance**, **technical standards**, and **account
 GENERAL MEMBERSHIP (Provincial Operating Partners)
         │
         ▼
-BOARD OF DIRECTORS (7–11 directors)
+BOARD OF DIRECTORS (twelve (12) Core Members)
         │
         ├── Standing Committees
         │     ├── Membership Committee
@@ -119,7 +121,7 @@ MEMBER OPERATORS (POPs) — governed by Member Agreement & standards
 
 | Element | Policy |
 |---------|--------|
-| **Size** | **7 to 11** directors, fixed by General Membership |
+| **Size** | **Twelve (12) Core Members** — fixed governance body; each holds one Board seat |
 | **Composition** | Tier representation where feasible; max **one seat** per member entity |
 | **Expertise** | At least one director with legal/regulatory competence; one with finance/accounting competence |
 | **Term** | **3 years**, staggered |

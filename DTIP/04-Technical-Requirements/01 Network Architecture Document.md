@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 This document describes the **end-to-end technical network architecture** of the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** and its member **Provincial Operating Partners (POPs)** — submitted in support of **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
@@ -18,6 +20,8 @@ This document describes the **end-to-end technical network architecture** of the
 It covers core network, upstream connectivity, provincial backbone, middle-mile transport, last-mile distribution, site infrastructure, redundancy, monitoring, cybersecurity, IP addressing, and customer access networks across **Sultan Kudarat**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ It covers core network, upstream connectivity, provincial backbone, middle-mile 
 - Fiber route and wireless backhaul plans (DTIP-TEC-003, DTIP-TEC-004)
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -51,6 +57,8 @@ It covers core network, upstream connectivity, provincial backbone, middle-mile 
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 1. Executive Summary
 
 SKISP operates a **provincial data transmission coordination architecture** that combines:
@@ -65,6 +73,8 @@ The architecture is designed for **high availability at the core**, **standardiz
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 2. Architecture Objectives
 
 | Objective | Description |
@@ -77,6 +87,8 @@ The architecture is designed for **high availability at the core**, **standardiz
 | **Auditability** | SNMP/syslog integration, topology and as-built documentation |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Reference Architecture
 
@@ -137,6 +149,8 @@ The architecture is designed for **high availability at the core**, **standardiz
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. Core Network
 
 ### 4.1 Corporate Core Location
@@ -178,6 +192,8 @@ The architecture is designed for **high availability at the core**, **standardiz
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 5. Upstream Internet Providers
 
 ### 5.1 Provider Summary
@@ -209,6 +225,8 @@ The architecture is designed for **high availability at the core**, **standardiz
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Provincial Backbone Links
 
 The **provincial backbone** interconnects the alliance core hub to member aggregation POPs across Sultan Kudarat municipalities.
@@ -232,6 +250,8 @@ The **provincial backbone** interconnects the alliance core hub to member aggreg
 - Permit compliance for towers and aerial fiber (LGU / NTC spectrum as applicable)
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 7. Middle-Mile Transport
 
@@ -267,6 +287,8 @@ See **DTIP-TEC-003 Fiber Route Plan** for route IDs and maps.
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 8. Last-Mile Distribution
 
 Last-mile is operated by **member POPs** within assigned service areas per Member Agreement.
@@ -295,6 +317,8 @@ Each member operates **exclusive service areas** (barangay/municipality assignme
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Fiber Routes
 
 ### 9.1 Provincial Fiber Strategy
@@ -322,6 +346,8 @@ Each member operates **exclusive service areas** (barangay/municipality assignme
 *Full detail: **DTIP-TEC-003**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 10. Wireless Backhaul
 
@@ -352,6 +378,8 @@ Wireless backhaul provides connectivity where fiber is **economically or geograp
 - Tower loading and structural assessment per **08 Engineering Standards**
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 11. POP Sites and Tower Sites
 
@@ -387,6 +415,8 @@ Wireless backhaul provides connectivity where fiber is **economically or geograp
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 12. Redundancy and Failover
 
 ### 12.1 Redundancy Matrix
@@ -421,6 +451,8 @@ Wireless backhaul provides connectivity where fiber is **economically or geograp
 | Tabletop typhoon scenario | Pre-season | COO |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 13. Network Monitoring (NOC Integration)
 
@@ -460,6 +492,8 @@ Member devices (SNMP/syslog) ──► VPN / whitelist ──► NOC collectors
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 14. Cybersecurity Architecture
 
 ### 14.1 Security Zones
@@ -488,6 +522,8 @@ Member devices (SNMP/syslog) ──► VPN / whitelist ──► NOC collectors
 Network monitoring processes **minimal subscriber-identifying data** — primarily technical metrics. Subscriber personal data remains member responsibility under **RA 10173**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 15. IP Addressing Plan (Summary)
 
@@ -519,6 +555,8 @@ Network monitoring processes **minimal subscriber-identifying data** — primari
 | Authoritative (portal) | Corporate DMZ | skisp.ph |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 16. Customer Access Network
 
@@ -568,6 +606,8 @@ The **customer access network** extends from the **member aggregation device** (
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 17. Capacity and Growth Plan
 
 | Year | Members | Est. subscribers (aggregate) | Core upstream | NOC phase |
@@ -580,6 +620,8 @@ The **customer access network** extends from the **member aggregation device** (
 **Headroom rule:** Plan aggregation bandwidth at **125% of current peak** subscriber demand.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 18. Related Documents
 
@@ -601,6 +643,8 @@ The **customer access network** extends from the **member aggregation device** (
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 19. Appendices
 
 ### Appendix A — Architecture Diagram Placeholder
@@ -620,6 +664,8 @@ File: /technical/diagrams/DTIP-TEC-001-provincial-architecture-v1.pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Provincial architecture diagram attached (Appendix A)
@@ -633,6 +679,8 @@ File: /technical/diagrams/DTIP-TEC-001-provincial-architecture-v1.pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - Replace illustrative capacities and site names with **as-built data** before final NTC submission.
@@ -640,6 +688,8 @@ File: /technical/diagrams/DTIP-TEC-001-provincial-architecture-v1.pdf
 - Cross-fill from parent **06 Technical Standards** and **28 Engineering Handbook** as designs mature.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

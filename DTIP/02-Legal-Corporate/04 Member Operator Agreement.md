@@ -107,7 +107,9 @@ Each a "**Party**"; collectively the "**Parties**."
 
 ## ARTICLE 2 — MEMBERSHIP GRANT
 
-**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], SKISP admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner**, effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], SKISP admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner** and as an **[ ] Core Member  [ ] Association Member**, effective **[Effective Date]**.
+
+> **✔ Corporate Policy — Core Member Governance:** New admissions default to **Association Member**. **Core Member** status is limited to the fixed **twelve (12)** governance seats (including ex-officio Compliance Officer). Association Members **may not** serve as Directors or corporate officers.
 
 **2.2 Member ID.** SKISP assigns Member ID **M[__]** for technical, NOC, and compliance records.
 

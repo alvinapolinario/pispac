@@ -1,4 +1,4 @@
-# SKISP Operational Framework
+﻿# SKISP Operational Framework
 
 **Sultan Kudarat Internet Service Providers Inc.**
 
@@ -16,6 +16,8 @@
 This repository contains the complete **operational framework** for **SKISP** — a provincial ISP alliance uniting approximately **20–50 community Internet operators** in Sultan Kudarat under shared governance, regulatory compliance, technical standards, and professional services.
 
 Each **Provincial Operating Partner (POP)** retains local subscribers, installations, collections, and customer support while complying with alliance policies, engineering standards, and the **Provincial ISP Compliance Score**.
+
+> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (including ex-officio Compliance Officer) form the Board and supply **all officers**. Other POPs are **Association Members** — operational members without Board or officer eligibility.
 
 **Standard:** Consulting-grade documentation (ISO-aware, ITIL-aligned, NTC/DICT-conscious), suitable for presentation to operators, investors, lawyers, CPAs, LGUs, NTC, and DICT.
 
@@ -35,6 +37,17 @@ Each **Provincial Operating Partner (POP)** retains local subscribers, installat
 **First-mention rule:** Full legal name, then *(SKISP)*.
 
 Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabataan).
+
+---
+
+## Governance Model — Core Members vs Association Members
+
+| Class | Count | Board | Officers | General Membership Vote |
+|-------|-------|-------|----------|-------------------------|
+| **Core Member** | **12** (incl. 1 ex-officio Compliance Officer seat) | Yes — one seat each | **All officers from Core Members** | Yes |
+| **Association Member** | Open (Board admission) | **No** | **No** | Yes (reserved matters) |
+
+**Legal authority:** [03 Constitution and By-Laws.md](03%20Constitution%20and%20By-Laws.md) Article V §2A, Article VI; [04 Membership Policy.md](04%20Membership%20Policy.md) Policy 1A; [05 Governance Framework.md](05%20Governance%20Framework.md).
 
 ---
 

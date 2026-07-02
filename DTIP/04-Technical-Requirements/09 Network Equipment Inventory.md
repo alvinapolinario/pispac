@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a **standardized network equipment inventory template** for **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance management — covering **SKISP corporate assets** and **member Provincial Operating Partner (POP) assets** under alliance monitoring, audit, and compliance programs.
@@ -18,6 +20,8 @@ Provide a **standardized network equipment inventory template** for **Data Trans
 This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 POP Register**, NOC integration, procurement (**SKISP-OPS-027**), and annual compliance audits (**SKISP-TEC-010**).
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -28,6 +32,8 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 - As-built documentation per member
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -47,6 +53,8 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 | **Reporting period** | ☐ Initial DTIP submission  ☐ Quarterly update  ☐ Annual audit |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. Inventory Scope and Definitions
 
@@ -84,6 +92,8 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 | **Decommissioned** | Removed from service — retain record 1 year |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 2. Asset ID Naming Convention
 
@@ -123,6 +133,8 @@ This inventory supports **DTIP-TEC-001 Network Architecture**, **DTIP-TEC-005 PO
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 3. Master Inventory Fields (Column Definitions)
 
 Use these columns in all detailed inventory tables:
@@ -154,6 +166,8 @@ Use these columns in all detailed inventory tables:
 | **Notes** | Optional | Redundancy pair, RMA, etc. |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 4. Corporate Equipment Inventory (SKISP)
 
@@ -188,6 +202,8 @@ Use these columns in all detailed inventory tables:
 *Add rows as equipment is procured.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 5. Member Equipment Inventory (Alliance-Managed)
 
@@ -242,6 +258,8 @@ Each member completes **Section 5.x** for their POPs. Engineering consolidates i
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Equipment Categories — DTIP Submission Minimums
 
 Minimum inventory categories NTC/alliance audits typically expect:
@@ -259,6 +277,8 @@ Minimum inventory categories NTC/alliance audits typically expect:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 7. NOC Integration Cross-Reference
 
 | Asset ID | In NOC monitoring platform | Poll profile | Alert group | NOC-INT-001 date |
@@ -269,6 +289,8 @@ Minimum inventory categories NTC/alliance audits typically expect:
 *Complete when NOC onboarding per **14 NOC Operations** / SOP-005.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 8. Procurement Cross-Reference (SKISP SKU)
 
@@ -281,6 +303,8 @@ For equipment purchased through alliance procurement:
 *Per **27 Procurement Standards** incoming QC.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 9. Inventory Maintenance Procedures
 
@@ -317,6 +341,8 @@ For equipment purchased through alliance procurement:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. DTIP Submission Package Extract
 
 For NTC binder, export:
@@ -335,6 +361,8 @@ DTIP-TEC-009-Inventory-Members-[YYYY-MM-DD].pdf
 ```
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 11. Blank Quick-Entry Form (Field Use)
 
@@ -358,6 +386,8 @@ Installed by: ______________  Verified by: ______________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 12. Sample Founding Inventory Totals (Illustrative — Pre-Launch)
 
 | Scope | Routers | OLTs | Radios | Switches | UPS | Servers | Est. CPE |
@@ -369,6 +399,8 @@ Installed by: ______________  Verified by: ______________
 *Replace with actual as-built before submission.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Checklist
 
@@ -384,6 +416,8 @@ Installed by: ______________  Verified by: ______________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - Store master inventory in **spreadsheet + portal** (Year 2 digital roadmap); maintain export PDF for NTC.
@@ -392,6 +426,8 @@ Installed by: ______________  Verified by: ______________
 - Cross-reference parent **06 Technical Standards** minimum device list and **28 Engineering Handbook** labeling standards.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

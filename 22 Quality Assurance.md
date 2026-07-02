@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Quality Assurance Manual** defines the **Provincial ISP Compliance Score** — the annual certification system that rates every **SKISP** Provincial Operating Partner across **nine weighted categories**, producing **Platinum, Gold, Silver, Bronze**, or **Improvement Required** ratings.

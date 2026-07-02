@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a **capital expenditure (CAPEX) plan template** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **core network**, **provincial backbone / middle-mile**, **NOC facility equipment**, and **monitoring infrastructure** in support of **Data Transmission Industry Participant (DTIP)** registration and alliance operations.
@@ -18,6 +20,8 @@ Provide a **capital expenditure (CAPEX) plan template** for **Sultan Kudarat Int
 Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DTIP-TEC-001** (Network Architecture), **DTIP-TEC-009** (Equipment Inventory), **DTIP-TEC-014** (Network Monitoring Plan).
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 - POP-000 hub facility specifications
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -50,6 +56,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 | **Board approval** | Resolution No. [____] — Date: [________] |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. CAPEX Scope
 
@@ -90,6 +98,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 2. CAPEX Category Codes
 
 | Code | Category | Asset life *(illustrative)* | Owner |
@@ -106,6 +116,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 | **CAP-10** | Installation & commissioning | Capitalized with asset | CTO |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Year 1 Detailed CAPEX Worksheet (Illustrative)
 
@@ -201,6 +213,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. Year 1 CAPEX Summary
 
 | Code | Category | Amount (₱) | % of Y1 |
@@ -220,6 +234,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 *Aligns with **DTIP-FIN-004** §8.5. Adjust after vendor quotes.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 5. Five-Year CAPEX Roll-Up (Illustrative)
 
@@ -248,6 +264,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Quarterly Deployment Schedule (Year 1 Template)
 
 | Quarter | CAP items | Deliverable | Owner |
@@ -262,6 +280,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 **Milestone:** Core and NOC **operational before DTIP technical submission**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 7. Funding Sources
 
@@ -278,6 +298,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 8. Procurement & Asset Registration
 
 | Step | Action | Owner | Output |
@@ -293,6 +315,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 9. Monitoring Infrastructure Detail (CAP-04)
 
 | Component | Function | CAPEX item | OPEX item |
@@ -307,6 +331,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. Vendor Quote Attachment Register
 
 | Line item | Vendor A quote | Vendor B quote | Selected | PO no. | Attached |
@@ -320,6 +346,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 11. CAPEX vs. Technical Document Cross-Reference
 
 | CAPEX category | Update on install |
@@ -331,6 +359,8 @@ Cross-reference: **DTIP-FIN-004** (Business Plan), **DTIP-FIN-007** (OPEX), **DT
 | Power / redundancy | DTIP-TEC-011 |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 12. DTIP Submission Extract
 
@@ -362,6 +392,8 @@ Signature: _________________________  Date: __________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] Line items mapped to DTIP-TEC-009 Asset IDs
@@ -376,6 +408,8 @@ Signature: _________________________  Date: __________
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **Member equipment** purchased through alliance procurement may appear on **member books** — not corporate CAPEX unless alliance-owned.
@@ -384,6 +418,8 @@ Signature: _________________________  Date: __________
 - Re-baseline CAPEX after **upstream upgrade** or **member count > 25**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

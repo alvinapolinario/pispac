@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Provide a **Board of Directors resolution** authorizing **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**, appointing a **Compliance Officer**, and designating the **authorized NTC representative** — for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** or equivalent provincial ISP alliance corporation.
@@ -18,6 +20,8 @@ Provide a **Board of Directors resolution** authorizing **Data Transmission Indu
 Use at the **organizational Board meeting** after SEC registration or at a special Board meeting before DTIP submission. Pair with **DTIP-BR-008 Secretary's Certificate** for NTC binder certification.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -28,6 +32,8 @@ Use at the **organizational Board meeting** after SEC registration or at a speci
 - Legal counsel review of resolution text
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -192,6 +198,8 @@ If NTC application space is limited, the following extract may be attached or qu
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## When to Use This Resolution
 
 | Scenario | Action |
@@ -202,6 +210,8 @@ If NTC application space is limited, the following extract may be attached or qu
 | **Material amendment to DTIP scope** | Supplementary Board resolution required |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Checklist
 
@@ -217,6 +227,8 @@ If NTC application space is limited, the following extract may be attached or qu
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - NTC may require **specific authorization language** on application forms — attach this resolution or Secretary's Certificate as proof.
@@ -226,6 +238,8 @@ If NTC application space is limited, the following extract may be attached or qu
 - Cross-reference: **DTIP-BR-002** Article X (NTC compliance), **DTIP-BR-003** By-Law 7, **02-Legal-Corporate/06 Compliance Undertaking**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

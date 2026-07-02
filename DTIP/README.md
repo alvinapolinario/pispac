@@ -18,6 +18,8 @@ It is **not** a web application. There is no database, login system, or frontend
 
 This workspace complements the main **SKISP Operational Framework** in the parent repository (`../`) by focusing specifically on **regulatory application readiness**.
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP governance is vested in **twelve (12) Core Members** (Board + all officers, incl. ex-officio Compliance Officer seat). Other admitted POPs are **Association Members** without Board or officer eligibility. Reflected in **DTIP-BR-003 By-Laws** and parent framework **03–05**.
+
 ---
 
 ## How to Use This Workspace

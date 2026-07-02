@@ -11,6 +11,8 @@ Last Updated: June 2026
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Purpose
 
 Define **bandwidth capacity planning**, **utilization thresholds**, **growth projections**, and **upgrade procedures** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — covering **upstream Internet links**, **provincial backbone**, **middle-mile / backhaul**, and **member aggregation** capacity in support of **Data Transmission Industry Participant (DTIP)** registration and ongoing alliance engineering compliance.
@@ -18,6 +20,8 @@ Define **bandwidth capacity planning**, **utilization thresholds**, **growth pro
 This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Internet Upstream Provider Details**, and **25% headroom / 70% alert** policies in parent **06 Technical Standards**.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Required Inputs
 
@@ -29,6 +33,8 @@ This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Intern
 - Five-Year Plan subscriber and membership targets (2026–2030)
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Draft Content / Template
 
@@ -49,6 +55,8 @@ This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Intern
 | **Prepared by** | [CTO / Engineering] |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 1. Capacity Planning Principles
 
@@ -78,6 +86,8 @@ This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Intern
 ```
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 2. Upstream Internet Capacity
 
@@ -113,6 +123,8 @@ This plan implements capacity targets in **DTIP-TEC-001**, **DTIP-TEC-007 Intern
 **Year 1 upgrade path:** Provider A → **2 Gbps**; Provider B → **1 Gbps** *(contract clauses)*.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 3. Provincial Backbone Capacity
 
@@ -153,6 +165,8 @@ Backbone links connect **POP-000 (NOC Hub, Isulan)** to member municipal aggrega
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 4. Middle-Mile and Wireless Backhaul
 
 | Link ID | From | To | Type | Current Mbps | Peak Utilization | Planned Capacity | Upgrade Date |
@@ -165,6 +179,8 @@ Backbone links connect **POP-000 (NOC Hub, Isulan)** to member municipal aggrega
 *Full registers: **DTIP-TEC-003**, **DTIP-TEC-004**.*
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 5. Member Aggregation Capacity
 
@@ -210,6 +226,8 @@ Backbone links connect **POP-000 (NOC Hub, Isulan)** to member municipal aggrega
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 6. Access Layer (Last-Mile) Capacity Standards
 
 | Technology | Typical plan speeds | Sector / PON capacity | Standard |
@@ -221,6 +239,8 @@ Backbone links connect **POP-000 (NOC Hub, Isulan)** to member municipal aggrega
 Subscriber speed compliance: **≥ 80% of plan speed** at peak (06 Technical Standards).
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 7. Five-Year Growth Projections (2026–2030)
 
@@ -254,6 +274,8 @@ Subscriber speed compliance: **≥ 80% of plan speed** at peak (06 Technical Sta
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 8. Upgrade Triggers and Procedures
 
 ### 8.1 Automated and Manual Triggers
@@ -276,6 +298,8 @@ Subscriber speed compliance: **≥ 80% of plan speed** at peak (06 Technical Sta
 5. **Post-upgrade** validation test and registry update within 5 business days.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 9. Monitoring and Reporting
 
@@ -302,6 +326,8 @@ Subscriber speed compliance: **≥ 80% of plan speed** at peak (06 Technical Sta
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 10. Capacity Validation at Member Admission
 
 Before activating a new member on **alliance transit (Model A)**:
@@ -318,6 +344,8 @@ Before activating a new member on **alliance transit (Model A)**:
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## 11. Master Capacity Registry (Consolidated)
 
 | Link/Segment | Layer | Current Mbps | Peak Utilization | Peak % | Planned Capacity | Upgrade Date |
@@ -332,6 +360,8 @@ Before activating a new member on **alliance transit (Model A)**:
 | Hub core aggregate | Core | 1,500 | [___] | [__]% | Per upstream | — |
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## 12. DTIP Submission Extract
 
@@ -354,6 +384,8 @@ DTIP-TEC-010-Growth-Forecast-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Checklist
 
 - [ ] 70% utilization alert threshold configured in NOC (DTIP-TEC-014)
@@ -368,6 +400,8 @@ DTIP-TEC-010-Growth-Forecast-[YYYY-MM-DD].pdf
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Notes
 
 - **Subscribed aggregate** (sum of retail plan speeds) is **not** simultaneous demand — always pair with oversubscription ratio and measured peak.
@@ -376,6 +410,8 @@ DTIP-TEC-010-Growth-Forecast-[YYYY-MM-DD].pdf
 - Update this plan within **5 business days** of any upstream or backbone capacity change.
 
 ---
+
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
 
 ## Cursor Drafting Prompt
 

@@ -25,6 +25,8 @@
 
 This Governance Framework defines the structure, authority, decision-making processes, committee system, and accountability mechanisms for SKISP. It implements **Article VI (Board of Directors)**, **Article VII (Officers)**, and **Article VIII (General Membership Meetings)** of the **03 Constitution and By-Laws (SKISP-GOV-003)**.
 
+> **✔ Corporate Policy — Core Member Governance:** The **Board of Directors** consists of **twelve (12) Core Members** (including the ex-officio Compliance Officer seat). **All corporate officers** are appointed from Core Members only. **Association Members** participate in General Membership meetings but do not hold Board seats or officer positions.
+
 Effective governance ensures SKISP operates with transparency, accountability, and strategic alignment — balancing the interests of diverse member operators (10 to 2,000+ subscribers) while maintaining professional corporate management standards comparable to electric cooperatives, banking associations, and international ISP alliances.
 
 ---
@@ -88,21 +90,25 @@ SKISP governance is founded on eight principles:
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                    TIER 1: STRATEGIC                         │
-│              General Membership (All POPs)                   │
-│   Authority: Extraordinary matters, elections, dissolution   │
+│         General Membership (All POPs — Core + Association)   │
+│   Authority: Extraordinary matters, By-Laws, dissolution     │
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────▼──────────────────────────────────┐
 │                    TIER 2: GOVERNANCE                        │
-│                  Board of Directors (7–11)                   │
+│     Board of Directors — Twelve (12) Core Members ONLY       │
 │   Authority: Policy, budget, appointments, member actions    │
+│   Note: All officers drawn from Core Members; incl. ex-officio│
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────▼──────────────────────────────────┐
 │                    TIER 3: EXECUTION                         │
-│              Officers → Departments → Staff                  │
+│   Officers (Core Members only) → Departments → Staff         │
 │   Authority: Day-to-day operations per delegated limits       │
 └─────────────────────────────────────────────────────────────┘
+
+Association Members (operational POPs) ──► shared services, compliance,
+                                           General Membership vote — NO Board/officer roles
 ```
 
 **2.2 Supporting Structure: Committees**
@@ -117,19 +123,21 @@ Committees bridge governance and execution, providing specialized oversight with
 
 | Parameter | Requirement |
 |-----------|-------------|
-| Size | 7 to 11 Directors (Board determines within range annually) |
+| Size | **Twelve (12) Core Members** — fixed; each holds one Board seat |
+| Ex-officio | **One (1) seat** within the twelve for Compliance Officer function |
+| Association Members | **Not eligible** for Board seats |
 | Term | 3 years, staggered |
-| Tier representation | Minimum 1 Director per active tier (where tier has ≥ 2 members) |
 | Expertise seats | Minimum 1 legal/regulatory; minimum 1 finance/accounting |
-| Concentration limit | No member entity holds more than 1 seat |
-| Ex-officio | Compliance Officer (non-voting advisor) |
+| Concentration limit | No member entity holds more than 1 Core Member / Board seat |
+| Officer pool | **All corporate officers must be Core Member representatives** |
 
 **3.2 Director Qualifications**
 
 | Criterion | Requirement |
 |-----------|-------------|
-| Membership | Must be owner, partner, or authorized representative of a member in good standing |
-| Standing | Member must be in good standing for ≥ 6 months |
+| Membership class | **Must be a Core Member** in good standing |
+| Representative | Must be owner, partner, or authorized representative of Core Member POP |
+| Standing | Core Member must be in good standing for ≥ 6 months |
 | Compliance | Member compliance score ≥ 70 (or approved improvement plan) |
 | Attendance | Commitment to attend ≥ 75% of Board meetings |
 | Conflicts | No undisclosed conflicts of interest |
@@ -172,6 +180,8 @@ Annual self-assessment covering:
 ---
 
 ### Policy 4 — Corporate Officers
+
+> **✔ Corporate Policy — Core Member Governance:** All corporate officers listed below **must** be appointed from **Core Members only**. Association Members may not hold officer titles.
 
 **4.1 Officer Structure**
 
@@ -515,7 +525,9 @@ Members may NOT access:
 
 | Body/Role | Primary Governance Responsibility |
 |-----------|-----------------------------------|
-| General Membership | Supreme authority on extraordinary matters; elects Board |
+| General Membership | Supreme authority on extraordinary matters; Core + Association Members vote on reserved matters |
+| Core Members (12) | Board seats; all corporate officers; includes ex-officio Compliance Officer seat |
+| Association Members | Operational membership; no Board or officer eligibility |
 | Board of Directors | Corporate governance; policy; strategy; oversight |
 | President | Executive leadership; external representation |
 | Vice President | Membership relations; succession |

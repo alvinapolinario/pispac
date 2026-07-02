@@ -1,4 +1,4 @@
-# SKISP Executive Summary
+﻿# SKISP Executive Summary
 
 **Sultan Kudarat Internet Service Providers Inc.**
 
@@ -23,7 +23,9 @@
 
 ## Executive Summary
 
-The **Sultan Kudarat Internet Service Providers Inc.** (SKISP) is a proposed non-stock, member-governed corporation that will unite approximately **20–50 independent Internet operators** across **Sultan Kudarat** into a single, professionally managed alliance. Rather than requiring each community operator to pursue regulatory compliance, engineering standards, and professional services independently, SKISP will serve as the **shared corporate backbone** — providing centralized governance, regulatory coordination, technical standards, shared operations, and professional services while each **Provincial Operating Partner (POP)** retains direct responsibility for local subscribers, installations, collections, and customer support.
+The **Sultan Kudarat Internet Service Providers Inc.** (SKISP) is a proposed non-stock, member-governed corporation that will unite approximately **20–50 independent Internet operators** across **Sultan Kudarat** into a single, professionally managed alliance. Governance is vested in **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**; other admitted operators join as **Association Members** with full operational membership but without Board or officer roles.
+
+> **✔ Corporate Policy — Core Member Governance:** **12 Core Members** = Board + officer pool. **Association Members** = shared services and General Membership voting only.
 
 **The Problem:** Community Internet operators have expanded connectivity across **Sultan Kudarat**, serving subscriber bases ranging from 10 to more than 2,000. Many operate without complete regulatory compliance, lack standardized engineering documentation, face limited purchasing power, and cannot afford dedicated legal, accounting, NOC, or cybersecurity resources. Individual compliance pathways are costly, fragmented, and unsustainable.
 
@@ -100,7 +102,8 @@ SKISP operates as a **central corporation** providing shared services, with **Pr
 
 ```
                     ┌─────────────────────────────┐
-                    │     Board of Directors      │
+                    │  Board — 12 Core Members    │
+                    │  (all officers from core)   │
                     └──────────────┬──────────────┘
                                    │
                     ┌──────────────┴──────────────┐
@@ -115,9 +118,9 @@ SKISP operates as a **central corporation** providing shared services, with **Pr
           ┌────────────────────────┼────────────────────────┐
           │                        │                        │
    ┌──────┴──────┐         ┌──────┴──────┐         ┌──────┴──────┐
-   │   POP A     │         │   POP B     │         │   POP N     │
+   │  POP A      │         │  POP B      │         │  POP N      │
+   │ Assoc. Mbr  │         │ Assoc. Mbr  │         │ Core/Assoc  │
    │ Local Ops   │         │ Local Ops   │         │ Local Ops   │
-   │ Subscribers │         │ Subscribers │         │ Subscribers │
    └─────────────┘         └─────────────┘         └─────────────┘
 ```
 
@@ -304,11 +307,11 @@ Full risk register in **16 Risk Management (SKISP-REG-016)**.
 
 ## Recommendations
 
-1. **Convene a Founding Assembly** of interested operators to ratify the Business Proposal and elect interim Board members.
+1. **Convene a Founding Assembly** of interested operators to ratify the Business Proposal and **designate the twelve (12) Core Members** (including ex-officio Compliance Officer seat).
 2. **Engage legal counsel and CPA** to validate corporate structure, tax model, and DTIP registration pathway before SEC filing.
 3. **Consult NTC and DICT** on the alliance compliance model and confirm operational responsibilities between corporation and members.
 4. **Adopt Phase 1 governance documents** (Constitution, By-Laws, Membership Policy, Governance Framework) at the founding assembly.
-5. **Target minimum 10 founding members** representing all four subscriber tiers for balanced governance.
+5. **Designate twelve (12) Core Members** at incorporation; additional operators join thereafter as **Association Members**.
 6. **Establish interim shared services** (compliance tracking, procurement coordination) before full NOC deployment.
 7. **Launch the Provincial ISP Compliance Score** pilot with voluntary audits in Year 1.
 

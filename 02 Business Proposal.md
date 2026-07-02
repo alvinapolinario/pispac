@@ -1,4 +1,4 @@
-# SKISP Business Proposal
+﻿# SKISP Business Proposal
 
 **Sultan Kudarat Internet Service Providers Inc.**
 
@@ -34,6 +34,9 @@ SKISP proposes a **unified alliance corporation** that:
 3. Establishes **province-wide engineering and operational standards**
 4. Certifies members through an annual **Provincial ISP Compliance Score**
 5. Preserves **local operational autonomy** for each Provincial Operating Partner
+6. Governs through **twelve (12) Core Members** (Board + all officers, incl. ex-officio Compliance Officer seat); other operators join as **Association Members**
+
+> **✔ Corporate Policy — Core Member Governance:** **12 Core Members** = official governance body and officer pool. **Association Members** = operational POPs without Board or officer eligibility.
 
 The alliance model reduces per-operator compliance and operational costs by an estimated **30–50%**, improves service quality, and positions **Sultan Kudarat** as a national benchmark for provincial ISP collaboration.
 

@@ -15,6 +15,8 @@ Last Updated: June 2026
 
 Central folder for **outbound and inbound correspondence** with regulatory agencies — primarily the **National Telecommunications Commission (NTC)** — in support of **Data Transmission Industry Participant (DTIP)** registration and member education for **Sultan Kudarat Internet Service Providers Inc. (SKISP)**.
 
+> **✔ Corporate Policy — Core Member Governance:** Regulatory correspondence is authorized by **Core Member** officers (drawn from the **twelve (12) Core Members**). **Association Members** do not sign corporate regulatory filings unless expressly delegated by the Compliance Officer or President.
+
 Use this folder to store letter drafts, signed copies, delivery receipts, agency responses, and meeting follow-up records.
 
 ---

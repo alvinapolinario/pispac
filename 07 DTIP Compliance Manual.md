@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **DTIP Compliance Manual** defines the framework for **Data Transmission Infrastructure Provider (DTIP)** registration, ongoing compliance, documentation, reporting, and audit requirements for **SKISP** and its Provincial Operating Partners in **Sultan Kudarat**.

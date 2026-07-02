@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Legal Compliance Manual** establishes the legal compliance framework for **SKISP** and its Members — covering corporate law, telecommunications regulation, local government requirements, consumer protection, data privacy, taxation, and contract management.
@@ -480,7 +482,36 @@ Archive → Update compliance register
 | Subscriber contract template | ☐ | | |
 | Privacy notice | ☐ | | |
 
-### Appendix C — Legal Escalation Contact List
+### Appendix C — Legal Review Record: Core Member Governance Model
+
+**Review date:** July 2026 *(internal draft review — not substitute for licensed counsel sign-off)*  
+**Subject:** Twelve (12) Core Members vs Association Members governance structure  
+**Documents reviewed:** SKISP-GOV-003 (Art. V §2A, Art. VI–VII); DTIP-BR-002/003; SKISP-GOV-004 Policy 1A; SKISP-GOV-005
+
+| # | Finding | Status | Action |
+|---|---------|--------|--------|
+| 1 | **Two membership classes** (Core vs Association) are defined in Articles, By-Laws, and Membership Policy with aligned rights and restrictions | ✔ Consistent | Counsel to confirm SEC non-stock classification |
+| 2 | **Board fixed at 12 Core Members** — replaces prior 7–11 director range | ✔ Updated | Align GIS and SEC forms at filing |
+| 3 | **All officers from Core Members only** — stated in Art. VII, By-Law 4, Member Agreement | ✔ Consistent | Appoint officers only after Core Member designation |
+| 4 | **Ex-officio Compliance Officer seat** counted within twelve — voting rights when designated representative acts for that seat | ✔ Documented | Designate which Core Member entity holds ex-officio seat at incorporation |
+| 5 | **Association Members retain GM vote** on reserved matters (fees, By-Laws, dissolution) | ✔ Preserved | Disclose clearly in Member Agreement Schedule A |
+| 6 | **Founding Member ≠ Core Member** — founding privileges do not grant Board/officer eligibility | ✔ Clarified | Policy 1.3 cross-reference added |
+| 7 | **Core Member vacancy** — Board 2/3 fill; elevation or change of fixed number 12 requires By-Laws amendment + GM 2/3 | ✔ Consistent | — |
+| 8 | **RA 11232 compliance** — structure must be validated for non-stock member corporation before SEC filing | ⚠ Pending | **Required: licensed Philippine corporate counsel sign-off** |
+| 9 | **NTC/DTIP alignment** — corporate applicant governance must match submitted governance policy | ⚠ Pending | Confirm with NTC pre-consultation |
+| 10 | **Consumer/fair-dealing risk** — Association Members without Board voice may challenge fee changes | ⚠ Mitigate | Maintain transparent GM voting; 60-day notice on fee changes >10% |
+
+**Counsel sign-off (required before SEC filing):**
+
+| Role | Name | Signature | Date |
+|------|------|-----------|------|
+| Corporate Counsel | [________________] | | |
+| Compliance Officer | [________________] | | |
+| Corporate Secretary | [________________] | | |
+
+---
+
+### Appendix D — Legal Escalation Contact List
 
 | Matter | Primary | Backup |
 |--------|---------|--------|

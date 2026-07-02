@@ -21,6 +21,8 @@
 
 ---
 
+> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+
 ## Executive Summary
 
 This **Disaster Recovery (DR) Plan** defines recovery strategies, procedures, and targets for **SKISP** shared services (NOC, portal, compliance systems, corporate IT) and provides **recovery templates** for Provincial Operating Partner networks following disruptive events in **Sultan Kudarat**.
