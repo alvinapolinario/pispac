@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This Membership Policy defines the rules governing admission, classification, rights, obligations, fees, service area assignment, compliance requirements, and exit procedures for all Provincial Operating Partners (POPs) of SKISP — including **Core Members** (the twelve official governance members) and **Association Members** (all other admitted operators).
+This Membership Policy defines admission, classification, rights, obligations, fees, service areas, compliance, and exit for **Regular ISP Members** (Provincial Operating Partners) and cross-references **shareholder categories** under **Option 4** (Stock Corporation + Shareholders' Agreement).
 
-> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (including the ex-officio Compliance Officer seat) constitute the Board and supply **all corporate officers**. Other admitted POPs are **Association Members** — full operational members without Board or officer eligibility.
+> **✔ Corporate Policy — Option 4:** **11 Core Founding Members** are **shareholders** and SHA signatories. **Regular ISP Members** join via **Member Agreement** without automatic shareholding. **Investor Shareholders** and **Technical Partners** per Policy 1A. **Statutory shareholder rights under RA 11232 are preserved.**
 
 SKISP membership is open to independent Internet service operators in **Sultan Kudarat** who meet qualification criteria, accept the Member Agreement, comply with alliance standards, and maintain good standing. Members are classified into four tiers based on subscriber count, with corresponding fee schedules, voting weights, and service entitlements.
 
@@ -64,42 +64,47 @@ This policy does not govern:
 
 ## Policies
 
-### Policy 1A — Core Members vs Association Members
+### Policy 1A — Shareholders, Core Founding Members, and ISP Members
 
-> **✔ Corporate Policy — Core Member Governance:** This policy implements **Article V, Section 2A** of the **03 Constitution and By-Laws (SKISP-GOV-003)**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** This policy implements **Article V, Section 2A** of **03 Constitution and By-Laws (SKISP-GOV-003)** and **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**. *For review by a Philippine corporate lawyer.*
 
-**1A.1 Two Membership Classes**
+**1A.1 Participant Categories**
 
-| Class | Count | Board Seat | Officer Eligible | Typical Role |
-|-------|-------|------------|------------------|--------------|
-| **Core Member** | Fixed at **12** (incl. 1 ex-officio Compliance Officer seat) | Yes — one seat each | **Yes — all officers from Core Members** | Founding/strategic governance partners |
-| **Association Member** | Unlimited (subject to Board admission) | **No** | **No** | Operational POPs using shared services |
+| Category | Legal basis | Board / SHA | RCC shareholder rights |
+|----------|-------------|-------------|------------------------|
+| **Core Founding Members (11)** | Shares + Shareholders' Agreement | Board nomination; reserved matters (8/11) | **Preserved** |
+| **Regular ISP Members** | Member Agreement | None unless also shareholder | Only if holding shares |
+| **Investor Shareholders** | Share Subscription | Per SHA / Articles | **Preserved** |
+| **Technical Partners** | Contract | None unless shareholder | Per shareholding |
 
-**1A.2 Core Member Composition**
+**1A.2 Core Founding Members**
 
-The twelve Core Members include:
+- **Eleven (11)** founding **shareholders** and **Shareholders' Agreement** signatories  
+- Target **initial Board of 11 directors**  
+- Subject to **transfer restrictions, ROFR, and buy-back** in SHA  
+- **Do not** displace mandatory rights of other shareholders under **RA 11232**
 
-- **Eleven (11) member-operator seats** — held by designated founding or strategic POPs
-- **One (1) ex-officio seat** — designated for the **Compliance Officer** function (counted within the twelve, not in addition)
+**1A.3 Regular ISP Members**
 
-**1A.3 Officer Rule**
+- Admitted under **Member Agreement** for operational alliance services  
+- **Not** automatic shareholders  
+- Cooperate with corporate **DTIP** submissions  
+- Tier benefits per Policy 2  
 
-All corporate officers (President, Vice President, Corporate Secretary, Treasurer, CTO, COO, CFO, Compliance Officer) **must** be owners, partners, or authorized representatives of **Core Members**. No Association Member may hold a corporate officer title.
+**1A.4 Officer Appointments**
 
-**1A.4 Admission Default**
+Officers appointed by **Board**. Appointment of **President, Compliance Officer, and CTO** may require **SHA reserved matter** approval.
 
-New applicants admitted by the Board are **Association Members** unless:
+**1A.5 Admission**
 
-- Designated as a Core Member at incorporation; or
-- Elevated by **By-Laws amendment** (two-thirds General Membership vote)
+| Type | Process |
+|------|---------|
+| **New shareholder** | SHA reserved matter + Board + GM if required by law + Share Subscription |
+| **New ISP Member** | Membership Committee + Board + Member Agreement (no shares unless also subscribed) |
 
-**1A.5 Core Member Vacancies**
+**1A.6 Founding Member vs Core Founding Member**
 
-When a Core Member seat becomes vacant (withdrawal, termination, or ISP closure), the Board fills the vacancy by **two-thirds (2/3)** vote of sitting Directors from eligible Core Member designees. Changing the fixed number **twelve (12)** requires By-Laws amendment.
-
-**1A.6 Association Member Rights Preserved**
-
-Association Members retain full rights to: shared services, NOC integration, procurement, training, compliance audits, General Membership voting on reserved matters, tier benefits, and SKISP co-branding — but **not** Board representation or officer appointment.
+**Founding Member** (Policy 1.3) is a **recognition tier** for early ISP Members. **Core Founding Member** is a **shareholder/SHA role**. They are **not** the same unless designated as both at incorporation.
 
 ---
 
@@ -187,8 +192,7 @@ Operators who join during the formation period (defined as within **six (6) mont
 | Accounting template/support | ✔ | ✔ | ✔ | ✔ |
 | Compliance audit (annual) | ✔ | ✔ | ✔ | ✔ |
 | SKISP co-branding | ✔ | ✔ | ✔ | ✔ |
-| Core Member / Board eligibility | Core only | Core only | Core only | Core only |
-| Officer eligibility | Core only | Core only | Core only | Core only |
+| Core Founding / Board eligibility | SHA signatories only | SHA signatories only | SHA signatories only | SHA signatories only |
 | Vote units (General Membership) | 1 | 2 | 3 | 5 |
 
 ---
@@ -297,8 +301,8 @@ Members in good standing have the right to:
 | # | Right | Description |
 |---|-------|-------------|
 | 1 | Shared services access | Services per tier benefits matrix |
-| 2 | Voting | At General Membership Meetings per vote units (Core + Association Members) |
-| 3 | Board / officer eligibility | **Core Members only** — twelve (12) fixed governance seats; Association Members **not eligible** |
+| 2 | Voting | **Shareholders:** at shareholders' meetings per **RA 11232**. **Regular ISP Members:** at General Membership Meetings on operational matters per tier vote units |
+| 3 | Board / director eligibility | **Director election** per **RA 11232**; **Core Founding Members** have SHA nomination rights — not automatic for Regular ISP Members |
 | 4 | Compliance certification | Annual audit and certification rating |
 | 5 | Procurement | Access to bulk purchasing program |
 | 6 | Training | Enrollment in certification programs |

@@ -11,17 +11,19 @@ Last Updated: June 2026
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Purpose
 
-Provide a **detailed SEC registration checklist** for incorporating a **Sultan Kudarat Internet Service Providers Inc.** (e.g., **SKISP**) as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)** — as the **legal prerequisite** to **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**.
+Provide a **detailed SEC registration checklist** for incorporating **Sultan Kudarat Internet Service Providers Inc. (SKISP Inc.)** as a **stock, for-profit corporation** under the **Revised Corporation Code (Republic Act No. 11232)** — the **legal prerequisite** to **Data Transmission Industry Participant (DTIP)** application with the **National Telecommunications Commission (NTC)**.
+
+> **NTC requirement:** DTIP applicants must be **stock corporations** — not non-stock or non-profit. Governance among **11 Core Founding Members** is supplemented by a **Shareholders' Agreement**. *For review by a Philippine corporate lawyer.*
 
 This checklist covers **pre-filing preparation**, **incorporator requirements**, **SEC eSPARC** online registration steps, **post-registration organizational actions**, and **initial GIS filing**. Cross-reference: **DTIP-BR-002** (Articles), **DTIP-BR-003** (By-Laws), **DTIP-BR-004** (GIS Guide), **DTIP-BR-005** (BIR).
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Required Inputs
 
@@ -29,13 +31,15 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 - Founding incorporator list (minimum five) with valid IDs and TINs
 - Principal office address in target province
 - Draft Articles of Incorporation and By-Laws (counsel-reviewed)
-- Membership / contribution structure (non-stock)
+- Authorized capital stock and **Share Subscription Agreements**
+- **Shareholders' Agreement** among 11 Core Founding Members (private; not SEC-filed)
+- **Regular ISP Member** structure (Member Agreement — operational layer)
 - Engaged Philippine corporate counsel
 - DTIP purpose clauses validated with counsel and NTC pre-consultation notes
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Draft Content / Template
 
@@ -51,7 +55,9 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 |-------|-------|
 | **Target corporation** | Sultan Kudarat Internet Service Providers Inc. of [Province] |
 | **Example** | Sultan Kudarat Internet Service Providers Inc. (SKISP) |
-| **Corporation type** | **Non-stock, non-profit** *(recommended for membership alliance)* |
+| **Corporation type** | **Stock, for-profit** *(required for NTC DTIP)* |
+| **Incorporators** | **11 Core Founding Members** (minimum **2** under RCC; target 11 for governance alignment) |
+| **Capital** | Authorized capital stock per Articles; **Treasurer's Affidavit** / proof of subscription |
 | **Legal basis** | RA 11232 — Revised Corporation Code |
 | **Registration portal** | **SEC eSPARC** (Electronic System for Processing Applications for Registration of Companies) |
 | **Checklist version** | 1.1 Draft |
@@ -59,7 +65,7 @@ This checklist covers **pre-filing preparation**, **incorporator requirements**,
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 1. Registration Roadmap Overview
 
@@ -82,7 +88,7 @@ PHASE E — DTIP READINESS
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 2. Pre-Filing Checklist (Phase A)
 
@@ -107,22 +113,22 @@ PHASE E — DTIP READINESS
 
 | Type | Use for SKISP model? | Incorporators (RA 11232) | Capital |
 |------|----------------------|--------------------------|---------|
-| **Non-stock, non-profit** | **✔ Recommended** | Minimum **5** | Membership fees / contributions |
-| Stock corporation | Optional (investor model) | Minimum **2**, max **15** | Subscribed capital stock |
+| **Stock, for-profit** | **✔ Required for NTC DTIP** | Minimum **2** (target **11** Core Founding Members) | Subscribed **capital stock** |
+| Non-stock, non-profit | **✗ Not eligible for DTIP applicant** | Minimum **5** | Membership contributions |
 
-> **✔ Corporate Policy:** SKISP is modeled as **non-stock** — members are Provincial Operating Partners, not shareholders. If stock structure is chosen, revise Articles, GIS, and tax model with counsel.
+> **✔ Corporate Policy:** SKISP is a **stock corporation**. **11 Core Founding Members** subscribe shares and sign a **Shareholders' Agreement**. **Regular ISP Members** join via **Member Agreement** without shares unless separately subscribed. *For review by Philippine corporate counsel.*
 
 ### 2.3 Incorporator Requirements
 
-Under **RA 11232**, incorporators of a **non-stock corporation** must meet the following:
+Under **RA 11232**, incorporators of a **stock corporation** must meet the following:
 
 | Requirement | Detail | Verify |
 |-------------|--------|--------|
-| **Minimum number** | At least **five (5)** incorporators | ☐ |
-| **Legal capacity** | Natural persons of legal age; corporations may be members later but incorporators are typically individuals at founding | ☐ |
-| **Subscription** | Each incorporator subscribes to **membership** and pays contribution per Articles | ☐ |
-| **Signatories** | All incorporators sign Articles of Incorporation | ☐ |
-| **Initial board** | Incorporators named in Articles usually constitute **first Board of Directors/Trustees** | ☐ |
+| **Minimum number** | At least **two (2)** incorporators *(SKISP targets **11** Core Founding Members)* | ☐ |
+| **Legal capacity** | Natural persons of legal age; corporations may hold shares later per Articles | ☐ |
+| **Subscription** | Each incorporator subscribes to **shares** per **Share Subscription Agreement** and pays subscription per Articles | ☐ |
+| **Signatories** | All incorporators sign Articles of Incorporation; **Shareholders' Agreement** signed separately | ☐ |
+| **Initial board** | **11 directors** aligned with Core Founding Members at organizational meeting | ☐ |
 | **TIN** | Tax Identification Number for each incorporator *(obtain before BIR; recommended before SEC)* | ☐ |
 | **Valid ID** | Government-issued ID (passport, driver's license, UMID, etc.) | ☐ |
 | **Address** | Complete residential address per ID or proof of address | ☐ |
@@ -163,7 +169,7 @@ Complete for all founding incorporators (minimum 5):
 |---|------|--------|-------|
 | A-20 | Draft Articles with counsel | ☐ | See DTIP-BR-002 |
 | A-21 | Include **corporate purpose** clauses supporting DTIP / data transmission coordination | ☐ | Avoid unauthorized common-carrier language |
-| A-22 | State **non-stock** character and membership structure | ☐ | |
+| A-22 | State **stock corporation** character, authorized capital, and **Shareholders' Agreement** cross-reference | ☐ | |
 | A-23 | Name incorporators (minimum 5) with addresses and TINs | ☐ | |
 | A-24 | Define initial Board size (typically 5–11 trustees/directors) | ☐ | |
 | A-25 | Include **NTC / telecommunications compliance** purpose (counsel-approved) | ☐ | Cross-ref By-Laws By-Law 7 |
@@ -186,9 +192,11 @@ Complete for all founding incorporators (minimum 5):
 |----------|-----------|-------|--------|
 | **Articles of Incorporation** (notarized) | **Yes** | All incorporators sign | ☐ |
 | **By-Laws** (notarized) | **Yes** | Secretary / President | ☐ |
-| **Affidavit of Membership Contribution** (non-stock) | **Yes** *(typical)* | Each incorporator or Treasurer | ☐ |
+| **Affidavit of Membership Contribution** (non-stock) | N/A | — | N/A |
 | **Joint Affidavit of Incorporators** | Per SEC / eSPARC prompt | Incorporators | ☐ |
-| **Treasurer's Affidavit** (capital stock) | N/A for non-stock | — | N/A |
+| **Treasurer's Affidavit** (capital stock) | **Yes** | Treasurer | ☐ |
+| **Share Subscription Agreements** | **Yes** | Each incorporator | ☐ |
+| **Shareholders' Agreement** | **Yes** *(private; counsel retains)* | 11 Core Founding Members | ☐ |
 | **Registration Data Sheet / Cover Sheet** | **Yes** | eSPARC generates / counsel prepares | ☐ |
 | **Foreign Investment Act (FIA) forms** | If foreign ownership | Legal Counsel | ☐ N/A |
 | **Endorsement / clearance** (industry-specific) | Confirm if telco sector trigger | Legal Counsel | ☐ |
@@ -204,7 +212,7 @@ Complete for all founding incorporators (minimum 5):
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 3. SEC eSPARC Filing Steps (Phase B)
 
@@ -269,7 +277,7 @@ Complete for all founding incorporators (minimum 5):
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 4. Certificate of Incorporation (Phase C)
 
@@ -285,7 +293,7 @@ Complete for all founding incorporators (minimum 5):
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 5. Post-Registration Organizational Actions (Phase D)
 
@@ -340,7 +348,7 @@ Must complete **before** initial GIS and BIR registration in most cases.
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 6. Post-Registration GIS Filing
 
@@ -378,12 +386,13 @@ Ensure GIS matches documents NTC may cross-check:
 | Corporate name | COI, DTIP application, NTC forms |
 | Principal office | Articles, mayor's permit, NOC address declarations |
 | President / Compliance Officer | Board resolutions, DTIP representative authorization |
-| Members (non-stock) | Member registry, founding member list in technical docs |
+| Shareholders / stock ledger | GIS, DTIP proof of capitalization |
+| Regular ISP Members | Member registry (operational; separate from stock ledger) |
 | Industry / purpose | Articles purpose clauses |
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 7. DTIP-Specific SEC Considerations
 
@@ -398,14 +407,14 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 8. Master Step Tracker
 
 | Step | Requirement | Phase | Status | Date completed |
 |------|-------------|-------|--------|------------------|
 | 1 | Verify / reserve corporate name | A | ☐ | |
-| 2 | Confirm non-stock structure with counsel | A | ☐ | |
+| 2 | Confirm **stock corporation** structure and capitalization with counsel | A | ☐ | |
 | 3 | Complete incorporator registry (5+) | A | ☐ | |
 | 4 | Finalize Articles (DTIP-BR-002) | A | ☐ | |
 | 5 | Finalize By-Laws (DTIP-BR-003) | A | ☐ | |
@@ -428,7 +437,7 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 9. Document Retention Register
 
@@ -445,13 +454,13 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 10. Common Errors and Prevention
 
 | Error | Consequence | Prevention |
 |-------|-------------|------------|
-| Fewer than 5 incorporators (non-stock) | SEC rejection | Verify count before notarization |
+| Fewer than 2 incorporators (stock corp) | SEC rejection | Verify count before notarization |
 | Purpose clause mismatch (Articles vs eSPARC form) | Deficiency | Single source of truth — counsel-reviewed Articles |
 | Name typo between reservation and AOI | Rejection | Copy-paste from SEC name verification |
 | Non-notarized upload | Rejection | Notarize before scanning |
@@ -462,7 +471,7 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## 11. Timeline Template (Founding Committee)
 
@@ -479,7 +488,7 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Checklist — Final Sign-Off
 
@@ -496,18 +505,18 @@ Ensure GIS matches documents NTC may cross-check:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Notes
 
 - **eSPARC** is used for **new corporation registration**; **SEC Express / eSPAC** is typically used for **post-registration filings** including GIS — portal names change; verify on [sec.gov.ph](https://www.sec.gov.ph).
 - Incorporators are **not** the same as **members** long-term — founding operators may admit additional POPs as members after incorporation.
-- For **stock corporation** alternative path, replace membership affidavits with **Treasurer's Certificate** and stock subscription schedules; revise GIS accordingly.
+- Execute **Shareholders' Agreement** among 11 Core Founding Members before or at organizational meeting; disclose to later investors.
 - Cross-reference parent **12 Legal Compliance (SKISP-REG-012)** for ongoing SEC calendar after initial registration.
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** govern through a **Shareholders' Agreement** (reserved matters, board nomination). **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.** See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ## Cursor Drafting Prompt
 

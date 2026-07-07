@@ -2,18 +2,20 @@
 
 Document ID: DTIP-BR-003
 Category: Business Registration
-Version: 1.1
+Version: 2.0
 Status: Drafting
 Owner: Legal Counsel / Corporate Secretary
 Reviewer: Board of Directors (Designate)
 Date Created: June 2026
-Last Updated: June 2026
+Last Updated: July 2026
 
 ---
 
 ## Purpose
 
-Working draft of corporate **By-Laws** for SEC filing and internal governance of the **Sultan Kudarat Internet Service Providers Inc.** (SKISP), a non-stock corporation applying for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
+Working draft of corporate **By-Laws** for SEC filing and internal governance of **Sultan Kudarat Internet Service Providers Inc. (SKISP Inc.)**, a **stock, for-profit corporation** applying for **Data Transmission Industry Participant (DTIP)** registration with the **National Telecommunications Commission (NTC)**.
+
+> **Option 4:** Governance supplemented by **Shareholders' Agreement** among **11 Core Founding Members** per **SKISP-GOV-033**. *For review by a Philippine corporate lawyer.*
 
 ---
 
@@ -46,14 +48,26 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 
 **1.2 Member / Provincial Operating Partner.** "Member" or **Provincial Operating Partner (POP)** means an independent Internet service operator admitted to membership in good standing under these By-Laws and the Member Agreement.
 
-**1.2A Core Member and Association Member.**
+**1.2A Shareholders, Core Founding Members, and Regular ISP Members.**
 
 | Class | Definition |
 |-------|------------|
-| **Core Member** | One of **twelve (12) official governance members**; holds one Board seat; eligible for corporate officer appointment |
-| **Association Member** | Any other admitted POP; full operational membership; **no** Board seat or officer eligibility |
+| **Shareholder** | Holder of capital stock with rights under **RA 11232** |
+| **Core Founding Member** | One of **eleven (11) founder shareholders**; SHA signatory; Board alignment |
+| **Regular ISP Member** | Admitted POP under **Member Agreement**; not automatic shareholder |
 
-> **✔ Corporate Policy — Core Member Governance:** All **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) constitute the Board. **All corporate officers** must be drawn from Core Members. Other operators join as **Association Members**.
+> **✔ Corporate Policy — Option 4:** **11 Core Founding Members** use the **Shareholders' Agreement** for reserved matters. **Regular ISP Members** participate via Member Agreement. **Statutory shareholder rights are preserved.**
+
+**1.2B Business Line, Division, and Subsidiary.**
+
+| Term | Definition |
+|------|------------|
+| **Business Line** | A category of corporate activity described in **Article II, Section 4** of the Articles of Incorporation |
+| **Division** | An internal operating unit established by **Board resolution** to implement one or more Business Lines |
+| **Subsidiary** | A corporation in which SKISP holds controlling interest, as defined under **RA 11232** |
+| **DTIP Program** | The Corporation's strategic program for NTC Data Transmission Industry Participant registration and compliance |
+
+> *Inserted per SKISP-GOV-034 (Amendment Block B).*
 
 **1.3 Regulatory Terms.**
 
@@ -63,7 +77,7 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 | **NTC** | National Telecommunications Commission |
 | **DICT** | Department of Information and Communications Technology |
 
-**1.4 Other Definitions.** "Board" means the Board of Directors composed of **all twelve (12) Core Members**; "General Membership" means all Members in good standing (Core and Association); "Compliance Score" means the annual Provincial ISP Compliance Score; "Officer" means an officer appointed by the Board from among **Core Members only**.
+**1.4 Other Definitions.** "Board" means the Board of Directors; "Shareholders' Agreement" or "SHA" means the agreement among Core Founding Members per **SKISP-GOV-033**; "General Membership" means all **Regular ISP Members** in good standing; "Compliance Score" means the annual Provincial ISP Compliance Score; "Officer" means an officer appointed by the Board.
 
 **1.5 Gender-Neutral Language.** Singular includes plural; masculine includes feminine and non-binary references unless context requires otherwise.
 
@@ -73,21 +87,25 @@ Working draft of corporate **By-Laws** for SEC filing and internal governance of
 
 ### BY-LAW 2 — MEMBERSHIP AND MEMBER-OPERATOR GOVERNANCE
 
-**2.1 Nature of Membership.**
+**2.1 Nature of Membership and Shareholding.**
 
-SKISP is a **non-stock, member-based corporation**. Members are **Provincial Operating Partners** — independent operators who:
+SKISP is a **stock corporation**. **Shareholders** hold capital stock. **Regular ISP Members** are **Provincial Operating Partners** — independent operators who:
 
 (a) Retain direct responsibility for local subscribers, installations, collections, and customer support within assigned service areas;
 
 (b) Comply with SKISP policies, engineering standards, and regulatory coordination requirements;
 
-(c) Participate in General Membership governance through tier-weighted voting on reserved matters; **Core Members** additionally govern through the Board and officer roles.
+(c) Participate in **General Membership Meetings** on operational matters; **shareholders** vote at **shareholders' meetings** per **RA 11232**;
 
-**2.2A Membership Classes.**
+(d) **Core Founding Members** additionally govern through the **Shareholders' Agreement** and Board roles.
 
-(a) **Core Members (12).** The official governance body. The Board consists of all twelve Core Members — **eleven (11) member-operator seats** and **one (1) ex-officio seat** for the Compliance Officer (within the twelve). All officers must be Core Member representatives.
+**2.2A Classes.**
 
-(b) **Association Members.** Admitted POPs without Board or officer eligibility. New admissions default to Association Member unless designated Core Member at incorporation or by By-Laws amendment.
+(a) **Core Founding Members (11).** Founder **shareholders** and SHA signatories; initial **Board of 11 directors**.
+
+(b) **Regular ISP Members.** Admitted POPs under Member Agreement without shares unless separately subscribed.
+
+(c) **Investor Shareholders** and **Technical Partners** as defined in **04 Membership Policy**.
 
 **2.2 Qualifications.**
 
@@ -132,11 +150,11 @@ Each Member in good standing may:
 
 (d) Receive annual compliance certification and audit summaries pertaining to the Member's own operations;
 
-(e) **Core Members only:** hold a Board seat and be eligible for corporate officer appointment;
+(e) **Directors** who are shareholders: serve on the Board when duly elected;
 
-(f) Petition the Board or Dispute Resolution Committee for policy review or dispute mediation.
+(f) Petition the Board or dispute resolution process for policy review or mediation.
 
-Association Members have rights (a) through (d) and (f) but **not** (e).
+Regular ISP Members have rights (a) through (d) and (f). **Board service** requires election as a **director** per **RA 11232**.
 
 **2.5 Obligations of Members.**
 
@@ -170,7 +188,7 @@ A Member is in good standing if the Member: (a) has paid all fees currently due;
 
 (c) Board approves by simple majority;
 
-(d) Applicant executes Member Agreement (as **Association Member** unless Core Member designation applies) and pays required fees;
+(d) Applicant executes **Member Agreement** as **Regular ISP Member** (unless also subscribing shares) and pays required fees;
 
 (e) Baseline compliance audit completed within **90 days** of admission.
 
@@ -196,33 +214,33 @@ A Member is in good standing if the Member: (a) has paid all fees currently due;
 
 **3.1 Composition.**
 
-The Corporation shall be governed by a Board of Directors of **twelve (12) Core Members** — the official governance body. Each Core Member holds one Board seat. The twelve include **eleven (11) member-operator seats** and **one (1) ex-officio seat** for the **Compliance Officer** function (included within the twelve, not in addition). **Association Members shall not** serve as Directors.
+The Corporation shall be governed by a Board of Directors of **eleven (11) members** at incorporation, aligned with **Core Founding Members** under the **Shareholders' Agreement**, elected by **shareholders** per **RA 11232**.
 
 **3.2 Composition Requirements.**
 
-(a) All Directors **must** be Core Members in good standing;
+(a) Directors elected per **RA 11232**; founder nomination per **Shareholders' Agreement**;
 
-(b) No single Member or affiliated entity may hold more than **one (1)** Core Member or Board seat;
+(b) No single shareholder or affiliated entity may hold more than **one (1)** founder board nomination / director seat tied to a founder seat;
 
 (c) At least **one (1) Director** shall have professional legal or regulatory expertise;
 
 (d) At least **one (1) Director** shall have professional finance or accounting expertise;
 
-(e) The **Compliance Officer** occupies the **ex-officio Core Member seat** within the twelve;
+(e) Technical/network competence recommended on the Board;
 
-(f) **All corporate officers** must be owners, partners, or authorized representatives of **Core Members**.
+(f) **Officers** appointed by the Board; appointment of **President, Compliance Officer, and CTO** may require **SHA** approval.
 
 **3.3 Election and Term.**
 
-(a) Initial Core Members and Directors designated at incorporation; thereafter Core Member vacancies filled by **two-thirds (2/3)** Board vote;
+(a) Initial directors designated at incorporation; vacancies filled per **By-Laws**, **SHA**, and **RA 11232**;
 
 (b) Term: **three (3) years**, staggered;
 
 (c) Initial Board: one-third one-year, one-third two-year, one-third three-year terms;
 
-(d) Director may serve consecutive terms unless removed for cause;
+(d) Director may serve consecutive terms unless removed for cause per law;
 
-(e) Adding a thirteenth Core Member requires **By-Laws amendment**.
+(e) Changing the fixed number of **11 Core Founding Members** requires **By-Laws amendment** and **SHA** approval.
 
 **3.4 Powers of the Board.**
 
@@ -242,7 +260,7 @@ The Board shall manage the business and affairs of the Corporation, including:
 
 (g) Approval of engineering standards, compliance programs, and audit findings;
 
-(h) All powers not reserved to the General Membership.
+(h) All powers not reserved to **stockholders** by **RA 11232** or the Articles of Incorporation.
 
 **3.5 Meetings.**
 
@@ -255,19 +273,21 @@ Remote participation by video conference is permitted. Minutes shall be recorded
 
 **3.6 Removal.**
 
-A Director may be removed for cause by **two-thirds (2/3)** vote of total vote units at a General Membership Meeting.
+A Director may be removed **with or without cause** at a **meeting of stockholders** called for that purpose, by vote of at least **two-thirds (2/3)** of the **outstanding capital stock** entitled to vote, in accordance with **Section 28** of **Republic Act No. 11232** and these By-Laws. Removal of a **founder-nominated director** is subject to the **Shareholders' Agreement** reserved matters **without denying** mandatory stockholder rights under law.
+
+> *Corrected per SKISP-GOV-036 §9.1 (CR-2) and §9.2 (director removal — Sec. 28).*
 
 **3.7 Committees.**
 
-Standing committees:
+Standing committees per **05 Governance Framework** and **SKISP-GOV-033**:
 
 | Committee | Chair (Default) | Function |
 |-----------|-----------------|----------|
-| Membership | Vice President | Admission, tiers, service areas |
-| Audit & Finance | Treasurer | Budget, financial oversight, external audit |
-| Compliance | Compliance Officer | Audits, Compliance Score, **NTC liaison** |
-| Governance | Corporate Secretary | Elections, By-Laws, policy review |
-| Dispute Resolution | Board appointee | Mediation, member disputes |
+| Technical & Network Operations | CTO | Architecture, NOC, redundancy, equipment |
+| Legal & Compliance | Compliance Officer | DTIP/NTC, SEC, BIR, NPC, contracts |
+| Finance & Audit | CFO / Treasurer | Budget, capitalization, audit |
+| Membership & Expansion | VP or designate | ISP admission, tiers, expansion |
+| Documentation & DTIP Application | Corporate Secretary | Document register, submission index |
 
 The Board may create ad hoc committees as needed.
 
@@ -277,7 +297,7 @@ The Board may create ad hoc committees as needed.
 
 **4.1 Appointment.**
 
-Officers are appointed by the Board **from among Core Members only**, serve at the pleasure of the Board, and hold office for **one (1) year**, renewable. **No Association Member representative may hold a corporate officer position.**
+Officers are appointed by the Board from qualified persons, serve at the pleasure of the Board, and hold office for **one (1) year**, renewable. Appointment of **President, Compliance Officer, and CTO** may require **Shareholders' Agreement** approval.
 
 **4.2 Required Officers.**
 
@@ -394,11 +414,59 @@ Board fills Officer vacancies for the unexpired term by majority vote at a regul
 
 ---
 
-### BY-LAW 5 — GENERAL MEMBERSHIP MEETINGS AND VOTING
+---
+
+### BY-LAW 4A — MEETING OF STOCKHOLDERS
+
+> **Governance authority:** **SKISP-GOV-037** (Governance Powers Matrix). This By-Law implements **Article VIII** of the Articles of Incorporation.
+
+**4A.1 Annual Meeting.**
+
+An **annual meeting of stockholders** shall be held within **one hundred twenty (120) days** after fiscal year-end, or as required by **RA 11232**.
+
+**4A.2 Special Meetings.**
+
+Special stockholders' meetings may be called by the Board, President, Corporate Secretary, or stockholders holding at least **ten percent (10%)** of outstanding capital stock entitled to vote.
+
+**4A.3 Notice.**
+
+Written notice at least **fifteen (15) days** before the meeting, specifying date, time, place (physical or virtual), and agenda.
+
+**4A.4 Quorum and Voting.**
+
+Quorum and voting shall comply with **RA 11232**, the Articles, and **SKISP-GOV-037**. Each share entitles the holder to **one (1) vote** unless non-voting shares are authorized.
+
+**4A.5 Stockholder Matters.**
+
+The following require action at a **meeting of stockholders** (and SEC or other approvals where required):
+
+| Matter | Required Vote |
+|--------|---------------|
+| Election of directors | Plurality or as Articles provide |
+| Removal of directors | **2/3** of outstanding capital stock (Sec. 28, RA 11232) |
+| Amendment of Articles | **2/3** of outstanding capital stock + SEC approval |
+| Issuance of shares / capital changes | As required by **RA 11232** and Articles |
+| Merger, consolidation, sale of substantially all assets | As required by **RA 11232** |
+| Dissolution | As required by **RA 11232** |
+| Declaration of dividends | Board declaration; stockholder rights per **RA 11232** |
+
+**4A.6 Shareholders' Agreement.**
+
+Founding Shareholders may coordinate voting on **reserved matters** per **DTIP-LEG-005**, without prejudice to mandatory rights of all stockholders.
+
+**4A.7 Proxies.**
+
+Permitted in writing; forms due **forty-eight (48) hours** before meeting unless Board waives for good cause.
+
+> *Added per SKISP-GOV-036 §9.1 (CR-2, CR-3).*
+
+---
+
+### BY-LAW 5 — GENERAL MEMBERSHIP MEETINGS (OPERATIONAL)
 
 **5.1 Annual Meeting.**
 
-Held within **ninety (90) days** after fiscal year-end. Agenda includes: financial report, audit report, officer reports, **NTC/DTIP compliance summary**, Compliance Score results, elections, and resolutions.
+Held within **ninety (90) days** after fiscal year-end. Agenda includes: operational reports, alliance fee consultations, **NTC/DTIP compliance summary**, Compliance Score results, and **consultative resolutions** on operational matters per **SKISP-GOV-037**. **Director elections and charter amendments are not General Membership matters.**
 
 **5.2 Special Meetings.**
 
@@ -412,15 +480,20 @@ Written notice at least **fifteen (15) days** before meeting, specifying date, t
 
 **Sixty percent (60%)** of total vote units represented in person or by valid proxy.
 
-**5.5 Voting.**
+**5.5 Voting (Operational Matters Only).**
+
+Membership **vote units** apply **only** to operational/consultative matters. They are **not shares** and do **not** govern stockholder matters in **By-Law 4A**.
 
 | Matter | Required Vote |
 |--------|---------------|
-| Ordinary resolutions | Simple majority of vote units present |
-| Fee schedule change >10% | Simple majority of **total** vote units |
-| By-Laws amendment | Two-thirds (2/3) of vote units **present** with quorum |
-| Articles amendment, merger, dissolution | Two-thirds (2/3) of **total** vote units |
-| Director election | Plurality of vote units cast |
+| Ordinary operational resolutions | Simple majority of vote units present |
+| Consultative fee schedule change >10% | Simple majority of **total** vote units |
+| Operational policy recommendations | Simple majority of vote units present |
+| **Director election, Articles amendment, merger, dissolution** | **Not permitted** — see **By-Law 4A** |
+
+**5.5A By-Laws Amendment.**
+
+Amendments to these By-Laws require **Board approval** and, where required by **RA 11232** or the Articles, approval at a **meeting of stockholders**. Operational By-Law provisions affecting **Regular ISP Member** fees or rights may additionally require **General Membership** consultative vote as defined in **SKISP-GOV-037**.
 
 **5.6 Proxies.**
 
@@ -440,7 +513,7 @@ Permitted in writing; forms due **forty-eight (48) hours** before meeting unless
 
 **6.2 Revenue Sources.**
 
-Founding contributions, monthly alliance fees, shared service charges, audit fees, grants, and other lawful revenue. **No dividends or profit distribution to Members.**
+Founding share subscriptions, monthly alliance fees, shared service charges, audit fees, grants, and other lawful revenue. **Dividends** may be declared by the **Board** to **stockholders** from unrestricted retained earnings per **RA 11232**. **Regular ISP Members** who are not stockholders receive **no dividends**; membership fees fund operational alliance services.
 
 **6.3 Budget.**
 
@@ -597,13 +670,29 @@ Member may appeal to Dispute Resolution Committee within **fifteen (15) days**. 
 
 ### BY-LAW 11 — AMENDMENT OF BY-LAWS
 
-**11.1** These By-Laws may be amended by **two-thirds (2/3)** vote of vote units present at a General Membership Meeting with quorum.
+**11.1** These By-Laws may be amended by **two-thirds (2/3)** vote of the **Board of Directors**, and by **stockholders** at a **meeting of stockholders** where required by **RA 11232** or the Articles of Incorporation. Provisions affecting **Regular ISP Member** operational rights may require **General Membership** consultative approval per **SKISP-GOV-037**.
 
 **11.2** Proposed amendments require **thirty (30) days** written notice to Members before meeting.
 
 **11.3** Amendments affecting Member fees, rights, or regulatory obligations require Compliance Officer legal review before vote.
 
 **11.4** Corporate Secretary records amended By-Laws and updates regulatory files as required.
+
+---
+
+### BY-LAW 12 — BUSINESS DIVISIONS
+
+**12.1** The Board may establish **business divisions** corresponding to the Business Lines in the Articles of Incorporation, each governed by a **division charter** approved by the Board.
+
+**12.2** Division heads are appointed by the Board upon recommendation of the President, except where the **Shareholders' Agreement** requires reserved matter approval.
+
+**12.3** The **DTIP Compliance Office** shall report to the **Compliance Officer** and maintain primary responsibility for the **DTIP Program** regardless of other Business Lines.
+
+**12.4** No Division shall commence **regulated activities** without written clearance from the **Compliance Officer** and **Legal and Compliance Office** confirming required permits are in place.
+
+**12.5** Full division structure, missions, and KPIs are set forth in **SKISP-GOV-005 Policy 10** and **SKISP-GOV-034**.
+
+> *Inserted per SKISP-GOV-034 (Amendment Block C).*
 
 ---
 

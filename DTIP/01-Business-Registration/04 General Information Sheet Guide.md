@@ -2,7 +2,7 @@
 
 Document ID: DTIP-BR-004
 Category: Business Registration
-Version: 1.1
+Version: 2.0
 Status: Drafting
 Owner: Corporate Secretary
 Reviewer: Legal Counsel / External CPA
@@ -11,11 +11,11 @@ Last Updated: June 2026
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Purpose
 
-Provide a practical, step-by-step guide for completing and filing the **Securities and Exchange Commission (SEC) General Information Sheet (GIS)** for a newly registered **Provincial ISP Alliance Corporation** — such as the **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — organized as a **non-stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)**.
+Provide a practical, step-by-step guide for completing and filing the **Securities and Exchange Commission (SEC) General Information Sheet (GIS)** for **Sultan Kudarat Internet Service Providers Inc. (SKISP)** — organized as a **stock corporation** under the **Revised Corporation Code (Republic Act No. 11232)**.
 
 This guide supports:
 
@@ -27,7 +27,7 @@ This guide supports:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Required Inputs
 
@@ -42,7 +42,8 @@ Before completing the GIS, gather:
 | Organizational Board meeting minutes | First Board meeting | Corporate Secretary |
 | List of Directors / Trustees | Board election records | Corporate Secretary |
 | List of Officers (President, Secretary, Treasurer, etc.) | Board appointment resolution | Corporate Secretary |
-| List of Members (non-stock) | Member registry | Corporate Secretary / Membership Committee |
+| List of Stockholders | Stock and Transfer Ledger | Corporate Secretary / CFO |
+| List of Regular ISP Members (internal) | Member registry | Corporate Secretary / Membership Committee |
 | Principal office address | Articles / lease | Admin |
 | Corporate email and telephone | Official records | Admin |
 | TIN (after BIR registration) | BIR COR | CFO |
@@ -51,7 +52,7 @@ Before completing the GIS, gather:
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Draft Content / Template
 
@@ -61,9 +62,8 @@ Before completing the GIS, gather:
 
 The **General Information Sheet (GIS)** is a standardized SEC report that discloses key corporate information including:
 
-- Corporate identity and contact details
+- **Stockholders** and capital stock structure (authorized, subscribed, paid-up)
 - Directors and officers
-- Stockholders **or members** (for non-stock corporations)
 - Beneficial owners (where applicable under SEC transparency rules)
 - External auditor / accounting firm (if required)
 
@@ -73,7 +73,7 @@ It allows the SEC and the public to monitor corporate structure and compliance.
 
 | Filing | Typical Timing | Notes |
 |--------|----------------|-------|
-| **Initial / first GIS** | After SEC registration and organizational meeting | File once Directors, Officers, and initial Members are confirmed |
+| **Initial / first GIS** | After SEC registration and organizational meeting | File once Directors, Officers, and initial **stockholders** are confirmed |
 | **Annual GIS** | Within **30 calendar days** after the anniversary of SEC registration date | Confirm current SEC rule annually |
 | **Amended GIS** | Within **30 days** of any reportable change | e.g., change of directors, officers, address, auditor |
 
@@ -202,28 +202,30 @@ List **all corporate officers** appointed by the Board.
 
 ---
 
-#### Section 4 — Members (Non-Stock Corporation)
+#### Section 4 — Stockholders (Stock Corporation)
 
-For **non-stock** ISP alliances, disclose **Members** instead of stockholders.
+For **stock corporations**, disclose **Stockholders** with share class, number of shares, and amount subscribed/paid-up per the current SEC GIS form.
 
-| Field per Member | Instructions |
-|------------------|--------------|
-| Member name | Legal name (operator / corporation / sole prop) |
-| Member type | Individual, corporation, partnership, cooperative |
-| Address | Business address |
-| TIN | Member TIN |
-| Date admitted | Membership approval date |
-| Membership tier (internal) | Tier I–IV *(internal record — include in member registry; include in GIS only if form requests subscriber/member count)* |
+| Field per Stockholder | Instructions |
+|-----------------------|--------------|
+| Stockholder name | Legal name of each **Founding Shareholder** and subsequent stockholders |
+| Share class | Common / preferred as authorized in Articles |
+| Number of shares | Per **Stock and Transfer Ledger** |
+| Amount subscribed / paid-up | Per Share Subscription Agreements and Treasurer's Affidavit |
+| TIN | Stockholder TIN |
+| Date of subscription | Initial or subsequent admission date |
 
-**Founding stage:** If GIS is filed immediately after SEC registration, members may initially be **incorporators only** or **incorporators plus first admitted POPs**. Ensure the member list matches the **member registry** maintained by the Corporate Secretary.
+**Founding stage:** Initial GIS typically lists **11 Founding Shareholders** with founder share subscriptions. **Regular ISP Members** are **not stockholders** unless separately admitted; maintain them in the **internal member registry** only unless the GIS form requires operational subscriber disclosure.
 
 **Do not confuse:**
 
 | Term | GIS Section |
 |------|-------------|
-| **Incorporator** | Historical — formed the corporation; may or may not remain members |
-| **Member / POP** | Current non-stock members listed in GIS member section |
-| **Director** | Governance — may also be a member but listed separately |
+| **Stockholder / Founding Shareholder** | **Stockholders** section |
+| **Regular ISP Member** | Internal member registry — not listed as stockholder unless holding shares |
+| **Director** | **Directors** section — listed separately |
+
+> *Corrected per SKISP-GOV-036 §9.1 (CR-4).*
 
 ---
 
@@ -233,8 +235,8 @@ SEC transparency rules may require disclosure of **beneficial owners** — indiv
 
 | Step | Action |
 |------|--------|
-| 1 | Ask legal counsel if beneficial ownership disclosure applies to your non-stock ISP alliance structure |
-| 2 | For each member that is a corporation, identify ultimate beneficial owners per SEC thresholds |
+| 1 | Ask legal counsel if beneficial ownership disclosure applies to your **stock corporation** structure |
+| 2 | For each **stockholder** that is a corporation, identify ultimate beneficial owners per SEC thresholds |
 | 3 | Document supporting IDs and ownership charts in internal folder (not necessarily public) |
 
 **ISP alliance tip:** Many members are **small community ISPs** (sole proprietors or micro-corporations). Maintain a standard **beneficial ownership intake form** at member admission (see Member Agreement due diligence).
@@ -268,7 +270,7 @@ SEC transparency rules may require disclosure of **beneficial owners** — indiv
         ↓
 6. Enter Section 3 — Officers
         ↓
-7. Enter Section 4 — Members (non-stock)
+7. Enter Section 4 — **Stockholders** (capital stock)
         ↓
 8. Complete beneficial ownership section (if applicable)
         ↓
@@ -299,7 +301,7 @@ NTC may request evidence of **corporate good standing**. A filed GIS confirmatio
 
 - Active SEC registration
 - Current directors and officers (including **Compliance Officer**)
-- Transparent membership structure for non-stock alliance
+- Transparent **stockholder** and capital structure for SEC compliance
 
 Keep GIS confirmation in **06-Submission-Package** corporate documents tab.
 
@@ -355,7 +357,7 @@ Principal office move (new municipality in Sultan Kudarat or new site) — amend
 | Officers confused with Directors | Incorrect disclosure | Maintain separate officer appointment table |
 | Member list doesn't match registry | Audit/regulatory inconsistency | Reconcile with Membership Committee before filing |
 | Principal address mismatch with Articles/BIR | Cross-agency conflict | Single source of truth: Corporate Secretary |
-| Wrong corporation type (stock vs non-stock) | Rejection | Confirm non-stock in Articles |
+| Wrong corporation type (stock vs non-stock) | Rejection | Confirm **stock corporation** in Articles **DTIP-BR-002** |
 | Incomplete beneficial ownership | SEC deficiency | Legal counsel review |
 | Typo in SEC registration number | Filing failure | Copy directly from COI |
 
@@ -413,7 +415,7 @@ Approved for filing by Board/Corp Sec: ☐
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Checklist
 
@@ -429,20 +431,20 @@ Approved for filing by Board/Corp Sec: ☐
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Notes
 
 - Cross-reference: **01 SEC Registration Checklist (DTIP-BR-001)**, **03 By-Laws Draft (DTIP-BR-003)**, parent **12 Legal Compliance (SKISP-REG-012)**.
-- For stock corporations, replace "Members" section with "Stockholders" and include authorized capital structure — SKISP is modeled as **non-stock**.
+- SKISP is a **stock corporation**. GIS **Stockholders** section replaces non-stock "Members" disclosure. **Regular ISP Members** remain in internal registry per **SKISP-GOV-038**.
 - If SEC introduces enhanced GIS fields for telecommunications entities, amend this guide and notify Compliance Officer.
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only).
 
 ## Cursor Drafting Prompt
 
 ```
-Write a guide for completing the SEC General Information Sheet for a newly registered Philippine ISP alliance non-stock corporation. Include eSPAC filing steps, director/officer/member sections, beneficial ownership, annual calendar, common errors, and ISP alliance-specific tips for DTIP registration.
+Write a guide for completing the SEC General Information Sheet for a newly registered Philippine **stock corporation** ISP alliance. Include eSPAC filing steps, director/officer/**stockholder** sections, beneficial ownership, annual calendar, common errors, and ISP alliance-specific tips for DTIP registration.
 ```

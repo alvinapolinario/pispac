@@ -98,7 +98,7 @@ SKISP and Member are each a "**Party**" and collectively the "**Parties**."
 
 ## Recitals
 
-**WHEREAS**, SKISP is a non-stock corporation organized to unite Internet service operators in Sultan Kudarat under shared governance, compliance, and professional services;
+**WHEREAS**, SKISP is a **stock corporation** organized under the **Revised Corporation Code (RA 11232)** to unite Internet service operators in Sultan Kudarat under shared governance, compliance, and professional services, with **Regular ISP Members** in **General Membership** on operational matters only;
 
 **WHEREAS**, Member operates an Internet service business and seeks to join SKISP as a Provincial Operating Partner;
 
@@ -127,9 +127,9 @@ SKISP and Member are each a "**Party**" and collectively the "**Parties**."
 
 ## Article 2 — Membership Grant
 
-**2.1 Admission.** Subject to Board approval, SKISP admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** and as an **[ ] Core Member  [ ] Association Member** (check one) effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval, SKISP admits Member as a **Tier [___] [Micro/Small/Medium/Large] Partner** and as a **Regular ISP Member** effective **[Effective Date]**.
 
-> **✔ Corporate Policy — Core Member Governance:** New admissions default to **Association Member**. **Core Member** status is limited to the fixed **twelve (12)** governance seats (including ex-officio Compliance Officer). Association Members **may not** serve as Directors or corporate officers.
+> **✔ Corporate Policy — Option 4:** New admissions default to **Regular ISP Member**. **Director** and **officer** roles require **stockholder** and **Board** action per **SKISP-GOV-037**. **Shareholding** requires separate subscription.
 
 **2.2 Founding Member.** ☐ Member is designated a **Founding Member** per **04 Membership Policy**, Section 1.3.
 
@@ -412,7 +412,7 @@ Neither Party is liable for delay or failure due to events beyond reasonable con
 | Technology (Fiber/Wireless/Hybrid) | |
 | Initial Subscriber Count | |
 | Tier Classification | |
-| **Membership Class** | **[ ] Core Member  [ ] Association Member** |
+| **Membership Class** | **Regular ISP Member** (General Membership) |
 | Founding Member (Y/N) | |
 | Agreement Effective Date | |
 

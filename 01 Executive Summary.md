@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-The **Sultan Kudarat Internet Service Providers Inc.** (SKISP) is a proposed non-stock, member-governed corporation that will unite approximately **20–50 independent Internet operators** across **Sultan Kudarat** into a single, professionally managed alliance. Governance is vested in **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**; other admitted operators join as **Association Members** with full operational membership but without Board or officer roles.
+The **Sultan Kudarat Internet Service Providers Inc. (SKISP Inc.)** is organized as a **Philippine stock corporation** under **Republic Act No. 11232** to unite independent Internet operators in **Sultan Kudarat** and support **NTC DTIP** registration and compliance. **Eleven (11) Core Founding Members** hold founder shares and sign a **Shareholders' Agreement (Option 4)** to coordinate board nomination, reserved matters, and transfer restrictions **without eliminating statutory shareholder rights**. Other operators join as **Regular ISP Members** under the Member Agreement.
 
-> **✔ Corporate Policy — Core Member Governance:** **12 Core Members** = Board + officer pool. **Association Members** = shared services and General Membership voting only.
+> **✔ Corporate Policy — Option 4:** Stock corporation + Shareholders' Agreement. **Not** non-stock, **not** non-profit, **not** a partnership or close corporation. See **SKISP-GOV-033**. *For review by a Philippine corporate lawyer and telecom compliance consultant.*
 
 **The Problem:** Community Internet operators have expanded connectivity across **Sultan Kudarat**, serving subscriber bases ranging from 10 to more than 2,000. Many operate without complete regulatory compliance, lack standardized engineering documentation, face limited purchasing power, and cannot afford dedicated legal, accounting, NOC, or cybersecurity resources. Individual compliance pathways are costly, fragmented, and unsustainable.
 
@@ -307,11 +307,11 @@ Full risk register in **16 Risk Management (SKISP-REG-016)**.
 
 ## Recommendations
 
-1. **Convene a Founding Assembly** of interested operators to ratify the Business Proposal and **designate the twelve (12) Core Members** (including ex-officio Compliance Officer seat).
-2. **Engage legal counsel and CPA** to validate corporate structure, tax model, and DTIP registration pathway before SEC filing.
+1. **Convene a Founding Assembly** of interested operators to ratify the Business Proposal and **designate the eleven (11) Core Founding Members** (shareholders and SHA signatories).
+2. **Engage legal counsel and CPA** to validate **stock corporation** structure, capitalization, tax model, and DTIP pathway before SEC filing.
 3. **Consult NTC and DICT** on the alliance compliance model and confirm operational responsibilities between corporation and members.
-4. **Adopt Phase 1 governance documents** (Constitution, By-Laws, Membership Policy, Governance Framework) at the founding assembly.
-5. **Designate twelve (12) Core Members** at incorporation; additional operators join thereafter as **Association Members**.
+4. **Adopt Phase 1 governance documents** (Constitution, By-Laws, Membership Policy, Governance Framework, **Shareholders' Agreement**) at the founding assembly.
+5. **Subscribe shares and execute Shareholders' Agreement** among 11 Core Founding Members at incorporation; additional operators join as **Regular ISP Members** unless separately subscribing shares.
 6. **Establish interim shared services** (compliance tracking, procurement coordination) before full NOC deployment.
 7. **Launch the Provincial ISP Compliance Score** pilot with voluntary audits in Year 1.
 

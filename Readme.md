@@ -4,8 +4,8 @@
 
 | Register | SKISP-GOV-000 |
 |----------|----------------|
-| Version | 1.0 |
-| Status | Draft for Review |
+| Version | 2.0 |
+| Status | Version 2.0 — Counsel Review Gate |
 | Province | Sultan Kudarat, Philippines |
 | Plan Period | 2026 – 2030 |
 
@@ -17,7 +17,7 @@ This repository contains the complete **operational framework** for **SKISP** �
 
 Each **Provincial Operating Partner (POP)** retains local subscribers, installations, collections, and customer support while complying with alliance policies, engineering standards, and the **Provincial ISP Compliance Score**.
 
-> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (including ex-officio Compliance Officer) form the Board and supply **all officers**. Other POPs are **Association Members** — operational members without Board or officer eligibility.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** and **SKISP-GOV-038**. **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative only). See **SKISP-GOV-033**, **SKISP-GOV-039**, **SKISP-GOV-040**.
 
 **Standard:** Consulting-grade documentation (ISO-aware, ITIL-aligned, NTC/DICT-conscious), suitable for presentation to operators, investors, lawyers, CPAs, LGUs, NTC, and DICT.
 
@@ -40,14 +40,18 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 
 ---
 
-## Governance Model — Core Members vs Association Members
+## Governance Model — Option 4: Stock Corporation + Shareholders' Agreement
 
-| Class | Count | Board | Officers | General Membership Vote |
-|-------|-------|-------|----------|-------------------------|
-| **Core Member** | **12** (incl. 1 ex-officio Compliance Officer seat) | Yes — one seat each | **All officers from Core Members** | Yes |
-| **Association Member** | Open (Board admission) | **No** | **No** | Yes (reserved matters) |
+| Category | Role | Board | SHA reserved matters |
+|----------|------|-------|----------------------|
+| **Core Founding Members (11)** | Founder **shareholders** + SHA signatories | Initial **11 directors** | **8 of 11** on reserved list |
+| **Regular ISP Members** | Member Agreement — operational POPs | No (unless also shareholders) | N/A |
+| **Investor Shareholders** | Capital providers | Per shareholding | Per SHA / subscription |
+| **Statutory rights** | All shareholders | **RA 11232 preserved** | SHA binds signatories contractually |
 
-**Legal authority:** [03 Constitution and By-Laws.md](03%20Constitution%20and%20By-Laws.md) Article V §2A, Article VI; [04 Membership Policy.md](04%20Membership%20Policy.md) Policy 1A; [05 Governance Framework.md](05%20Governance%20Framework.md).
+**Legal authority:** [33 Stock Corporation & Shareholders' Agreement Framework.md](33%20Stock%20Corporation%20%26%20Shareholders%20Agreement%20Framework.md) (SKISP-GOV-033); [34 ICT & Digital Infrastructure Business Scope Amendments.md](34%20ICT%20%26%20Digital%20Infrastructure%20Business%20Scope%20Amendments.md) (SKISP-GOV-034); [03 Constitution and By-Laws.md](03%20Constitution%20and%20By-Laws.md); [04 Membership Policy.md](04%20Membership%20Policy.md) Policy 1A.
+
+> **NTC DTIP:** Applicant must be a **stock corporation** — not non-stock or non-profit. *For review by a Philippine corporate lawyer.*
 
 ---
 
@@ -56,8 +60,8 @@ Avoid using **"SK" alone** in public materials (confusion with Sangguniang Kabat
 | Category | Count | Status |
 |----------|-------|--------|
 | Core documents (01–30) | 30 | Draft for Review |
-| Supporting documents (00, 31–32) | 3 | Draft for Review |
-| **Total** | **33** | Pre-implementation |
+| Supporting documents (00, 31–35) | 6 | Draft for Review |
+| **Total** | **36** | Pre-implementation |
 
 **Master register:** [00 Framework Index.md](00%20Framework%20Index.md)
 
@@ -257,11 +261,11 @@ All documents follow standard sections: Document Control, Executive Summary, Obj
 
 | Agency | Topic |
 |--------|-------|
-| **SEC** | Articles of Incorporation; non-stock purpose clauses |
+| **SEC** | Articles of Incorporation; **stock corporation** structure; proof of capitalization |
 | **NTC / DICT** | DTIP registration model; engineering documentation |
-| **BIR / CPA** | Tax model; non-stock financial presentation |
+| **BIR / CPA** | Tax model; stock corporation financial presentation |
 | **NPC** | Privacy Policy (32); DPO registration if required |
-| **Legal counsel** | Member Agreement; Constitution; transit agreements |
+| **Legal counsel** | Shareholders' Agreement; Member Agreement; Constitution; transit agreements |
 
 ---
 

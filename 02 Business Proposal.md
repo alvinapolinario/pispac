@@ -27,16 +27,16 @@ This Business Proposal presents the strategic, operational, financial, and regul
 
 **Sultan Kudarat** currently hosts an estimated **20–50 independent Internet operators** serving between 10 and more than 2,000 subscribers each. These community operators have expanded connectivity into underserved areas but face systemic challenges: incomplete regulatory compliance, inconsistent technical standards, limited purchasing power, and inability to afford professional legal, accounting, NOC, and cybersecurity services.
 
-SKISP proposes a **unified alliance corporation** that:
+SKISP proposes a **unified ICT and digital infrastructure corporation** that:
 
-1. Pursues **DTIP registration** and coordinates regulatory compliance for the alliance
+1. Pursues **DTIP registration** and coordinates regulatory compliance for the alliance and corporate operations
 2. Operates **shared professional services** (NOC, engineering, accounting, legal, procurement, training, cybersecurity)
 3. Establishes **province-wide engineering and operational standards**
 4. Certifies members through an annual **Provincial ISP Compliance Score**
 5. Preserves **local operational autonomy** for each Provincial Operating Partner
-6. Governs through **twelve (12) Core Members** (Board + all officers, incl. ex-officio Compliance Officer seat); other operators join as **Association Members**
+6. Expands over time into **cloud, software, importation, managed services, training, and research** per **SKISP-GOV-034**
 
-> **✔ Corporate Policy — Core Member Governance:** **12 Core Members** = official governance body and officer pool. **Association Members** = operational POPs without Board or officer eligibility.
+> **✔ Corporate Policy — Option 4 + Business Scope (SKISP-GOV-034):** Stock corporation with **11 Core Founding Members** (SHA). **Regular ISP Members** use the Member Agreement. Diversified ICT business lines require applicable **licenses and permits** before launch.
 
 The alliance model reduces per-operator compliance and operational costs by an estimated **30–50%**, improves service quality, and positions **Sultan Kudarat** as a national benchmark for provincial ISP collaboration.
 
@@ -487,7 +487,7 @@ Detailed policies in **11 Finance and Accounting (SKISP-FIN-011)**.
 
 ### 12.1 Corporate Registration
 
-**✔ Legal Requirement (Subject to Validation):** SKISP shall register with the Securities and Exchange Commission (SEC) as a non-stock corporation and obtain necessary BIR registration (TIN, books of accounts, receipt/invoicing authority).
+**✔ Legal Requirement (Subject to Validation):** SKISP shall register with the Securities and Exchange Commission (SEC) as a **stock corporation** and obtain necessary BIR registration (TIN, books of accounts, receipt/invoicing authority).
 
 ### 12.2 Tax Considerations
 
@@ -581,6 +581,58 @@ Full register in **16 Risk Management (SKISP-REG-016)**.
 
 ---
 
+## Section 15A — Long-Term Corporate Roadmap
+
+> **Cross-reference:** SKISP-GOV-034 (Amendment Block F). Phasing is **strategic planning** only. Each initiative requires **Board approval**, **capital**, **staffing**, and **regulatory clearance** before implementation.
+
+### Phase 1 — Foundation (Years 1–2)
+
+| Initiative | Description | Primary division |
+|------------|-------------|------------------|
+| **DTIP program** | Secure and maintain DTIP registration; compliance calendar; document register | DTIP Compliance Office |
+| **Shared NOC** | Provincial NOC, monitoring, incident management | Internet Infrastructure |
+| **Governance** | Stock corp + SHA; Board; committees; division charters (skeleton) | Corporate Services |
+| **Membership** | Regular ISP Member onboarding; Member Agreement; compliance score | Corporate Services / DTIP |
+| **Core backbone** | Shared backbone coordination; engineering standards | Internet Infrastructure |
+
+**Phase 1 gate:** SEC incorporation; SHA executed; DTIP filed; NOC operational; ≥ [__] ISP members.
+
+### Phase 2 — Expansion (Years 3–5)
+
+| Initiative | Description | Primary division |
+|------------|-------------|------------------|
+| **Cloud services** | VPS, hosting, backup/DR pilot | Cloud Services |
+| **Software** | Billing, CRM, member portal, GIS tools | Software Engineering |
+| **Importation** | Bulk ICT equipment for members and resale | Importation & Distribution |
+| **Managed services** | Managed network/WiFi for LGUs and enterprises | Managed Services |
+| **Bulk procurement** | Alliance procurement program | Corporate Services / Import |
+
+**Phase 2 gate:** BIR stable; division heads appointed; first cloud/software clients; import licenses; NPC registration as applicable.
+
+### Phase 3 — Regional Technology Corporation (Years 6–10)
+
+| Initiative | Description | Primary division |
+|------------|-------------|------------------|
+| **TESDA training center** | Accredited digital skills and ICT training | Digital Skills & Training |
+| **AI research** | Regional AI/ML lab; agritech/smart city pilots | Research & Innovation |
+| **Startup incubator** | Incubator and innovation center | Research & Innovation |
+| **Government digital projects** | E-gov, LGU systems, integration projects | Software Engineering |
+| **Regional data center** | Colocation / edge data center (if authorized) | Cloud Services |
+| **Cloud infrastructure** | Expanded hybrid cloud and MSP platform | Cloud / Managed Services |
+| **National expansion** | Branches outside Sultan Kudarat (SHA reserved matter) | All divisions |
+
+**Phase 3 gate:** TESDA/DICT accreditation (if sought); sustainable multi-division revenue; subsidiary/JV framework tested; counsel-approved expansion filings.
+
+### Roadmap Governance
+
+- **Board** reviews roadmap **annually**; updates require **Finance & Audit Committee** recommendation.
+- **Phase 3** items touching **regulated activities** or **geographic expansion** require **SHA reserved matters** and **shareholder approvals** under RA 11232 where applicable.
+- **DTIP program** remains a **continuous compliance obligation** across all phases.
+
+> *Inserted per SKISP-GOV-034 (Amendment Block F).*
+
+---
+
 ## Section 16 — Five-Year Strategic Roadmap
 
 | Year | Theme | Key Milestones |
@@ -591,7 +643,7 @@ Full register in **16 Risk Management (SKISP-REG-016)**.
 | **Year 4: Expansion** | Grow the ecosystem | Digital portal suite; GIS mapping; tower database; asset management; new member onboarding; peering/transit optimization |
 | **Year 5: Leadership** | Provincial digital benchmark | 30+ members; 85%+ average compliance score; AI assistant; automation platform; replication model published; national recognition |
 
-Detailed in **19 Five-Year Strategic Plan (SKISP-OPS-019)** and **30 Digital Transformation Roadmap (SKISP-OPS-030)**.
+Detailed in **19 Five-Year Strategic Plan (SKISP-OPS-019)**, **30 Digital Transformation Roadmap (SKISP-OPS-030)**, and **34 ICT & Digital Infrastructure Business Scope Amendments (SKISP-GOV-034)**.
 
 ---
 

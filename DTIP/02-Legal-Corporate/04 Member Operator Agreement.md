@@ -2,7 +2,7 @@
 
 Document ID: DTIP-LEG-004
 Category: Legal & Corporate
-Version: 1.1
+Version: 2.0
 Status: Drafting
 Owner: Legal Counsel / Corporate Secretary
 Reviewer: Membership Committee / Board of Directors
@@ -73,7 +73,7 @@ Each a "**Party**"; collectively the "**Parties**."
 
 ## RECITALS
 
-**WHEREAS**, SKISP is a **non-stock, member-based** corporation organized under the **Revised Corporation Code (RA 11232)** to unite independent Internet service operators in **Sultan Kudarat** under shared governance, **DTIP** regulatory coordination, and professional services;
+**WHEREAS**, SKISP is a **stock corporation** organized under the **Revised Corporation Code (RA 11232)** to unite independent Internet service operators in **Sultan Kudarat** under shared governance, **DTIP** regulatory coordination, and professional services, with **Regular ISP Members** participating through **General Membership** on operational matters only;
 
 **WHEREAS**, SKISP is applying for or maintaining registration as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**;
 
@@ -107,9 +107,9 @@ Each a "**Party**"; collectively the "**Parties**."
 
 ## ARTICLE 2 — MEMBERSHIP GRANT
 
-**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], SKISP admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner** and as an **[ ] Core Member  [ ] Association Member**, effective **[Effective Date]**.
+**2.1 Admission.** Subject to Board approval evidenced by Resolution No. [____], SKISP admits Member as a **Tier [___] [Micro / Small / Medium / Large] Partner** and as a **Regular ISP Member** effective **[Effective Date]**.
 
-> **✔ Corporate Policy — Core Member Governance:** New admissions default to **Association Member**. **Core Member** status is limited to the fixed **twelve (12)** governance seats (including ex-officio Compliance Officer). Association Members **may not** serve as Directors or corporate officers.
+> **✔ Corporate Policy — Option 4:** New admissions default to **Regular ISP Member** (General Membership). **Board** and **officer** roles require separate **director election** and **Board appointment** per **SKISP-GOV-037**. **Shareholding** requires separate share subscription.
 
 **2.2 Member ID.** SKISP assigns Member ID **M[__]** for technical, NOC, and compliance records.
 

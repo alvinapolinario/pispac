@@ -4,8 +4,8 @@
 
 | Document ID | SKISP-GOV-000 |
 |-------------|----------------|
-| Version | 1.0 |
-| Status | Active Register |
+| Version | 2.0 |
+| Status | Active Register — Version 2.0 |
 | Classification | Framework Control Document |
 | Effective Date | June 2026 |
 | Last Updated | June 2026 |
@@ -31,7 +31,7 @@ This **Framework Index** is the authoritative register of all SKISP operational 
 **Shorthand:** SKISP  
 **Province:** Sultan Kudarat, Philippines
 
-> **✔ Corporate Policy — Core Member Governance:** **Twelve (12) Core Members** (incl. ex-officio Compliance Officer seat) = Board + **all officers**. Other POPs = **Association Members** (no Board/officer roles). See **03 Constitution and By-Laws** Art. V §2A, **04 Membership Policy** Policy 1A, **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** SKISP Inc. is a **stock corporation** (NTC DTIP-eligible). **11 Core Founding Members** govern via **Shareholders' Agreement**. **Regular ISP Members** use the Member Agreement. See **33 Stock Corporation & Shareholders' Agreement Framework (SKISP-GOV-033)**.
 
 ---
 
@@ -40,8 +40,8 @@ This **Framework Index** is the authoritative register of all SKISP operational 
 | Category | Count | Status |
 |----------|-------|--------|
 | Core framework documents (01–30) | 30 | Draft for Review |
-| Supporting documents (00, 31–32) | 3 | Draft for Review |
-| **Total** | **33** | **Pre-implementation** |
+| Supporting documents (00, 31–40) | 11 | Draft for Review / Active |
+| **Total** | **41** | **Version 2.0 — Pre-SEC filing review** |
 
 **Next gate:** Founding Assembly → SEC filing → Board adoption of approved versions.
 
@@ -131,6 +131,14 @@ This **Framework Index** is the authoritative register of all SKISP operational 
 | [00 Framework Index.md](00%20Framework%20Index.md) | Framework Index *(this document)* | SKISP-GOV-000 | 1.0 | Active Register | N/A |
 | [31 Forms & Templates Pack.md](31%20Forms%20%26%20Templates%20Pack.md) | Forms & Templates Pack | SKISP-OPS-031 | 1.0 | Draft for Review | Pending |
 | [32 Privacy Policy & Notices.md](32%20Privacy%20Policy%20%26%20Notices.md) | Privacy Policy & Notices | SKISP-REG-032 | 1.0 | Draft for Legal Review | Pending |
+| [33 Stock Corporation & Shareholders Agreement Framework.md](33%20Stock%20Corporation%20%26%20Shareholders%20Agreement%20Framework.md) | Stock Corporation & SHA Framework (Option 4) | SKISP-GOV-033 | 1.0 | Draft for Legal Review | Pending |
+| [34 ICT & Digital Infrastructure Business Scope Amendments.md](34%20ICT%20%26%20Digital%20Infrastructure%20Business%20Scope%20Amendments.md) | ICT & Digital Infrastructure Business Scope Amendments | SKISP-GOV-034 | 1.0 | Draft for Legal Review | Pending |
+| [35 Comprehensive Legal Compliance & Governance Audit Report.md](35%20Comprehensive%20Legal%20Compliance%20%26%20Governance%20Audit%20Report.md) | Comprehensive Legal, Compliance & Governance Audit | SKISP-GOV-035 | 1.0 | Audit Report | N/A |
+| [36 Legal Validation Report — Audit Findings Review.md](36%20Legal%20Validation%20Report%20%E2%80%94%20Audit%20Findings%20Review.md) | Legal Validation Report (Audit Review) | SKISP-GOV-036 | 1.0 | Validation Report | N/A |
+| [37 Governance Powers Matrix.md](37%20Governance%20Powers%20Matrix.md) | Governance Powers Matrix | SKISP-GOV-037 | 2.0 | **Active — Master Authority** | Board |
+| [38 Document Authority Matrix.md](38%20Document%20Authority%20Matrix.md) | Document Authority Matrix | SKISP-GOV-038 | 2.0 | **Active — Master Register** | Board |
+| [39 Version 2.0 Migration Report.md](39%20Version%202.0%20Migration%20Report.md) | Version 2.0 Migration Report | SKISP-GOV-039 | 1.0 | Change Control | N/A |
+| [40 Version 2.0 Validation Report.md](40%20Version%202.0%20Validation%20Report.md) | Version 2.0 Validation Report | SKISP-GOV-040 | 1.0 | Validation Report | N/A |
 
 ---
 
@@ -192,9 +200,10 @@ Register updated in this Index → Portal publication
 |-------------|----------|-----------------|
 | Typographical correction | Document owner | None |
 | Policy amendment (minor) | Board | 30 days to members |
-| Fee schedule change >10% | General Membership (simple majority total vote units) | 60 days |
-| By-Laws amendment | General Membership (2/3 present) | Per Constitution |
-| Articles of Incorporation | General Membership (2/3 total) + SEC | Per Constitution |
+| Fee schedule change >10% | General Membership consultative vote; **Board adopts** | Per **SKISP-GOV-037** |
+| By-Laws amendment | Board + **stockholders** per law; GM consultative on operational provisions | Per **SKISP-GOV-037** |
+| Articles of Incorporation | **Stockholders** (2/3 outstanding capital stock) + SEC | Art. XIII |
+| Director election / removal | **Stockholders** (By-Law 4A; Art. VIII) | **SKISP-GOV-037** |
 
 ---
 
@@ -230,6 +239,7 @@ Register updated in this Index → Portal publication
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
+| 2.0 | July 2026 | Lead Corporate Legal Architect | Version 2.0 — GOV-036 corrections; GOV-037/038 master matrices; GOV-039/040 migration and validation |
 | 1.0 | June 2026 | SKISP Founding Committee | Initial master register; 30 core + 3 supporting docs |
 
 ---

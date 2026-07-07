@@ -2,18 +2,20 @@
 
 Document ID: DTIP-BR-002
 Category: Business Registration
-Version: 1.1
+Version: 2.0
 Status: Drafting
 Owner: Legal Counsel / Corporate Secretary
 Reviewer: Founding Committee / External Counsel
 Date Created: June 2026
-Last Updated: June 2026
+Last Updated: July 2026
 
 ---
 
 ## Purpose
 
-Working draft of **Articles of Incorporation** for SEC filing under the **Revised Corporation Code (Republic Act No. 11232)** — for a **non-stock, member-based provincial ISP alliance corporation** formed by independent Internet service operators in one province, to apply as a **Data Transmission Industry Participant (DTIP)** with the **National Telecommunications Commission (NTC)**.
+Working draft of **Articles of Incorporation** for SEC filing under the **Revised Corporation Code (Republic Act No. 11232)** — for a **stock, for-profit ICT and digital infrastructure corporation** (**SKISP Inc.**) with a strategic **DTIP** program and provincial ISP alliance layer.
+
+> **NTC DTIP requirement:** Applicant is a **stock, for-profit corporation** — not non-stock or non-profit. Governance among **11 Core Founding Members** is supplemented by a **Shareholders' Agreement (Option 4)** per **SKISP-GOV-033**. *For review by a Philippine corporate lawyer.*
 
 Cross-reference: **DTIP-BR-001** (SEC Checklist), **DTIP-BR-003** (By-Laws), parent **03 Constitution and By-Laws (SKISP-GOV-003)**.
 
@@ -48,7 +50,7 @@ Cross-reference: **DTIP-BR-001** (SEC Checklist), **DTIP-BR-003** (By-Laws), par
 
 **KNOW ALL MEN BY THESE PRESENTS:**
 
-We, the undersigned incorporators, all of legal age and majority, Filipinos / citizens as indicated, hereby voluntarily associate ourselves for the purpose of forming a **non-stock, non-profit corporation** under the laws of the Republic of the Philippines, and hereby adopt these Articles of Incorporation:
+We, the undersigned incorporators, all of legal age and majority, Filipinos / citizens as indicated, hereby voluntarily associate ourselves for the purpose of forming a **stock corporation** under the laws of the Republic of the Philippines, and hereby adopt these Articles of Incorporation:
 
 ---
 
@@ -58,7 +60,25 @@ We, the undersigned incorporators, all of legal age and majority, Filipinos / ci
 
 ### **SULTAN KUDARAT INTERNET SERVICE PROVIDERS INC.**
 
-**Section 2.** The Corporation may use the trade names **"SKISP"** in commerce, subject to applicable DTI and regulatory rules.
+**Section 2. Trade Names and Branding.**
+
+The Corporation may use the following trade names in commerce, subject to DTI, SEC, and regulatory rules:
+
+**(a)** **"SKISP"**;
+
+**(b)** **"SKISP ICT"**;
+
+**(c)** **"SKISP Digital Infrastructure"**;
+
+**(d)** **"SKISP Cloud"**;
+
+**(e)** **"SKISP Academy"** or **"SKISP Digital Skills"**; and
+
+**(f)** such other trade names as the Board may approve and register.
+
+The use of trade names shall not expand regulatory authority beyond licenses and permits held by the Corporation.
+
+> *Amended per SKISP-GOV-034 (Amendment Block A).*
 
 ---
 
@@ -66,31 +86,37 @@ We, the undersigned incorporators, all of legal age and majority, Filipinos / ci
 
 **Section 1. Primary Purpose.**
 
-The Corporation is organized as a **non-stock, member-based alliance** of independent Internet service operators to:
+The Corporation is organized as a **stock, for-profit corporation** under the **Revised Corporation Code (Republic Act No. 11232)**, with **shareholders** and, as an operational layer, **Regular ISP Members** (Provincial Operating Partners) admitted under separate **Member Agreements**.
 
-**(a)** Unite legally recognized **Internet service operators** and **Provincial Operating Partners** within **Sultan Kudarat Province** under a shared governance, compliance, and professional services framework;
+The **primary purpose** of the Corporation is to engage in **information and communications technology (ICT) and digital infrastructure businesses**, including the development, operation, management, integration, and support of:
 
-**(b)** Coordinate and support **Data Transmission Industry Participant (DTIP)** registration, renewal, and compliance with the **National Telecommunications Commission (NTC)**, the **Department of Information and Communications Technology (DICT)**, and other applicable government agencies, on behalf of and in collaboration with its members;
+**(a)** **ICT infrastructure** and **shared network infrastructure**, including fiber, wireless, backbone, interconnection, and related facilities;
 
-**(c)** Establish, maintain, and enforce province-wide **technical standards**, engineering documentation, network architecture, and quality-of-service benchmarks for member-operated networks;
+**(b)** **Internet services**, **data transmission**, and **telecommunications support services**, subject to all applicable **National Telecommunications Commission (NTC)**, **Department of Information and Communications Technology (DICT)**, and other regulatory authorizations;
 
-**(d)** Operate shared **technical and operational services**, including a **Network Operations Center (NOC)**, provincial backbone coordination, engineering support, cybersecurity programs, disaster recovery coordination, procurement, and training;
+**(c)** **Digital transformation**, **digital platforms**, and **technology-enabled services** for government, enterprise, and community clients;
 
-**(e)** Operate shared **compliance, legal, accounting, and administrative services** to assist members in meeting regulatory, tax, data privacy, and consumer protection obligations;
+**(d)** **Software engineering**, **systems integration**, **cloud computing**, **artificial intelligence**, and **technology innovation**;
 
-**(f)** Conduct **annual compliance audits**, issue compliance certifications, and administer the **Provincial ISP Compliance Score** or equivalent alliance audit program;
+**(e)** **Network operations**, **network monitoring**, **cybersecurity**, and **managed ICT services**, including operation of a **Network Operations Center (NOC)** and related facilities;
 
-**(g)** Promote **consumer protection**, fair service practices, transparent billing standards, and accessible Internet service across **Sultan Kudarat**;
+**(f)** **Regulatory compliance support**, technical documentation, audit coordination, and **Data Transmission Industry Participant (DTIP)** and related compliance programs for the Corporation and, where agreed, for **Regular ISP Members** and clients;
 
-**(h)** Represent members before **NTC**, **DICT**, **SEC**, **BIR**, **NPC**, Local Government Units, and other authorities on matters within the Corporation's mandate;
+**(g)** **Professional services**, training, research, importation, distribution, and commercialization of ICT products and solutions **incidental to or necessary** for the foregoing; and
 
-**(i)** Foster **digital inclusion**, provincial digital transformation, and sustainable growth of lawful Internet service operations; and
+**(h)** Any other lawful ICT or digital infrastructure activity **incidental to or necessary** for the accomplishment of the primary purpose,
 
-**(j)** Engage in any activity **incidental to or necessary** for the accomplishment of the foregoing purposes.
+**provided that** the Corporation shall obtain and maintain all **permits, licenses, registrations, accreditations, and authorizations** required by applicable Philippine law before engaging in any regulated activity, and shall **not** operate beyond the scope of such authorizations.
+
+**Section 1A. Strategic Program — DTIP and Provincial ISP Alliance.**
+
+Without limiting Section 1, a **strategic program** of the Corporation is to unite and support legally recognized **Internet service operators** and **Provincial Operating Partners** in **Sultan Kudarat Province** (and such other areas as the Board may approve) through shared governance, **DTIP** application and compliance coordination, engineering standards, shared services, and the **Provincial ISP Compliance Score** or equivalent audit program. This program remains a **core corporate initiative** but does not limit the Corporation's broader ICT and digital infrastructure purposes under Section 4.
+
+> *Amended per SKISP-GOV-034 (Amendment Block A).*
 
 **Section 2. Data Transmission and Technical Operations.**
 
-Without limiting Section 1, the Corporation may:
+Without limiting Sections 1 and 4, the Corporation may:
 
 **(a)** Design, document, coordinate, and operate **provincial core network**, **backbone**, **middle-mile**, and **interconnection** facilities in support of alliance transmission coordination;
 
@@ -110,13 +136,130 @@ Without limiting Section 1, the Corporation may:
 
 **(c)** Members retain **primary responsibility** for last-mile service delivery, subscriber contracts, billing, collections, and customer support within their assigned service areas, unless otherwise agreed in writing;
 
-**(d)** The Corporation shall **not** distribute dividends, profit shares, or patrimonial benefits to members; surplus shall be applied to corporate purposes as provided in Article IX;
+**(d)** Dividends may be declared to **shareholders** in accordance with **RA 11232**, these Articles, and the **By-Laws**, when lawfully declared by the Board and approved as required;
 
-**(e)** No part of the Corporation's net earnings shall inure to the benefit of any private individual except as reasonable compensation for services rendered.
+**(e)** No part of the Corporation's net earnings shall inure to the benefit of any private individual except as reasonable compensation for services rendered, lawful dividends to shareholders, or other distributions permitted by law.
 
-> **Counsel note:** Final purpose wording must align with SEC industry classification and confirmed NTC DTIP scope.
+> **Counsel note:** Final purpose wording must align with SEC industry classification and confirmed NTC DTIP scope. *Section 3(d) amended per SKISP-GOV-034.*
+
+**Section 4. Secondary Purposes — Business Lines.**
+
+The Corporation may engage in the following **secondary business lines**, subject to applicable law, Board authorization, and required regulatory approvals. Each line may be conducted directly by the Corporation or through **divisions, business units, subsidiaries, joint ventures, or strategic partners** as approved under the **By-Laws**, **Shareholders' Agreement**, and **Revised Corporation Code**.
 
 ---
+
+#### A. Internet Infrastructure
+
+To **design, build, operate, lease, manage, maintain, and support**:
+
+- Fiber optic networks, **FTTH**, and middle-mile infrastructure;
+- Fixed wireless and **WISP** systems;
+- **Shared backbone**, provincial core network, and interconnection facilities;
+- **Internet transit**, upstream connectivity, IP addressing, and peering coordination;
+- **Network Operations Center (NOC)** and **network monitoring**;
+- **Cybersecurity** services for networks and clients;
+- **ISP technical support** and engineering services;
+- **DTIP assistance**, compliance documentation, and regulatory liaison for members and clients;
+- **Telecommunications consultancy** and technical advisory services,
+
+in each case **only within the scope of applicable NTC, DICT, and other telecommunications rules**.
+
+---
+
+#### B. Software Development
+
+To **research, design, develop, customize, implement, maintain, license, and commercialize** software and digital solutions, including:
+
+- **ERP**, **CRM**, and **billing systems**;
+- **Mobile applications**, **web applications**, and **SaaS** platforms;
+- **Government systems**, **POS**, **GIS**, and **IoT platforms**;
+- **AI applications** and intelligent automation;
+- **API development** and systems integration middleware,
+
+for the Corporation, **Regular ISP Members**, government agencies, enterprises, and third-party clients.
+
+---
+
+#### C. Cloud Services
+
+To **provide, resell, broker, manage, and support** cloud and hosting services, including:
+
+- **VPS**, **cloud hosting**, **private cloud**, and **hybrid cloud**;
+- **Backup services**, **disaster recovery**, and business continuity infrastructure;
+- **DNS**, **domain registration**, and **email hosting**;
+- **Colocation**, **CDN**, and **virtual infrastructure**,
+
+subject to applicable **NTC**, **DICT**, **NPC (Data Privacy Act)**, and other requirements for data hosting and telecommunications-related services.
+
+---
+
+#### D. Importation and Distribution
+
+To **import**, **export**, **wholesale**, **retail**, **distribute**, **install**, **maintain**, and **repair** (directly or through authorized dealers and partners):
+
+- Networking equipment, **fiber optic materials**, **servers**, **switches**, **routers**, and **wireless equipment**;
+- **Data center equipment**, **computers**, **laptops**, and **ICT accessories**;
+- **Solar equipment**, **CCTV**, and **IoT devices**,
+
+subject to **Bureau of Customs (BOC)**, **Bureau of Product Standards**, **NTC type approval** (where applicable), **SEC**, and **BIR** requirements, and such **import, dealer, or distributor registrations** as may be required.
+
+---
+
+#### E. Education and Training
+
+To **establish**, **operate**, **manage**, and **partner in**:
+
+- **Technology training centers**, **computer laboratories**, and **digital skills centers**;
+- **Assessment centers**, **certification programs**, **professional development programs**, **industry training**, and **review centers**;
+
+and to apply for **accreditation**, recognition, or partnership with **TESDA**, **DICT**, **DOST**, other government agencies, **universities**, **schools**, **private institutions**, and **industry associations**, as applicable.
+
+*No training or assessment activity shall be marketed as TESDA-accredited unless and until official accreditation is granted.*
+
+---
+
+#### F. Research and Innovation
+
+To **conduct**, **fund**, **partner in**, and **commercialize** research and innovation in:
+
+- **Artificial intelligence**, **machine learning**, **IoT**, and **cybersecurity**;
+- **Cloud research**, **digital transformation**, **agritech**, and **smart cities**;
+- **Startup incubation**, **technology incubation**, and **innovation centers**;
+- **Research grants** and **technology commercialization**,
+
+in collaboration with **DOST**, **DICT**, academic institutions, and private partners, subject to applicable **intellectual property**, **grant**, and **ethics** rules.
+
+---
+
+#### G. Professional Services
+
+To provide **consultancy** and advisory services, including:
+
+- **Project management**, **ICT advisory**, **network design**, **cloud consulting**, **cybersecurity consulting**, and **software consulting**;
+- **Business process automation**;
+- **Technical audits** and **compliance services** (regulatory, technical, and operational),
+
+for members, government, enterprises, and third parties.
+
+---
+
+#### H. Managed Services
+
+To provide **managed ICT services**, including:
+
+- **Managed network**, **managed cloud**, **managed security**, and **managed WiFi**;
+- **Help desk**, **remote monitoring**, **NOC**, and **SOC** services;
+- **Outsourcing** of ICT operations and support functions,
+
+under written service agreements and applicable **data privacy**, **telecommunications**, and **labor** laws.
+
+---
+
+**Section 4A. General Secondary Purpose Clause.**
+
+To engage in any activity **incidental to, necessary for, or complementary to** the primary purpose and the business lines in Section 4, including **acquiring, leasing, and disposing of real and personal property**; **borrowing and lending** with Board and shareholder approval as required by law; **entering into contracts**; and **establishing branches, divisions, and business units** within the Philippines and, where lawful, abroad through subsidiaries or joint ventures.
+
+> *Inserted per SKISP-GOV-034 (Amendment Block A).*
 
 ## ARTICLE III — PRINCIPAL OFFICE
 
@@ -132,19 +275,23 @@ Without limiting Section 1, the Corporation may:
 
 **Section 1.** The Corporation shall exist for a term of **fifty (50) years** from the date of issuance of its Certificate of Incorporation by the Securities and Exchange Commission, unless sooner dissolved in accordance with law and these Articles.
 
-**Section 2.** The Corporation may extend its corporate term as permitted under the **Revised Corporation Code (RA 11232)** upon approval of the General Membership and SEC.
+**Section 2.** The Corporation may extend its corporate term as permitted under the **Revised Corporation Code (RA 11232)** upon approval of **stockholders** at a shareholders' meeting and the SEC.
 
 ---
 
 ## ARTICLE V — MEMBERSHIP AND MEMBER-OPERATORS
 
-**Section 1. Non-Stock Character.**
+**Section 1. Capital Stock.**
 
-The Corporation is a **non-stock corporation**. It shall have **members** rather than shareholders. Members are independent **Internet service operators** admitted as **Provincial Operating Partners (POPs)**.
+The Corporation is a **stock corporation**. Authorized capital stock: **[_____________] shares** at **PHP [___] par value** (or no par value per counsel), subscribed and paid per **Share Subscription Agreements**. **Shareholders' Agreement** among **11 Core Founding Members** governs reserved matters without prejudice to **RA 11232** rights of all shareholders.
 
-**Section 2. Qualifications.**
+**Section 1A. ISP Members (Operational Layer).**
 
-Membership is open to operators that:
+Independent Internet service operators may be admitted as **Regular ISP Members** under the **Member Agreement** without holding shares unless separately subscribed. ISP membership supports **DTIP cooperation** but does not replace **shareholder governance**.
+
+**Section 2. Qualifications (Regular ISP Members).**
+
+**Regular ISP Member** status is open to operators that:
 
 **(a)** Are duly registered under Philippine law (DTI, SEC, CDA, or equivalent);
 
@@ -156,31 +303,33 @@ Membership is open to operators that:
 
 **(e)** Are approved by the Board upon recommendation of the Membership Committee.
 
-**Section 3. Member-Operator Model.**
+**Section 3. Member-Operator Model (ISP Members).**
 
-Each Member:
+Each **Regular ISP Member**:
 
 **(a)** Retains ownership and control of its local network, subscribers, and business operations within an assigned **service area**;
 
-**(b)** Participates in alliance governance through **tier-weighted voting** at General Membership Meetings;
+**(b)** Participates in **General Membership Meetings** per By-Laws (operational matters; **shareholder voting** at shareholders' meetings per **RA 11232** for those who hold shares);
 
 **(c)** Submits to **technical standards**, **NOC integration**, and **compliance audits** as a condition of membership;
 
 **(d)** May access shared alliance services per policy and the Member Agreement.
 
-**Section 4. Classification.**
+**Section 4. Classification (ISP Members).**
 
-Members are classified by active subscriber count into tiers (Micro, Small, Medium, Large Partner) with corresponding vote units, as defined in the **By-Laws** and **Membership Policy**.
+Regular ISP Members are classified by active subscriber count into tiers (Micro, Small, Medium, Large Partner) for **operational and meeting purposes**, as defined in the **By-Laws** and **Membership Policy**. **Shareholder voting** follows **one share, one vote** (or as stated in the Articles) unless non-voting shares are authorized with counsel approval.
 
-**Section 4A. Membership Classes — Core Members and Association Members.**
+**Section 4A. Shareholders' Agreement — Core Founding Members.**
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP has **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the **Board of Directors**. **All corporate officers** are drawn from Core Members. All other admitted operators are **Association Members** with operational membership but without Board or officer eligibility.
+> **Option 4:** **Eleven (11) Core Founding Members** are initial **shareholders** and **Shareholders' Agreement** signatories, targeting an initial **Board of 11 directors**. See **SKISP-GOV-033**.
 
-**(a) Core Members** — Exactly **twelve (12) official governance members**, each holding one Board seat.
+**(a) Core Founding Members (11)** — Founder shareholders; SHA reserved matters (supermajority **8 of 11**).
 
-**(b) Association Members** — All other admitted Provincial Operating Partners.
+**(b) Other shareholders** — Including **Investor Shareholders**; **statutory RCC rights preserved**.
 
-**(c) Officer eligibility** — Limited to Core Member representatives only.
+**(c) Regular ISP Members** — Member Agreement only unless also shareholders.
+
+**(d) Officers** — Appointed by Board; key appointments may require SHA approval.
 
 **Section 5. Admission, Withdrawal, and Termination.**
 
@@ -192,19 +341,19 @@ Procedures for admission, withdrawal, suspension, and termination of members sha
 
 **Section 1. Governing Body.**
 
-The affairs of the Corporation shall be managed by a **Board of Directors** consisting of **twelve (12) Core Members** — the official governance body of SKISP. Each Core Member holds one Board seat. **Association Members shall not** serve as Directors.
+The affairs of the Corporation shall be managed by a **Board of Directors** of **eleven (11) members** at incorporation, aligned with the **11 Core Founding Members** under the **Shareholders' Agreement**, elected by **shareholders** per **RA 11232**.
 
 **Section 2. Composition Principles.**
 
-**(a)** The Board consists of **twelve (12) Core Members**, including **one (1) ex-officio seat** for the Compliance Officer function (within the twelve);
+**(a)** The Board consists of **eleven (11) directors** at incorporation, aligned with **Core Founding Members** under the **Shareholders' Agreement**;
 
-**(b)** No single member or affiliated entity shall hold more than **one (1)** Core Member or board seat;
+**(b)** No single shareholder or affiliated entity shall hold more than **one (1)** founder board nomination right or director seat tied to a founder seat;
 
-**(c)** The Board should include directors with **legal/regulatory** and **finance/accounting** competence;
+**(c)** The Board should include directors with **legal/regulatory**, **finance/accounting**, and **technical/network** competence;
 
-**(d)** Initial Core Members and directors shall be the incorporators or designees named herein until the first organizational meeting;
+**(d)** Initial directors shall be the **11 Core Founding Members** or their designees named herein until the first organizational meeting;
 
-**(e)** **All corporate officers** must be representatives of **Core Members**.
+**(e)** **Officers** are appointed by the Board from qualified persons; key officer appointments may require **Shareholders' Agreement** approval.
 
 **Section 3. Term.**
 
@@ -224,7 +373,7 @@ The Board shall have full authority to manage the Corporation, including to:
 
 **(e)** Establish committees including Membership, Compliance, Audit, and Executive committees;
 
-**(f)** Exercise all powers not reserved to the General Membership.
+**(f)** All powers not reserved to **stockholders** by **RA 11232** or these Articles.
 
 **Section 5. Meetings and Quorum.**
 
@@ -236,7 +385,7 @@ Regular Board meetings shall be held **at least quarterly**. Special meetings ma
 
 **Section 1. Required Officers.**
 
-The Board shall appoint from **Core Members only** at minimum:
+The Board shall appoint from qualified persons at minimum:
 
 | Officer | Primary function |
 |---------|------------------|
@@ -255,70 +404,135 @@ The Board shall appoint from **Core Members only** at minimum:
 
 ---
 
-## ARTICLE VIII — GENERAL MEMBERSHIP MEETINGS
+## ARTICLE VIII — MEETING OF STOCKHOLDERS
 
-**Section 1.** An **Annual General Membership Meeting** shall be held within **ninety (90) days** after each fiscal year-end.
+> **Governance authority:** **SKISP-GOV-037** (Governance Powers Matrix). General Membership does **not** replace stockholders' meetings.
 
-**Section 2.** Special meetings may be called by the Board, the President, or members holding at least **twenty-five percent (25%)** of total vote units.
+**Section 1. Annual Meeting.**
 
-**Section 3.** **Sixty percent (60%)** of total vote units represented in person or by proxy constitutes a quorum.
+An **annual meeting of stockholders** shall be held within **one hundred twenty (120) days** after each fiscal year-end, or as required by **RA 11232**.
 
-**Section 4. Voting.**
+**Section 2. Special Meetings.**
 
-**(a)** Ordinary resolutions: simple majority of vote units present with quorum;
+Special stockholders' meetings may be called by the Board, the President, the Corporate Secretary, or stockholders holding at least **ten percent (10%)** of the outstanding capital stock entitled to vote, as provided by law.
 
-**(b)** Amendments to these Articles, dissolution, merger, or sale of substantially all assets: **two-thirds (2/3)** of total vote units;
+**Section 3. Quorum and Voting.**
 
-**(c)** Election of directors: plurality of vote units cast.
+Quorum, voting, and notice for stockholders' meetings shall comply with **RA 11232**, these Articles, and the By-Laws. Each share entitles the holder to **one (1) vote** unless the Articles provide for non-voting shares with counsel approval.
 
-**Section 5.** Written notice of meetings shall be given at least **fifteen (15) days** before the meeting date.
+**Section 4. Stockholder Powers.**
+
+The following actions require approval at a **meeting of stockholders** (and SEC or other approvals where required):
+
+**(a)** Election and removal of **directors**;
+
+**(b)** Amendment of these **Articles of Incorporation**;
+
+**(c)** Issuance of shares, increase or decrease of capital stock, and other acts affecting capital structure;
+
+**(d)** Merger, consolidation, sale of substantially all assets, and **dissolution**;
+
+**(e)** Declaration of **dividends** when lawfully declared by the Board;
+
+**(f)** Other matters reserved to stockholders by **RA 11232**.
+
+**Section 5. Shareholders' Agreement.**
+
+Signatory **Founding Shareholders** may coordinate voting through the **Shareholders' Agreement** on **reserved matters**, **without prejudice to mandatory rights** of all stockholders under **RA 11232**.
 
 ---
 
-## ARTICLE IX — CAPITALIZATION AND FINANCIAL PROVISIONS
+## ARTICLE VIII-A — GENERAL MEMBERSHIP MEETINGS (OPERATIONAL)
 
-**Section 1. Non-Stock Capitalization.**
+> **Level 4 governance layer only.** Regular ISP Members participate here. This body is **consultative and operational** and **does not** replace the **Meeting of Stockholders**, the **Board of Directors**, or **Corporate Officers**.
 
-The Corporation shall **not** issue shares of stock. It shall operate on **membership contributions**, fees, grants, donations, and other lawful revenue.
+**Section 1. Purpose.**
 
-**Section 2. Founding Membership Contributions.**
+**General Membership Meetings** provide a forum for **Regular ISP Members** to receive reports, discuss alliance operations, and adopt **consultative resolutions** on operational matters defined in the **Member Agreement** and **SKISP-GOV-037**.
 
-The incorporators hereby subscribe to the following **founding membership contributions**, fully paid in cash:
+**Section 2. Annual and Special Meetings.**
 
-| Incorporator | Contribution (PHP) |
-|--------------|-------------------:|
-| [Incorporator 1] | [_______] |
-| [Incorporator 2] | [_______] |
-| [Incorporator 3] | [_______] |
-| [Incorporator 4] | [_______] |
-| [Incorporator 5] | [_______] |
-| **Total** | **[_______]** |
+An **Annual General Membership Meeting** may be held within **ninety (90) days** after fiscal year-end. Special meetings may be called by the Board or President on operational agenda items.
 
-*Minimum total and per-member amounts to be set by Founding Committee and counsel — illustrative range ₱50,000–₱500,000 total.*
+**Section 3. Quorum and Tier Voting.**
 
-**Section 3. Additional Revenue.**
+**Sixty percent (60%)** of total **membership vote units** (tier-weighted, operational only) constitutes a quorum. **Membership vote units are not shares** and do not govern stockholder matters in Article VIII.
 
-The Corporation may collect admission contributions, monthly alliance service fees, audit fees, shared-service charges, training fees, grants, and other lawful income.
+**Section 4. Permitted General Membership Actions.**
 
-**Section 4. Fiscal Year.**
+General Membership may vote on **operational matters** only, including:
+
+**(a)** Consultative approval of **alliance fee schedules** (subject to Board adoption);
+
+**(b)** Operational policy recommendations to the Board;
+
+**(c)** Tier classification reviews and service area recommendations;
+
+**(d)** Compliance program feedback and member reports;
+
+**(e)** Other matters expressly delegated as **General Membership** matters in **SKISP-GOV-037**.
+
+**Section 5. Prohibited Actions.**
+
+General Membership **shall not**:
+
+**(a)** Elect or remove **directors**;
+
+**(b)** Amend the **Articles of Incorporation**;
+
+**(c)** Approve **merger, dissolution**, or sale of substantially all assets;
+
+**(d)** Issue **shares** or bind **stockholders**;
+
+**(e)** Appoint or remove **corporate officers**.
+
+**Section 6. Notice.**
+
+Written notice of at least **fifteen (15) days** before General Membership meetings.
+
+> *Corrected per SKISP-GOV-036 §9.1 (CR-2, CR-3).*
+
+---
+
+## ARTICLE IX — CAPITAL STOCK AND FINANCIAL PROVISIONS
+
+**Section 1. Capital Stock.**
+
+The Corporation is a **stock corporation**. Authorized capital stock: **[_____________] shares** with par value of **PHP [___]** each (or **no par value** as counsel may advise), with **one (1) vote per share** unless non-voting shares are authorized in a separate Article amendment approved by stockholders and counsel.
+
+**Section 2. Subscriptions.**
+
+Founding and subsequent subscriptions shall be evidenced by **Share Subscription Agreements** and recorded in the **Stock and Transfer Ledger**. The **Treasurer's Affidavit** and proof of paid-up subscription shall support SEC registration and DTIP capitalization requirements.
+
+**Section 3. Founding Shareholders.**
+
+The **eleven (11) Founding Shareholders** (Core Founding Members) subscribe initial shares per **Schedule of Subscriptions** attached to the organizational records or as set forth in **Article XV**.
+
+**Section 4. Dividends.**
+
+Dividends may be declared by the **Board** from unrestricted retained earnings and distributed to **stockholders** in accordance with **RA 11232**, these Articles, and the By-Laws.
+
+**Section 5. Additional Revenue.**
+
+The Corporation may collect membership fees, service charges, grants, and other lawful income in addition to capital subscriptions.
+
+**Section 6. Fiscal Year.**
 
 The fiscal year shall be **January 1 to December 31** of each calendar year.
 
-**Section 5. Disbursement Controls.**
+**Section 7. Disbursement Controls.**
 
-Disbursements shall require authorization per financial policies adopted by the Board, including **dual signatory** controls for material amounts.
+Disbursements shall require authorization per **SKISP-GOV-037** and financial policies adopted by the Board.
 
-**Section 6. Reserve Fund.**
+**Section 8. Reserve Fund.**
 
 The Board shall maintain a reserve fund of at least **three (3) months** of projected operating expenses when practicable.
 
-**Section 7. Audit.**
+**Section 9. Audit.**
 
-An independent external audit shall be conducted annually when required by law or policy, and reported to the General Membership.
+An independent external audit shall be conducted when required by law or Board policy. Reports shall be presented to the **Board** and **stockholders** at the annual stockholders' meeting, and summarized to **General Membership** for operational transparency.
 
-**Section 8. Non-Distribution.**
-
-No member shall receive dividends or profit distributions. Upon dissolution, no member shall receive a share of corporate assets except as payment of outstanding obligations owed **to** the member by the Corporation.
+> *Corrected per SKISP-GOV-036 §9.1 (CR-1).*
 
 ---
 
@@ -396,23 +610,23 @@ Members shall integrate with NOC monitoring and submit required technical docume
 
 ## ARTICLE XIII — AMENDMENTS
 
-**Section 1.** These Articles may be amended by **two-thirds (2/3)** vote of the **total vote units** at a General Membership Meeting duly called for that purpose, and upon **SEC approval** as required by law.
+**Section 1.** These Articles may be amended by **two-thirds (2/3)** vote of **outstanding capital stock** at a **meeting of stockholders** duly called for that purpose, and upon **SEC approval** as required by **RA 11232**.
 
-**Section 2.** By-Laws may be adopted and amended as provided in the By-Laws and RA 11232.
+**Section 2.** By-Laws may be adopted and amended as provided in the By-Laws, **Meeting of Stockholders** (where required by law), and **RA 11232**.
+
+> *Corrected per SKISP-GOV-036 §9.1 (CR-3).*
 
 ---
 
 ## ARTICLE XIV — DISSOLUTION
 
-**Section 1.** The Corporation may be dissolved by **two-thirds (2/3)** vote of total vote units at a General Membership Meeting called for that purpose.
+**Section 1.** The Corporation may be dissolved in accordance with **RA 11232** upon vote of **stockholders** as required by law at a **meeting of stockholders** called for that purpose.
 
-**Section 2.** Upon dissolution, after payment of debts and obligations, remaining assets shall be applied to:
+**Section 2.** Upon dissolution, after payment of debts and obligations, remaining assets shall be distributed in accordance with **RA 11232** and applicable law, including rights of **stockholders** and **appraisal rights** where applicable.
 
-**(a)** A successor organization with similar purposes, as determined by the General Membership; or
+**Section 3.** **Regular ISP Members** who are not **stockholders** have **no entitlement** to corporate assets on dissolution except payment of obligations owed **to** them by the Corporation under contract.
 
-**(b)** Donation to a government agency or qualified non-profit supporting **digital inclusion** in **Sultan Kudarat**, as determined by the General Membership and approved by the Board.
-
-**Section 3.** No distribution of assets shall be made to members upon dissolution except as payment of obligations owed to them by the Corporation.
+> *Corrected per SKISP-GOV-036 §9.1 (CR-3).*
 
 ---
 
@@ -428,7 +642,7 @@ Members shall integrate with NOC monitoring and submit required technical docume
 | 4 | [Name] | [ISP / Operator name] | [Address] | [TIN] | Filipino | [____] |
 | 5 | [Name] | [ISP / Operator name] | [Address] | [TIN] | Filipino | [____] |
 
-*Minimum **five (5)** incorporators required for non-stock corporations under RA 11232.*
+*Minimum **two (2)** incorporators required for stock corporations under RA 11232 (SKISP targets **11** Core Founding Members).*
 
 **Section 2.** The incorporators shall serve as the **initial Board of Directors** until the organizational meeting elects the first Board, unless otherwise designated herein.
 
@@ -491,7 +705,7 @@ Doc. No. ___; Page No. ___; Book No. ___; Series of 20___.
 |------------|--------|
 | Notarized Articles (this document) | ☐ |
 | Notarized By-Laws (DTIP-BR-003) | ☐ |
-| Affidavit of membership contribution (each incorporator or consolidated) | ☐ |
+| Affidavit of membership contribution (each incorporator or consolidated) | N/A — use **Share Subscription Agreements** + Treasurer's Affidavit (stock corp) |
 | Joint affidavit of incorporators *(if required)* | ☐ |
 | eSPARC Registration Data Sheet | ☐ |
 | Proof of name reservation *(if applicable)* | ☐ |

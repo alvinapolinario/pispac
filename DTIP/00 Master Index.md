@@ -11,7 +11,7 @@ Last Updated: June 2026
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Purpose
 
@@ -19,7 +19,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Required Inputs
 
@@ -28,7 +28,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Draft Content / Template
 
@@ -148,7 +148,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Checklist
 
@@ -159,7 +159,7 @@ Authoritative index of all documents in the **DTIP Registration Application Work
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Notes
 
@@ -167,7 +167,7 @@ Update this index when adding new documents. Mirror changes in `03 Document Trac
 
 ---
 
-> **✔ Corporate Policy — Core Member Governance:** SKISP is governed by **twelve (12) Core Members** (including the ex-officio Compliance Officer seat) who constitute the Board and supply **all corporate officers**. Other admitted operators are **Association Members** with full operational membership but **without** Board or officer eligibility. See **03 Constitution and By-Laws**, **04 Membership Policy** Policy 1A, and **05 Governance Framework**.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** Governance authority per **SKISP-GOV-037** (Governance Powers Matrix) and **SKISP-GOV-038** (Document Authority Matrix). **11 Founding Shareholders**; **Regular ISP Members** = General Membership (operational/consultative layer only).
 
 ## Cursor Drafting Prompt
 

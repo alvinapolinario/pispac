@@ -4,7 +4,7 @@
 
 | Document ID | SKISP-GOV-005 |
 |-------------|----------------|
-| Version | 1.0 |
+| Version | 2.0 |
 | Status | Draft for Review |
 | Classification | Corporate Policy — Governance |
 | Effective Date | [To Be Determined] |
@@ -23,9 +23,9 @@
 
 ## Executive Summary
 
-This Governance Framework defines the structure, authority, decision-making processes, committee system, and accountability mechanisms for SKISP. It implements **Article VI (Board of Directors)**, **Article VII (Officers)**, and **Article VIII (General Membership Meetings)** of the **03 Constitution and By-Laws (SKISP-GOV-003)**.
+This Governance Framework defines committee structure, officer roles, and meeting procedures for **SKISP Inc.**, a **stock corporation**. **Decision authority** is governed exclusively by **37 Governance Powers Matrix (SKISP-GOV-037)**. Document ownership is in **38 Document Authority Matrix (SKISP-GOV-038)**.
 
-> **✔ Corporate Policy — Core Member Governance:** The **Board of Directors** consists of **twelve (12) Core Members** (including the ex-officio Compliance Officer seat). **All corporate officers** are appointed from Core Members only. **Association Members** participate in General Membership meetings but do not hold Board seats or officer positions.
+> **✔ Corporate Policy — Option 4 (Stock Corporation + SHA):** **11 Core Founding Members** use a **Shareholders' Agreement** for reserved matters and board nomination. **Regular ISP Members** use the **Member Agreement**. **Statutory shareholder rights under RA 11232 are preserved.**
 
 Effective governance ensures SKISP operates with transparency, accountability, and strategic alignment — balancing the interests of diverse member operators (10 to 2,000+ subscribers) while maintaining professional corporate management standards comparable to electric cooperatives, banking associations, and international ISP alliances.
 
@@ -90,25 +90,32 @@ SKISP governance is founded on eight principles:
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                    TIER 1: STRATEGIC                         │
-│         General Membership (All POPs — Core + Association)   │
-│   Authority: Extraordinary matters, By-Laws, dissolution     │
+│         Shareholders' Meeting + General Membership (ISP Members) │
+│   Authority: RCC matters (Articles, dissolution); operational GM │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+┌──────────────────────────▼──────────────────────────────────┐
+│              SHAREHOLDERS' AGREEMENT LAYER (Option 4)        │
+│   11 Core Founding Members — reserved matters (8 of 11)      │
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────▼──────────────────────────────────┐
 │                    TIER 2: GOVERNANCE                        │
-│     Board of Directors — Twelve (12) Core Members ONLY       │
+│     Board of Directors — Eleven (11) at incorporation        │
 │   Authority: Policy, budget, appointments, member actions    │
-│   Note: All officers drawn from Core Members; incl. ex-officio│
+│   Note: SHA overlay; key officers subject to reserved matters│
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────▼──────────────────────────────────┐
 │                    TIER 3: EXECUTION                         │
-│   Officers (Core Members only) → Departments → Staff         │
+│   Officers (Board-appointed) → Departments → Staff           │
+│   Key officers: President, Compliance Officer, CTO — SHA reserved│
 │   Authority: Day-to-day operations per delegated limits       │
 └─────────────────────────────────────────────────────────────┘
 
-Association Members (operational POPs) ──► shared services, compliance,
-                                           General Membership vote — NO Board/officer roles
+Regular ISP Members (operational POPs) ──► shared services, compliance,
+                                           Member Agreement — not auto-shareholders
+Shareholders (Core Founding + investors) ──► RA 11232 statutory rights preserved
 ```
 
 **2.2 Supporting Structure: Committees**
@@ -123,40 +130,45 @@ Committees bridge governance and execution, providing specialized oversight with
 
 | Parameter | Requirement |
 |-----------|-------------|
-| Size | **Twelve (12) Core Members** — fixed; each holds one Board seat |
-| Ex-officio | **One (1) seat** within the twelve for Compliance Officer function |
-| Association Members | **Not eligible** for Board seats |
+| Size | **Eleven (11) directors** at incorporation; aligned with Core Founding Members |
+| SHA overlay | **Reserved matters** require **8 of 11** Core Founding Member approval |
+| Regular ISP Members | **Not eligible** for Board unless also elected as director-shareholders |
 | Term | 3 years, staggered |
-| Expertise seats | Minimum 1 legal/regulatory; minimum 1 finance/accounting |
-| Concentration limit | No member entity holds more than 1 Core Member / Board seat |
-| Officer pool | **All corporate officers must be Core Member representatives** |
+| Expertise seats | Minimum 1 legal/regulatory; minimum 1 finance/accounting; technical/network recommended |
+| Concentration limit | No affiliated entity holds more than one founder nomination / director seat |
+| Officer appointments | Board appoints officers; **President, Compliance Officer, CTO** — SHA reserved matters |
 
 **3.2 Director Qualifications**
 
 | Criterion | Requirement |
 |-----------|-------------|
-| Membership class | **Must be a Core Member** in good standing |
-| Representative | Must be owner, partner, or authorized representative of Core Member POP |
-| Standing | Core Member must be in good standing for ≥ 6 months |
-| Compliance | Member compliance score ≥ 70 (or approved improvement plan) |
+| Shareholding | **Director-shareholders** elected per RA 11232; founder nomination per SHA |
+| Representative | Owner, partner, or authorized representative of shareholder entity |
+| Standing | Good standing under SHA and Member Agreement (if ISP operator) |
+| Compliance | Member compliance score ≥ 70 (if ISP operator) or approved improvement plan |
 | Attendance | Commitment to attend ≥ 75% of Board meetings |
 | Conflicts | No undisclosed conflicts of interest |
 
 **3.3 Board Powers and Reserved Matters**
 
-The Board has full management authority except matters reserved to General Membership:
+The Board has full management authority except matters reserved to **stockholders** by **RA 11232**, the **Articles of Incorporation**, and **SKISP-GOV-037**. See **SKISP-GOV-037** for the complete matrix.
 
-| Reserved to General Membership | Board Authority |
+| Reserved to Stockholders / SHA | Board Authority |
 |-------------------------------|-----------------|
-| Amendment of Articles of Incorporation | All operational and policy decisions |
-| Dissolution or merger | Budget approval |
-| By-Laws amendment | Officer appointment and removal |
-| Election/removal of Directors | Member admission, suspension, termination |
-| Fee schedule changes > 10% | Contract approval (> PHP 500,000) |
+| Election/removal of Directors | All operational and policy decisions |
+| Amendment of Articles | Budget approval |
+| Dissolution, merger, capital structure | Officer appointment and removal |
+| Declaration of dividends (Board declares; stockholders per law) | Member admission, suspension, termination |
+| **SHA reserved matters** (signatories only) | Contract approval (> PHP 500,000) |
 | | Strategic plan approval |
 | | Committee establishment |
 | | Policy adoption and amendment |
 | | Regulatory representation authorization |
+
+| Reserved to General Membership (operational only) | Authority |
+|--------------------------------------------------|-----------|
+| Consultative fee schedule change > 10% | GM vote units (non-binding until Board adopts) |
+| Operational policy recommendations | Consultative |
 
 **3.4 Board Meeting Schedule**
 
@@ -181,7 +193,7 @@ Annual self-assessment covering:
 
 ### Policy 4 — Corporate Officers
 
-> **✔ Corporate Policy — Core Member Governance:** All corporate officers listed below **must** be appointed from **Core Members only**. Association Members may not hold officer titles.
+> **✔ Corporate Policy — Option 4:** Officers are **Board-appointed**. Appointment of **President, Compliance Officer, and CTO** may require **Shareholders' Agreement** approval.
 
 **4.1 Officer Structure**
 
@@ -306,7 +318,9 @@ President
 
 ---
 
-### Policy 5 — Decision Authority Matrix
+### Policy 5 — Decision Authority
+
+> **Master matrix:** **SKISP-GOV-037** (Governance Powers Matrix). The tables below summarize common decisions; **GOV-037 prevails** if any conflict arises. Matrix
 
 **5.1 Financial Decisions**
 
@@ -351,66 +365,226 @@ President
 | Partnership/MOU signing | Board (President executes) |
 | Digital platform investment | Board |
 | Organizational restructuring | Board |
-| Dissolution or merger | General Membership (2/3 total vote units) |
+| Dissolution or merger | **Stockholders** per **RA 11232** and **SKISP-GOV-037** |
 
 ---
 
 ### Policy 6 — Committee System
 
+> **Option 4 committees** per **SKISP-GOV-033**. Charters adopted by Board resolution. Each committee reports quarterly to the Board.
+
 **6.1 Standing Committees**
 
-#### Membership Committee
+#### a. Technical and Network Operations Committee
 
 | Parameter | Detail |
 |-----------|--------|
-| Chair | Vice President |
-| Members | 3–5 (including at least one member from Tier I or II) |
+| Chair | Chief Technology Officer (CTO) |
+| Members | 3–5 (network engineers, NOC lead, member technical reps) |
 | Meets | Monthly or as needed |
-| Functions | Process applications; tier review; service area management; retention |
+| Functions | Architecture, NOC, redundancy, monitoring, bandwidth, equipment inventory |
 
-#### Audit & Finance Committee
-
-| Parameter | Detail |
-|-----------|--------|
-| Chair | Treasurer |
-| Members | 3–5 (including external CPA advisor if available) |
-| Meets | Quarterly |
-| Functions | Review financial statements; oversee external audit; monitor internal controls; review fee disputes |
-
-#### Compliance Committee
+#### b. Legal and Compliance Committee
 
 | Parameter | Detail |
 |-----------|--------|
 | Chair | Provincial Network Compliance Officer |
-| Members | 3–5 (including CTO and one member representative) |
+| Members | 3–5 (Corporate Secretary, legal advisor, CTO) |
 | Meets | Quarterly |
-| Functions | Oversee audit program; review compliance scores; recommend sanctions; regulatory updates |
+| Functions | DTIP/NTC, SEC, BIR, NPC, contracts, regulatory correspondence |
 
-#### Governance Committee
+#### c. Finance and Audit Committee
+
+| Parameter | Detail |
+|-----------|--------|
+| Chair | CFO / Treasurer |
+| Members | 3–5 (including external CPA advisor if available) |
+| Meets | Quarterly |
+| Functions | Budget, capitalization, loans, audit, financial submissions, fee disputes |
+
+#### d. Membership and Expansion Committee
+
+| Parameter | Detail |
+|-----------|--------|
+| Chair | Vice President or Board designate |
+| Members | 3–5 (including Regular ISP Member representatives) |
+| Meets | Monthly or as needed |
+| Functions | ISP Member admission, tiers, service areas, expansion criteria, inactivity review |
+
+#### e. Documentation and DTIP Application Committee
 
 | Parameter | Detail |
 |-----------|--------|
 | Chair | Corporate Secretary |
-| Members | 3–5 (including at least one Director) |
-| Meets | Semi-annually |
-| Functions | By-Laws review; election procedures; conflict of interest; governance self-assessment; policy document control |
-
-#### Dispute Resolution Committee
-
-| Parameter | Detail |
-|-----------|--------|
-| Chair | Board-appointed (non-conflicted Director) |
-| Members | 3 (including one member representative, one independent) |
-| Meets | As needed |
-| Functions | Mediate member disputes; service area conflicts; sanction appeals; recommend Board action |
+| Members | 3–5 (Compliance Officer, CTO, document owners) |
+| Meets | Bi-weekly during DTIP filing; quarterly thereafter |
+| Functions | Document register, submission index, version control, deficiency tracker |
 
 **6.2 Ad Hoc Committees**
 
-The Board may establish ad hoc committees for specific projects (e.g., DTIP Application Committee, Digital Platform Committee) with defined charters and sunset dates.
+The Board may establish ad hoc committees (e.g., Digital Platform Committee) with defined charters and sunset dates.
 
 **6.3 Committee Reporting**
 
 All committees report to the Board at every regular Board meeting through written summaries submitted by the Committee Chair at least 5 days before the meeting.
+
+---
+
+### Policy 10 — Business Divisions
+
+> **Cross-reference:** SKISP-GOV-034 (Business Scope Amendments); DTIP-BR-002 Article II §4; DTIP-LEG-005 Article 19.
+
+#### 10.1 Corporate Organizational Structure
+
+The Corporation operates as a **stock corporation** with **central corporate offices** and **business divisions**. Divisions implement the business lines in the Articles of Incorporation under Board policy, division charters, and applicable law.
+
+```
+                         BOARD OF DIRECTORS
+                    (11 directors — RA 11232 + SHA)
+                                  │
+         ┌────────────────────────┼────────────────────────┐
+         │                        │                        │
+   OFFICE OF THE            CORPORATE              TREASURER /
+   PRESIDENT                SECRETARY               FINANCE
+         │                        │                        │
+         ├──────── LEGAL & COMPLIANCE OFFICE ──────────────┤
+         ├──────── HUMAN RESOURCES ────────────────────────┤
+         ├──────── INFORMATION SECURITY OFFICE ────────────┤
+         ├──────── RESEARCH OFFICE ────────────────────────┤
+         │                        │                        │
+         └────────────── BUSINESS DIVISIONS ───────────────┘
+                                  │
+    ┌───────────────┬─────────────┼─────────────┬───────────────┐
+    │               │             │             │               │
+ Internet      Cloud         Software    Digital Skills   Import &
+ Infra         Services      Engineering  & Training      Distribution
+    │               │             │             │               │
+ Research &    Cyber-        Managed      Corporate      DTIP Compliance
+ Innovation    security      Services     Services         Office
+```
+
+**Reporting lines:** Division heads report to the **President** (or delegated executive officer). **DTIP Compliance Office** reports to **Compliance Officer** with dotted line to **Legal and Compliance Office**. **Information Security Office** coordinates with **Cybersecurity Division** and **Compliance Officer**.
+
+**Board committees** (SKISP-GOV-033 / Policy 6) provide oversight; divisions execute.
+
+#### 10.2 Division Charters — Summary
+
+| Division | Head (default) | Mission (summary) |
+|----------|----------------|-------------------|
+| **Internet Infrastructure Division** | CTO | Build and operate shared and client network infrastructure |
+| **Cloud Services Division** | VP Cloud / CTO designate | Deliver cloud, hosting, DR, and virtual infrastructure |
+| **Software Engineering Division** | VP Engineering | Design, develop, and maintain software and platforms |
+| **Digital Skills and Training Division** | VP Training / HR designate | Operate training centers and accreditation pathways |
+| **Importation and Distribution Division** | VP Supply Chain | Import, distribute, install, and maintain ICT equipment |
+| **Research and Innovation Division** | Research Director | R&D, incubation, grants, commercialization |
+| **Cybersecurity Division** | CISO / CTO designate | Security operations, consulting, managed security |
+| **Managed Services Division** | VP Managed Services | NOC/SOC, help desk, outsourced ICT operations |
+| **Corporate Services Division** | COO / President designate | Finance support, HR admin, procurement, member services |
+| **DTIP Compliance Office** | Compliance Officer | DTIP program, NTC liaison, regulatory dossier |
+
+*Division heads are **appointed by the Board** upon recommendation of the President unless reserved matter under SHA.*
+
+#### 10.3 Division Detail
+
+##### 10.3.1 Internet Infrastructure Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Plan, deploy, and operate reliable internet and data transmission infrastructure for SKISP, members, and clients. |
+| **Functions** | Fiber/FTTH/WISP design; backbone and POP operations; transit and peering; NOC integration; field engineering; DTIP technical evidence. |
+| **Deliverables** | Network architecture docs; SLA reports; uptime dashboards; POP register; redundancy/failover tests; maintenance logs. |
+| **KPIs** | Network uptime %; MTTR; backbone capacity utilization; audit pass rate; DTIP deficiency closure days. |
+
+##### 10.3.2 Cloud Services Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Provide secure, scalable cloud and hosting services aligned with client and member needs. |
+| **Functions** | VPS/hosting; private/hybrid cloud; backup/DR; DNS/domains/email; colocation coordination; CDN partnerships. |
+| **Deliverables** | Service catalog; SLAs; backup verification reports; capacity plans; client onboarding packs. |
+| **KPIs** | Service availability %; backup success rate; ticket resolution time; recurring revenue; churn rate. |
+
+##### 10.3.3 Software Engineering Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Develop and maintain software products and custom solutions for internal use, members, and external clients. |
+| **Functions** | ERP/CRM/billing; mobile/web apps; GIS/IoT; AI apps; API/SaaS; government system integration. |
+| **Deliverables** | Released software versions; source/release documentation; UAT sign-offs; support runbooks. |
+| **KPIs** | Release cadence; defect density; client satisfaction; project on-time %; maintenance backlog. |
+
+##### 10.3.4 Digital Skills and Training Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Build digital workforce capacity through training, assessment, and certification programs. |
+| **Functions** | Training centers; labs; TESDA/DICT/DOST accreditation applications; university partnerships; review centers. |
+| **Deliverables** | Training curricula; completion certificates; accreditation dossiers; assessment results; facility compliance records. |
+| **KPIs** | Trainees certified; accreditation status; placement rate; facility utilization; revenue per program. |
+
+##### 10.3.5 Importation and Distribution Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Source, import, distribute, and support ICT equipment and materials efficiently and lawfully. |
+| **Functions** | Import/export; wholesale/retail; installation; maintenance; repair; inventory; type-approval coordination. |
+| **Deliverables** | Import documents; inventory records; installation certificates; warranty tracking; supplier contracts. |
+| **KPIs** | Order fulfillment time; stock turnover; defect/return rate; margin per category; compliance audit findings. |
+
+##### 10.3.6 Research and Innovation Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Advance ICT innovation and commercialize viable technologies for regional economic development. |
+| **Functions** | AI/ML/IoT research; agritech/smart city pilots; incubators; grant applications; IP management. |
+| **Deliverables** | Research papers; pilot reports; grant submissions; incubator cohort reports; IP register. |
+| **KPIs** | Grants secured; pilots completed; startups incubated; patents/IP filings; commercialization revenue. |
+
+##### 10.3.7 Cybersecurity Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Protect corporate, member, and client systems through proactive security operations and advisory services. |
+| **Functions** | SOC operations; vulnerability management; security consulting; incident response; NPC/RA 10173 support. |
+| **Deliverables** | Security assessments; incident reports; monitoring dashboards; policies; breach response records. |
+| **KPIs** | Mean time to detect/respond; critical vuln closure time; audit findings; training completion; client security SLA. |
+
+##### 10.3.8 Managed Services Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Deliver outsourced ICT operations so clients and members focus on core business. |
+| **Functions** | Managed network/cloud/security/WiFi; help desk; remote monitoring; NOC/SOC services. |
+| **Deliverables** | MSP contracts; monthly service reports; ticket statistics; change records; client QBR decks. |
+| **KPIs** | SLA adherence %; first-call resolution; CSAT; contract renewal rate; margin per managed seat. |
+
+##### 10.3.9 Corporate Services Division
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Enable division performance through finance, HR, procurement, and member-facing administration. |
+| **Functions** | Accounting support; HR; procurement; member onboarding; shared admin; internal IT. |
+| **Deliverables** | Financial reports; HR records; procurement logs; member service tickets; internal audits. |
+| **KPIs** | Close cycle time; hiring fill rate; procurement savings; member satisfaction; audit exceptions. |
+
+##### 10.3.10 DTIP Compliance Office
+
+| Element | Content |
+|---------|---------|
+| **Mission** | Lead SKISP's **DTIP program** and corporate regulatory compliance with NTC and related agencies. |
+| **Functions** | DTIP application/renewal; deficiency responses; compliance calendar; document register; member data collection for filings. |
+| **Deliverables** | DTIP submission packages; compliance calendar; regulatory correspondence log; board compliance reports. |
+| **KPIs** | DTIP status (registered/pending); deficiency closure days; on-time filings %; audit score trends; training compliance. |
+
+#### 10.4 Division Establishment and Phase-In
+
+Divisions may be **established progressively** per **Long-Term Corporate Roadmap** (SKISP-GOV-002 / SKISP-GOV-034). The Board may:
+
+(a) Activate divisions by **Board resolution** and adopted charter;  
+(b) Assign **interim leadership** from existing officers;  
+(c) Consolidate functions in **Phase 1** under CTO and Compliance Officer until standalone division heads are appointed.
+
+> *Inserted per SKISP-GOV-034 (Amendment Block E). For review by a Philippine corporate lawyer.*
 
 ---
 
@@ -422,7 +596,7 @@ All committees report to the Board at every regular Board meeting through writte
 |---------|-------------|
 | Timing | Within 90 days after fiscal year end |
 | Quorum | 60% of total vote units |
-| Agenda items | President's Report; financial report; audit report; compliance summary; officer reports; Director elections; resolutions; open forum |
+| Agenda items | President's Report; operational financial summary; compliance summary; alliance fee consultations; **consultative resolutions**; open forum — **Director elections are stockholder matters (SKISP-GOV-037)** |
 | Materials | Distributed to members at least 15 days before meeting |
 
 **7.2 Special General Membership Meetings**
@@ -435,7 +609,7 @@ Called by Board, President, or petition of 25% vote units. Limited to stated age
 |---------|------|
 | Vote units | Per tier (1/2/3/5) |
 | Proxy | One proxy per member; written form; due 48 hours before |
-| Secret ballot | Required for Director elections and removal votes |
+| Secret ballot | Required for contested **operational** votes as Board may direct |
 | Record | Corporate Secretary records all vote results in minutes |
 
 ---
@@ -488,9 +662,9 @@ Individuals who report suspected misconduct in good faith are protected from ret
 
 ---
 
-### Policy 10 — Reporting and Accountability
+### Policy 11 — Reporting and Accountability
 
-**10.1 Reporting Calendar**
+**11.1 Reporting Calendar**
 
 | Report | Author | Recipient | Frequency |
 |--------|--------|-----------|-----------|
@@ -503,7 +677,7 @@ Individuals who report suspected misconduct in good faith are protected from ret
 | External audit report | External auditor | Board; General Membership | Annual |
 | Strategic plan progress | President | Board | Semi-annual |
 
-**10.2 Member Transparency**
+**11.2 Member Transparency**
 
 Members in good standing may access:
 
@@ -525,9 +699,9 @@ Members may NOT access:
 
 | Body/Role | Primary Governance Responsibility |
 |-----------|-----------------------------------|
-| General Membership | Supreme authority on extraordinary matters; Core + Association Members vote on reserved matters |
-| Core Members (12) | Board seats; all corporate officers; includes ex-officio Compliance Officer seat |
-| Association Members | Operational membership; no Board or officer eligibility |
+| Shareholders' Meeting | RCC matters (Articles, dissolution, share issuance) |
+| SHA (11 Core Founding Members) | Reserved matters — **8 of 11** supermajority |
+| Regular ISP Members | Operational membership via Member Agreement |
 | Board of Directors | Corporate governance; policy; strategy; oversight |
 | President | Executive leadership; external representation |
 | Vice President | Membership relations; succession |
@@ -775,7 +949,7 @@ Signature: _______________ Date: __________
 | Member admission | Board |
 | Member termination | Board (2/3) |
 | Policy adoption | Board |
-| By-Laws amendment | General Membership (2/3) |
+| By-Laws amendment | Board + **stockholders** where required by law (**SKISP-GOV-037**) |
 
 ### Appendix C — Board Meeting Agenda Template
 
